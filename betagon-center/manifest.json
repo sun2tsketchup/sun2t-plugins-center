@@ -684,7 +684,7 @@
       "freemium": false,
       "guide_pdf": {
         "vi": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/guides/betagon_architect/betagon_architect_vi_mx43smx5.pdf",
-        "en": ""
+        "en": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/guides/betagon_architect/betagon_architect_en_mx43su7u.pdf"
       },
       "sort_order": 9,
       "purchase_plans": [
@@ -749,10 +749,10 @@
     }
   ],
   "channel": "stable",
-  "manifest_version": "admin-v2-1796093672346",
+  "manifest_version": "admin-v2-1796093682191",
   "repository_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/",
   "center_min_version": "0.17.5",
-  "generated_at": "2026-12-01T02:54:32.346Z",
+  "generated_at": "2026-12-01T02:54:42.191Z",
   "guides": [
     {
       "id": 2,
