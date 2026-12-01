@@ -660,10 +660,10 @@
       "published": true,
       "loader_file": "betagon_architect.rb",
       "folder": "betagon_architect",
-      "latest_version": "",
+      "latest_version": "1.0.0",
       "min_sketchup_version": 2021,
       "max_sketchup_version": 2027,
-      "description": "Bộ công cụ dựng kiến trúc Betagon.",
+      "description": "Plugin thiết kế kiến trúc 2D, tự động đồng bộ 3D với SketchUp (Tương tự Revit), Tự động triển khai bản vẽ (Beta),..",
       "download_url": "",
       "checksum_sha256": "",
       "requires_restart": false,
@@ -677,10 +677,34 @@
       "hot_reload_hook": "",
       "requires_purchase": true,
       "server_managed": true,
-      "price_vnd": 0,
-      "max_devices": 2,
+      "price_vnd": 299000,
+      "max_devices": 1,
+      "video_intro_url": "",
+      "video_update_url": "",
+      "freemium": false,
       "sort_order": 9,
-      "freemium": false
+      "purchase_plans": [
+        {
+          "key": "architect_1",
+          "name": "Gói 1 máy",
+          "price_vnd": 299000,
+          "device_slots": 1
+        },
+        {
+          "key": "architect_2",
+          "name": "Gói 2 máy",
+          "price_vnd": 539000,
+          "device_slots": 2
+        },
+        {
+          "key": "architect_3",
+          "name": "Gói 3 máy",
+          "price_vnd": 649000,
+          "device_slots": 3
+        }
+      ],
+      "account_device_cap": 9999,
+      "default_plan_key": "architect_1"
     },
     {
       "slug": "betagon_faceme_2d",
@@ -721,10 +745,10 @@
     }
   ],
   "channel": "stable",
-  "manifest_version": "admin-v2-1796091515209",
+  "manifest_version": "admin-v2-1796093657688",
   "repository_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/",
   "center_min_version": "0.17.5",
-  "generated_at": "2026-12-01T02:18:35.209Z",
+  "generated_at": "2026-12-01T02:54:17.688Z",
   "guides": [
     {
       "id": 2,
