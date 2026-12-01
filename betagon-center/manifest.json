@@ -660,7 +660,7 @@
       "published": true,
       "loader_file": "betagon_architect.rb",
       "folder": "betagon_architect",
-      "latest_version": "1.0.2",
+      "latest_version": "1.0.3",
       "min_sketchup_version": 2021,
       "max_sketchup_version": 2027,
       "description": "Plugin thiết kế kiến trúc 2D, tự động đồng bộ 3D với SketchUp (Tương tự Revit), Tự động triển khai bản vẽ (Beta),..",
@@ -686,8 +686,8 @@
         "vi": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/guides/betagon_architect/betagon_architect_vi_mx43smx5.pdf",
         "en": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/guides/betagon_architect/betagon_architect_en_mx43su7u.pdf"
       },
-      "release_notes": "Ra mắt phiên bản trải nghiệm sớm ( có thể còn nhiều lỗi hoặc tính năng chưa hoàn thiện, anh em có đóng góp vui lòng gửi về zl tác giả nhé)",
-      "release_notes_version": "1.0.2",
+      "release_notes": "-Khung tên: bấm chữ trên tờ để sửa, đổi tiêu đề từng ô, thêm và cắt logo, nút  Lưu khung làm mặc định\".\n- Dim khi chọn tường: chiều dài là thông thủy. Dim khoảng cách có 2 chấm ở 2 đầu, kéo sang mặt hoặc tim tường khác (hay chính tường đó), rồi bấm số gõ khoảng cách mới là tường dời theo.\n- Dim cố định neo theo đối tượng: đầu dim bắt vào mặt/tim tường, cạnh đồ đạc hay cột thì dời đối tượng là dim đi theo. Chọn tường hoặc đồ đạc thì dim neo vào nó có khung xanh, bấm số gõ khoảng cách mới là đối tượng dời theo.\n- Hatch lớp tường: trong Loại Tường bấm ô hatch của lớp sẽ ra bảng chỉnh.\n- Cầu thang: nút trên toolbar có mũi tên ▾ chọn kiểu (Thẳng, L, U, Tự do, Phác). Thêm tùy chọn lan can cho thang.\n- Lan can: bắt điểm vào đối tượng, vẽ xong bấm Space hoặc Esc là nhận.\n- Giao diện: ẩn nút Cập nhật sàn/Huỷ phác khi không phác sàn. Vạch và tiêu đề nhóm ribbon nổi hơn. Thanh tùy chọn sáng cam khi đang cầm lệnh vẽ.\n- Sửa lỗi anh cửa làm thủng mặt tường bên trong.",
+      "release_notes_version": "1.0.3",
       "sort_order": 9,
       "purchase_plans": [
         {
@@ -751,10 +751,10 @@
     }
   ],
   "channel": "stable",
-  "manifest_version": "admin-v2-1796094407431",
+  "manifest_version": "admin-v2-1796115849587",
   "repository_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/",
   "center_min_version": "0.17.5",
-  "generated_at": "2026-12-01T03:06:47.431Z",
+  "generated_at": "2026-12-01T09:04:09.587Z",
   "guides": [
     {
       "id": 2,
