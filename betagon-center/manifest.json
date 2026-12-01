@@ -745,10 +745,10 @@
     }
   ],
   "channel": "stable",
-  "manifest_version": "admin-v2-1796093657688",
+  "manifest_version": "admin-v2-1796093662750",
   "repository_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/",
   "center_min_version": "0.17.5",
-  "generated_at": "2026-12-01T02:54:17.688Z",
+  "generated_at": "2026-12-01T02:54:22.750Z",
   "guides": [
     {
       "id": 2,
