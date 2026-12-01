@@ -1,7 +1,7 @@
 {
-  "latest_version": "2.9.22",
-  "download_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/packages/Betagon_Center_V2.9.22_Protected__1_.rbz",
-  "checksum_sha256": "465bf8548ccbf3679074bb61ada3bb642e33225e17d8917a7b48efea0650d722",
+  "latest_version": "2.9.23",
+  "download_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/packages/Betagon_Center_V2.9.23_Protected.rbz",
+  "checksum_sha256": "a3fd87ba3bf1adf20d87b8737f60e304a821aabd736631e1b0537cc0b082b89d",
   "min_sketchup_version": 2021,
   "max_sketchup_version": 2027
 }
