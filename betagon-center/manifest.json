@@ -660,7 +660,7 @@
       "published": true,
       "loader_file": "betagon_architect.rb",
       "folder": "betagon_architect",
-      "latest_version": "1.0.0",
+      "latest_version": "1.0.2",
       "min_sketchup_version": 2021,
       "max_sketchup_version": 2027,
       "description": "Plugin thiết kế kiến trúc 2D, tự động đồng bộ 3D với SketchUp (Tương tự Revit), Tự động triển khai bản vẽ (Beta),..",
@@ -686,6 +686,8 @@
         "vi": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/guides/betagon_architect/betagon_architect_vi_mx43smx5.pdf",
         "en": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/guides/betagon_architect/betagon_architect_en_mx43su7u.pdf"
       },
+      "release_notes": "Ra mắt phiên bản trải nghiệm sớm ( có thể còn nhiều lỗi hoặc tính năng chưa hoàn thiện, anh em có đóng góp vui lòng gửi về zl tác giả nhé)",
+      "release_notes_version": "1.0.2",
       "sort_order": 9,
       "purchase_plans": [
         {
@@ -749,10 +751,10 @@
     }
   ],
   "channel": "stable",
-  "manifest_version": "admin-v2-1796093682191",
+  "manifest_version": "admin-v2-1796094407431",
   "repository_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/",
   "center_min_version": "0.17.5",
-  "generated_at": "2026-12-01T02:54:42.191Z",
+  "generated_at": "2026-12-01T03:06:47.431Z",
   "guides": [
     {
       "id": 2,
