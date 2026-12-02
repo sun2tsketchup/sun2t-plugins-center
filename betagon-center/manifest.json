@@ -149,7 +149,7 @@
       "published": true,
       "loader_file": "Betagon_SmartRoof.rb",
       "folder": "Betagon_SmartRoof",
-      "latest_version": "3.0.25",
+      "latest_version": "3.0.34",
       "min_sketchup_version": 2021,
       "max_sketchup_version": 2027,
       "description": "Tự động tạo mái, tạo khung mái và lợp mái ( Nhật, Thái, Mansard, Đình chùa)",
@@ -165,8 +165,8 @@
       "hot_reload": true,
       "hot_reload_entry": "main.rb",
       "hot_reload_hook": "Betagon::SmartRoofPaidTest",
-      "release_notes": "Fix load giao diện trên bản 25",
-      "release_notes_version": "3.0.25",
+      "release_notes": "Fix update tạo ngói cắt ngói trên ngói fuji và ngói 22. \nFix lỗi k cập nhật đc vs các bác chạy bản backup 3.0.25",
+      "release_notes_version": "3.0.34",
       "video_update_url": "https://youtu.be/QDaSIqTz1BE",
       "video_intro_url": "https://youtu.be/QDaSIqTz1BE",
       "trial_minutes": 4320,
@@ -751,10 +751,10 @@
     }
   ],
   "channel": "stable",
-  "manifest_version": "admin-v2-1796129799580",
+  "manifest_version": "admin-v2-1796177728750",
   "repository_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/",
   "center_min_version": "0.17.5",
-  "generated_at": "2026-12-01T12:56:39.580Z",
+  "generated_at": "2026-12-02T02:15:28.750Z",
   "guides": [
     {
       "id": 2,
