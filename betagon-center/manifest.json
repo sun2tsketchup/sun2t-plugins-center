@@ -660,7 +660,7 @@
       "published": true,
       "loader_file": "betagon_architect.rb",
       "folder": "betagon_architect",
-      "latest_version": "1.0.6",
+      "latest_version": "1.1.1",
       "min_sketchup_version": 2021,
       "max_sketchup_version": 2027,
       "description": "Plugin thiết kế kiến trúc 2D, tự động đồng bộ 3D với SketchUp (Tương tự Revit), Tự động triển khai bản vẽ (Beta),..",
@@ -686,8 +686,8 @@
         "vi": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/guides/betagon_architect/betagon_architect_vi_mx43smx5.pdf",
         "en": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/guides/betagon_architect/betagon_architect_en_mx43su7u.pdf"
       },
-      "release_notes": "- Thêm thư viện đồ nt phòng ngủ\n- Thêm tính năng sửa lệnh tắt kết hợp các phím Ctrl, Shift, Atl,.. trong menu cài đặt",
-      "release_notes_version": "1.0.6",
+      "release_notes": "1. Xuất bản vẽ ra PDF, ảnh PNG / JPG và CAD (DXF AutoCAD 2010)\n2. Dim khoảng trục: chọn trục là hiện kích thước giữa các trục và kích thước tổng. Bấm vào số, gõ số mới là trục dời theo, cột và dầm trên trục đi theo. Nút khoá chọn Giữ các khoảng hoặc Giữ tổng.\n3. Cấu tạo thang kín khít: bậc, bản thang, chiếu nghỉ và sàn liền nhau, không còn khe hở ở mọi kiểu thang.\n4. Vẽ và sửa ngay trên mặt đứng, mặt cắt: chọn, kéo, đổi chiều cao, thêm cửa, lan can, dim giống như trên mặt bằng.\n6. Phím tắt tổ hợp Ctrl / Shift / Alt tự gán theo ý mình, nút chuyển giao diện Sáng / Tối ở thanh trên cùng.",
+      "release_notes_version": "1.1.1",
       "sort_order": 9,
       "purchase_plans": [
         {
@@ -751,10 +751,10 @@
     }
   ],
   "channel": "stable",
-  "manifest_version": "admin-v2-1796207324092",
+  "manifest_version": "admin-v2-1796216019839",
   "repository_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/",
   "center_min_version": "0.17.5",
-  "generated_at": "2026-12-02T10:28:44.092Z",
+  "generated_at": "2026-12-02T12:53:39.839Z",
   "guides": [
     {
       "id": 2,
