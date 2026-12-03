@@ -27,9 +27,9 @@
       "checksum_sha256": "",
       "min_sketchup_version": 2021,
       "max_sketchup_version": 2027,
-      "latest_version": "1.9.5",
-      "release_notes": "- Update Layout 1.9.5 \n- Kí hịệu cánh mở có tag và bộ riêng để chỉnh, đồng bộ các hướng mặt đứng vs mặt bằng\n- Chữ tên bản vẽ xuống dòng được\n- Import trực tiếp từ SketchUp vào mặt bằng concept để vẽ mặt bằng",
-      "release_notes_version": "1.9.5",
+      "latest_version": "2.0.2",
+      "release_notes": "1. Trang bìa nhiều mẫu: 4 mẫu có sẵn (Cổ điển, Hiện đại, Ảnh bìa lớn, Tối giản), thông tin dự án tự điền; ★ Lưu bìa làm mặc định cho dự án sau.\n2. Sửa, import trang bìa: chế độ sửa trang bìa (bố cục khoá chống kéo nhầm), nhập trang bìa vẽ sẵn từ CAD (DXF), lưu file mẫu (Template) kèm trang bìa.\n3. Ảnh bìa từ SketchUp: chọn ảnh trên máy, chụp scene hoặc góc SketchUp đang mở, tự cắt vừa ô.\n4. Chèn DXF nặng: file DXF lớn được tự lọc, nhận tới 600 MB, không còn báo quá tải.\n5. Bỏ qua dim theo tag\n6. Cánh mở cho cánh chéo\n7. Thư viện thiết bị điện, văn phòng\n8. Mở lại dự án nhanh\n9. Concept: xoay chuẩn hơn, sàn 3D hết nhấp nháy\n10. Hiển thị Giống SketchUp trở lại\n11. Vân gỗ đúng như SketchUp\n12. Ô khung tên xuống dòng, mặt cắt không bị đôi",
+      "release_notes_version": "2.0.2",
       "video_update_url": "https://youtu.be/wnQJM55dOWg",
       "icon_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/icons/betagon_layout_128.png",
       "video_intro_url": "https://youtu.be/LvrpEiOEnF4",
@@ -751,10 +751,10 @@
     }
   ],
   "channel": "stable",
-  "manifest_version": "admin-v2-1796216019839",
+  "manifest_version": "admin-v2-1796285488144",
   "repository_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/",
   "center_min_version": "0.17.5",
-  "generated_at": "2026-12-02T12:53:39.839Z",
+  "generated_at": "2026-12-03T08:11:28.144Z",
   "guides": [
     {
       "id": 2,
