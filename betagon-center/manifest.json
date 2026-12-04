@@ -660,7 +660,7 @@
       "published": true,
       "loader_file": "betagon_architect.rb",
       "folder": "betagon_architect",
-      "latest_version": "1.1.1",
+      "latest_version": "1.2.1",
       "min_sketchup_version": 2021,
       "max_sketchup_version": 2027,
       "description": "Plugin thiết kế kiến trúc 2D, tự động đồng bộ 3D với SketchUp (Tương tự Revit), Tự động triển khai bản vẽ (Beta),..",
@@ -686,8 +686,8 @@
         "vi": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/guides/betagon_architect/betagon_architect_vi_mx43smx5.pdf",
         "en": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/guides/betagon_architect/betagon_architect_en_mx43su7u.pdf"
       },
-      "release_notes": "1. Xuất bản vẽ ra PDF, ảnh PNG / JPG và CAD (DXF AutoCAD 2010)\n2. Dim khoảng trục: chọn trục là hiện kích thước giữa các trục và kích thước tổng. Bấm vào số, gõ số mới là trục dời theo, cột và dầm trên trục đi theo. Nút khoá chọn Giữ các khoảng hoặc Giữ tổng.\n3. Cấu tạo thang kín khít: bậc, bản thang, chiếu nghỉ và sàn liền nhau, không còn khe hở ở mọi kiểu thang.\n4. Vẽ và sửa ngay trên mặt đứng, mặt cắt: chọn, kéo, đổi chiều cao, thêm cửa, lan can, dim giống như trên mặt bằng.\n6. Phím tắt tổ hợp Ctrl / Shift / Alt tự gán theo ý mình, nút chuyển giao diện Sáng / Tối ở thanh trên cùng.",
-      "release_notes_version": "1.1.1",
+      "release_notes": "BTG Architect cập nhật bản 1.2.1 (gộp các bản từ 1.1.2 đến 1.2.1)\n1. Cửa đi, cửa sổ vòm, bo góc, cửa sổ tròn và cửa có ô fix phía trên: chọn Hình dạng, độ vồng / bán kính bo và chiều cao ô fix ngay trong Loại cửa. Tường tự khoét đúng hình, mặt đứng, mặt cắt vẽ đúng. Thư viện có sẵn 14 mẫu mới.\n2. Vách kính Curtain Wall như Revit: vẽ như tường, tự chia ô kính, song đứng, song ngang, sửa khoảng chia ở bảng Thuộc tính, đặt cửa lên vách được. Tường kính giờ là nhóm riêng, không còn dính hay cắt vào tường gạch.\n3. Cầu thang: đánh số bậc trên mặt bằng (đánh liền 1, 2, 3… hoặc sole 1, 3, 5…). Thang phác bằng nét có bản thang liền, không còn bậc lơ lửng, các nét phác ăn theo nhau khi chỉnh.\n4. Mái Nhật nhiều mảng không còn bị thủng mặt khi dựng 3D.\n5. Khung tên nạp từ file CAD (DXF / DWG) và sửa trực tiếp như Layout: chữ, ô dữ liệu, ảnh, con dấu, logo. Trang giấy: kéo dời riêng tên bản vẽ, thêm trang giấy trắng, đổi tên, xoá trang, xoay khung nhìn 90°.\n6. Thư viện mới: 60 mẫu Văn phòng, Nhà hàng – cà phê; ghế thư giãn có đôn gác chân, sofa recliner, sen tắm đứng riêng, khu tắm vách kính 3 mặt. Đồ đưa từ SketchUp vào thư viện xem trước đủ mặt.\n7. Vẽ và sửa nhanh hơn: TR cắt / nối như Revit,",
+      "release_notes_version": "1.2.1",
       "sort_order": 9,
       "purchase_plans": [
         {
@@ -751,10 +751,10 @@
     }
   ],
   "channel": "stable",
-  "manifest_version": "admin-v2-1796361937527",
+  "manifest_version": "admin-v2-1796367845958",
   "repository_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/",
   "center_min_version": "0.17.5",
-  "generated_at": "2026-12-04T05:25:37.527Z",
+  "generated_at": "2026-12-04T07:04:05.958Z",
   "guides": [
     {
       "id": 2,
