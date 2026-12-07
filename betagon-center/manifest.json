@@ -142,6 +142,69 @@
       "default_plan_key": "layout_2"
     },
     {
+      "slug": "betagon_architect",
+      "name": "Betagon Architect",
+      "category": "Architecture",
+      "type": "paid",
+      "published": true,
+      "loader_file": "betagon_architect.rb",
+      "folder": "betagon_architect",
+      "latest_version": "1.4.1",
+      "min_sketchup_version": 2021,
+      "max_sketchup_version": 2027,
+      "description": "Plugin thiết kế kiến trúc 2D, tự động đồng bộ 3D với SketchUp (Tương tự Revit), Tự động triển khai bản vẽ (Beta),..",
+      "download_url": "",
+      "checksum_sha256": "",
+      "requires_restart": false,
+      "icon_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/icons/betagon_architect_128.png",
+      "trial_enabled": true,
+      "trial_minutes": 4320,
+      "trial_hours": 72,
+      "trial_policy_version": "2.9",
+      "hot_reload": true,
+      "hot_reload_entry": "../betagon_architect.rb",
+      "hot_reload_hook": "",
+      "requires_purchase": true,
+      "server_managed": true,
+      "price_vnd": 299000,
+      "max_devices": 1,
+      "video_intro_url": "",
+      "video_update_url": "",
+      "freemium": false,
+      "guide_pdf": {
+        "vi": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/guides/betagon_architect/betagon_architect_vi_mx43smx5.pdf",
+        "en": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/guides/betagon_architect/betagon_architect_en_mx43su7u.pdf"
+      },
+      "release_notes": "BTG Architect 1.4.1\n- Bám mái (AT): đẩy đỉnh tường kịch theo dốc mái, bấm lại để nhả\n- Xuất CAD, PDF mặt đứng, mặt cắt chỉ còn nét nhìn thấy (bỏ nét khuất)\n- Bấm cạnh mái gõ độ dốc ngay tại chỗ\n- Vách kính chân cao hiện nét thấy lỗ tường như cửa sổ\n- Sửa lỗi tường thu hồi lòi lên mái\n- Bấm lệnh vẽ: bảng thông số tự mở, nhập trước rồi vẽ; có ảnh xem trước\n- Chân cửa tính từ cote tầng + độ chênh; copy sang tầng khác nhận thông số tầng đó\n- Lệnh Hatch (HA) và Hút thuộc tính (MA)\n- Mái nhập độ dốc từng cạnh, đầu hồi (mái Thái)\n- Mặt bậc thang: ốp đá, mũi đua, cổ bậc, vật liệu; thang xoắn liền bản\n- Pick theo cạnh khi phác sàn, thang\n- Vách kính tự khoét tường + bảng chi tiết; bảng chọn mẫu cửa\n- Chọn tầng cho cấu kiện; sửa cao bên SketchUp tự cập nhật\n- Sửa lỗi sàn tầng trên mất trong 3D",
+      "release_notes_version": "1.4.1",
+      "web": {
+        "badge": "new"
+      },
+      "sort_order": 1,
+      "purchase_plans": [
+        {
+          "key": "architect_1",
+          "name": "Gói 1 máy",
+          "price_vnd": 299000,
+          "device_slots": 1
+        },
+        {
+          "key": "architect_2",
+          "name": "Gói 2 máy",
+          "price_vnd": 539000,
+          "device_slots": 2
+        },
+        {
+          "key": "architect_3",
+          "name": "Gói 3 máy",
+          "price_vnd": 649000,
+          "device_slots": 3
+        }
+      ],
+      "account_device_cap": 9999,
+      "default_plan_key": "architect_1"
+    },
+    {
       "slug": "betagon_smart_roof",
       "name": "Betagon Smart Roof",
       "category": "Architecture",
@@ -242,7 +305,7 @@
         "vi": "https://betagon-plugins.pages.dev/docs/Betagon_Smart_Roof_3.0.1_Huong_dan_su_dung.pdf",
         "en": "https://betagon-plugins.pages.dev/docs/Betagon_Smart_Roof_3.0.1_User_Guide_EN.pdf"
       },
-      "sort_order": 1,
+      "sort_order": 2,
       "purchase_plans": [
         {
           "key": "smart_roof_1",
@@ -265,6 +328,43 @@
       ],
       "account_device_cap": 9999,
       "default_plan_key": "smart_roof_2"
+    },
+    {
+      "slug": "betagon_auto_lam",
+      "name": "Betagon Auto Lam",
+      "category": "Modeling",
+      "type": "free",
+      "published": true,
+      "loader_file": "betagon_auto_lam.rb",
+      "loader_candidates": [
+        "Betagon_AutoLam.rb"
+      ],
+      "folder": "betagon_auto_lam",
+      "folder_candidates": [
+        "Betagon_AutoLam"
+      ],
+      "latest_version": "5.0.11",
+      "min_sketchup_version": 2021,
+      "max_sketchup_version": 2027,
+      "description": "Tạo hệ lam theo bề mặt, cạnh định hướng và tiết diện tùy chọn. Hỗ trợ tạo trên mặt cong",
+      "download_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/packages/Betagon_Auto_Lam_V5.0.11.rbz",
+      "checksum_sha256": "3645bbafef3d0925707305af1a29edb1ca0b38251da1e8c24dddbf1bf494ba06",
+      "requires_restart": true,
+      "icon_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/icons/betagon_auto_lam_128.png",
+      "hot_reload": false,
+      "release_notes": "Fix lỗi cắt lam nhựa bị dư tấm cắt k sạch",
+      "release_notes_version": "5.0.11",
+      "video_intro_url": "https://youtu.be/MkCL-oAztFc",
+      "video_update_url": "",
+      "guide_pdf": {
+        "vi": "https://betagon-plugins.pages.dev/docs/Betagon_Auto_Lam_5.0.7_Huong_dan_su_dung_VI.pdf",
+        "en": "https://betagon-plugins.pages.dev/docs/Betagon_Auto_Lam_5.0.7_User_guide_EN.pdf"
+      },
+      "trial_enabled": false,
+      "trial_minutes": 0,
+      "trial_hours": 0,
+      "trial_policy_version": "2.9",
+      "sort_order": 3
     },
     {
       "slug": "betagon_sun",
@@ -371,7 +471,7 @@
         "vi": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/guides/betagon_sun/betagon_sun_vi_mwesqfs3.pdf",
         "en": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/guides/betagon_sun/betagon_sun_en_mwesr87a.pdf"
       },
-      "sort_order": 2
+      "sort_order": 4
     },
     {
       "slug": "betagon_converter",
@@ -460,7 +560,7 @@
         "en": "https://betagon-plugins.pages.dev/docs/Betagon_Converter_User_Guide_EN.pdf"
       },
       "freemium": false,
-      "sort_order": 3,
+      "sort_order": 5,
       "purchase_plans": [
         {
           "key": "converter_1",
@@ -483,43 +583,6 @@
       ],
       "account_device_cap": 9999,
       "default_plan_key": "converter_2"
-    },
-    {
-      "slug": "betagon_auto_lam",
-      "name": "Betagon Auto Lam",
-      "category": "Modeling",
-      "type": "free",
-      "published": true,
-      "loader_file": "betagon_auto_lam.rb",
-      "loader_candidates": [
-        "Betagon_AutoLam.rb"
-      ],
-      "folder": "betagon_auto_lam",
-      "folder_candidates": [
-        "Betagon_AutoLam"
-      ],
-      "latest_version": "5.0.11",
-      "min_sketchup_version": 2021,
-      "max_sketchup_version": 2027,
-      "description": "Tạo hệ lam theo bề mặt, cạnh định hướng và tiết diện tùy chọn. Hỗ trợ tạo trên mặt cong",
-      "download_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/packages/Betagon_Auto_Lam_V5.0.11.rbz",
-      "checksum_sha256": "3645bbafef3d0925707305af1a29edb1ca0b38251da1e8c24dddbf1bf494ba06",
-      "requires_restart": true,
-      "icon_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/icons/betagon_auto_lam_128.png",
-      "hot_reload": false,
-      "release_notes": "Fix lỗi cắt lam nhựa bị dư tấm cắt k sạch",
-      "release_notes_version": "5.0.11",
-      "video_intro_url": "https://youtu.be/MkCL-oAztFc",
-      "video_update_url": "",
-      "guide_pdf": {
-        "vi": "https://betagon-plugins.pages.dev/docs/Betagon_Auto_Lam_5.0.7_Huong_dan_su_dung_VI.pdf",
-        "en": "https://betagon-plugins.pages.dev/docs/Betagon_Auto_Lam_5.0.7_User_guide_EN.pdf"
-      },
-      "trial_enabled": false,
-      "trial_minutes": 0,
-      "trial_hours": 0,
-      "trial_policy_version": "2.9",
-      "sort_order": 4
     },
     {
       "slug": "betagon_path_tools",
@@ -552,7 +615,7 @@
         "vi": "https://betagon-plugins.pages.dev/docs/Betagon_PathTools_Huong_dan_VI_V1.0.2.pdf",
         "en": "https://betagon-plugins.pages.dev/docs/Betagon_PathTools_User_Guide_EN_V1.0.2.pdf"
       },
-      "sort_order": 5
+      "sort_order": 6
     },
     {
       "slug": "betagon_smart_face",
@@ -591,7 +654,7 @@
       "trial_minutes": 0,
       "trial_hours": 0,
       "trial_policy_version": "2.9",
-      "sort_order": 6
+      "sort_order": 7
     },
     {
       "slug": "betagon_rotate_tools",
@@ -626,7 +689,7 @@
         "vi": "https://betagon-plugins.pages.dev/docs/Betagon_Rotate_Tools_V2.0.1_Huong_dan_su_dung.pdf",
         "en": "https://betagon-plugins.pages.dev/docs/Betagon_Rotate_Tools_V2.0.1_User_Guide_EN.pdf"
       },
-      "sort_order": 7
+      "sort_order": 8
     },
     {
       "slug": "betagon_door_and_window",
@@ -650,70 +713,7 @@
       "checksum_sha256": "",
       "requires_restart": true,
       "icon_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/icons/betagon_door_and_window_128.png",
-      "sort_order": 8
-    },
-    {
-      "slug": "betagon_architect",
-      "name": "Betagon Architect",
-      "category": "Architecture",
-      "type": "paid",
-      "published": true,
-      "loader_file": "betagon_architect.rb",
-      "folder": "betagon_architect",
-      "latest_version": "1.4.1",
-      "min_sketchup_version": 2021,
-      "max_sketchup_version": 2027,
-      "description": "Plugin thiết kế kiến trúc 2D, tự động đồng bộ 3D với SketchUp (Tương tự Revit), Tự động triển khai bản vẽ (Beta),..",
-      "download_url": "",
-      "checksum_sha256": "",
-      "requires_restart": false,
-      "icon_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/icons/betagon_architect_128.png",
-      "trial_enabled": true,
-      "trial_minutes": 4320,
-      "trial_hours": 72,
-      "trial_policy_version": "2.9",
-      "hot_reload": true,
-      "hot_reload_entry": "../betagon_architect.rb",
-      "hot_reload_hook": "",
-      "requires_purchase": true,
-      "server_managed": true,
-      "price_vnd": 299000,
-      "max_devices": 1,
-      "video_intro_url": "",
-      "video_update_url": "",
-      "freemium": false,
-      "guide_pdf": {
-        "vi": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/guides/betagon_architect/betagon_architect_vi_mx43smx5.pdf",
-        "en": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/guides/betagon_architect/betagon_architect_en_mx43su7u.pdf"
-      },
-      "release_notes": "BTG Architect 1.4.1\n- Bám mái (AT): đẩy đỉnh tường kịch theo dốc mái, bấm lại để nhả\n- Xuất CAD, PDF mặt đứng, mặt cắt chỉ còn nét nhìn thấy (bỏ nét khuất)\n- Bấm cạnh mái gõ độ dốc ngay tại chỗ\n- Vách kính chân cao hiện nét thấy lỗ tường như cửa sổ\n- Sửa lỗi tường thu hồi lòi lên mái\n- Bấm lệnh vẽ: bảng thông số tự mở, nhập trước rồi vẽ; có ảnh xem trước\n- Chân cửa tính từ cote tầng + độ chênh; copy sang tầng khác nhận thông số tầng đó\n- Lệnh Hatch (HA) và Hút thuộc tính (MA)\n- Mái nhập độ dốc từng cạnh, đầu hồi (mái Thái)\n- Mặt bậc thang: ốp đá, mũi đua, cổ bậc, vật liệu; thang xoắn liền bản\n- Pick theo cạnh khi phác sàn, thang\n- Vách kính tự khoét tường + bảng chi tiết; bảng chọn mẫu cửa\n- Chọn tầng cho cấu kiện; sửa cao bên SketchUp tự cập nhật\n- Sửa lỗi sàn tầng trên mất trong 3D",
-      "release_notes_version": "1.4.1",
-      "web": {
-        "badge": "new"
-      },
-      "sort_order": 9,
-      "purchase_plans": [
-        {
-          "key": "architect_1",
-          "name": "Gói 1 máy",
-          "price_vnd": 299000,
-          "device_slots": 1
-        },
-        {
-          "key": "architect_2",
-          "name": "Gói 2 máy",
-          "price_vnd": 539000,
-          "device_slots": 2
-        },
-        {
-          "key": "architect_3",
-          "name": "Gói 3 máy",
-          "price_vnd": 649000,
-          "device_slots": 3
-        }
-      ],
-      "account_device_cap": 9999,
-      "default_plan_key": "architect_1"
+      "sort_order": 9
     },
     {
       "slug": "betagon_faceme_2d",
@@ -754,10 +754,10 @@
     }
   ],
   "channel": "stable",
-  "manifest_version": "admin-v2-1796648610881",
+  "manifest_version": "admin-v2-1796648655313",
   "repository_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/",
   "center_min_version": "0.17.5",
-  "generated_at": "2026-12-07T13:03:30.881Z",
+  "generated_at": "2026-12-07T13:04:15.313Z",
   "guides": [
     {
       "id": 2,
