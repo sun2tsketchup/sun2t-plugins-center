@@ -618,6 +618,60 @@
       "sort_order": 6
     },
     {
+      "slug": "betagon_cnc",
+      "name": "BTG CNC",
+      "category": "Interior",
+      "type": "paid",
+      "published": true,
+      "loader_file": "betagon_cnc.rb",
+      "folder": "betagon_cnc",
+      "description": "Thiết kế và dựng vách CNC trong SketchUp: thư viện 1.254 mẫu hoa văn, khung, chia ô, medallion, cổng tròn, vách theo mặt chọn, bộ vách thờ; xuất đường cắt DXF / SVG.",
+      "trial_enabled": true,
+      "trial_minutes": 4320,
+      "trial_hours": 72,
+      "trial_policy_version": "2.9",
+      "requires_restart": false,
+      "hot_reload": true,
+      "hot_reload_entry": "../betagon_cnc.rb",
+      "hot_reload_hook": "",
+      "requires_purchase": true,
+      "server_managed": true,
+      "download_url": "",
+      "checksum_sha256": "",
+      "price_vnd": 99000,
+      "max_devices": 1,
+      "min_sketchup_version": 2021,
+      "max_sketchup_version": 2027,
+      "latest_version": "",
+      "icon_url": "",
+      "video_intro_url": "",
+      "video_update_url": "",
+      "freemium": false,
+      "sort_order": 7,
+      "purchase_plans": [
+        {
+          "key": "cnc_1",
+          "name": "Gói 1 máy",
+          "price_vnd": 99000,
+          "device_slots": 1
+        },
+        {
+          "key": "cnc_2",
+          "name": "Gói 2 máy",
+          "price_vnd": 139000,
+          "device_slots": 2
+        },
+        {
+          "key": "cnc_3",
+          "name": "Gói 3 máy",
+          "price_vnd": 199000,
+          "device_slots": 3
+        }
+      ],
+      "account_device_cap": 9999,
+      "default_plan_key": "cnc_1"
+    },
+    {
       "slug": "betagon_smart_face",
       "name": "Betagon Smart Face",
       "category": "Modeling",
@@ -754,10 +808,10 @@
     }
   ],
   "channel": "stable",
-  "manifest_version": "admin-v2-1796648655313",
+  "manifest_version": "admin-v2-1796673178831",
   "repository_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/",
   "center_min_version": "0.17.5",
-  "generated_at": "2026-12-07T13:04:15.313Z",
+  "generated_at": "2026-12-07T19:52:58.831Z",
   "guides": [
     {
       "id": 2,
