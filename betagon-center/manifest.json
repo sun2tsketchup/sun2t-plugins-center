@@ -642,11 +642,13 @@
       "max_devices": 1,
       "min_sketchup_version": 2021,
       "max_sketchup_version": 2027,
-      "latest_version": "",
+      "latest_version": "1.0.1",
       "icon_url": "",
       "video_intro_url": "",
       "video_update_url": "",
       "freemium": false,
+      "release_notes": "",
+      "release_notes_version": "1.0.1",
       "sort_order": 7,
       "purchase_plans": [
         {
@@ -808,10 +810,10 @@
     }
   ],
   "channel": "stable",
-  "manifest_version": "admin-v2-1796673178831",
+  "manifest_version": "admin-v2-1796673609197",
   "repository_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/",
   "center_min_version": "0.17.5",
-  "generated_at": "2026-12-07T19:52:58.831Z",
+  "generated_at": "2026-12-07T20:00:09.197Z",
   "guides": [
     {
       "id": 2,
