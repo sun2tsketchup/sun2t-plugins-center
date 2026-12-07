@@ -688,6 +688,9 @@
       },
       "release_notes": "BTG Architect 1.4.1\n- Bám mái (AT): đẩy đỉnh tường kịch theo dốc mái, bấm lại để nhả\n- Xuất CAD, PDF mặt đứng, mặt cắt chỉ còn nét nhìn thấy (bỏ nét khuất)\n- Bấm cạnh mái gõ độ dốc ngay tại chỗ\n- Vách kính chân cao hiện nét thấy lỗ tường như cửa sổ\n- Sửa lỗi tường thu hồi lòi lên mái\n- Bấm lệnh vẽ: bảng thông số tự mở, nhập trước rồi vẽ; có ảnh xem trước\n- Chân cửa tính từ cote tầng + độ chênh; copy sang tầng khác nhận thông số tầng đó\n- Lệnh Hatch (HA) và Hút thuộc tính (MA)\n- Mái nhập độ dốc từng cạnh, đầu hồi (mái Thái)\n- Mặt bậc thang: ốp đá, mũi đua, cổ bậc, vật liệu; thang xoắn liền bản\n- Pick theo cạnh khi phác sàn, thang\n- Vách kính tự khoét tường + bảng chi tiết; bảng chọn mẫu cửa\n- Chọn tầng cho cấu kiện; sửa cao bên SketchUp tự cập nhật\n- Sửa lỗi sàn tầng trên mất trong 3D",
       "release_notes_version": "1.4.1",
+      "web": {
+        "badge": "new"
+      },
       "sort_order": 9,
       "purchase_plans": [
         {
@@ -751,10 +754,10 @@
     }
   ],
   "channel": "stable",
-  "manifest_version": "admin-v2-1796648216555",
+  "manifest_version": "admin-v2-1796648610881",
   "repository_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/",
   "center_min_version": "0.17.5",
-  "generated_at": "2026-12-07T12:56:56.555Z",
+  "generated_at": "2026-12-07T13:03:30.881Z",
   "guides": [
     {
       "id": 2,
