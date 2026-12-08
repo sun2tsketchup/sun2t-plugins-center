@@ -638,7 +638,7 @@
       "server_managed": true,
       "download_url": "",
       "checksum_sha256": "",
-      "price_vnd": 99000,
+      "price_vnd": 129000,
       "max_devices": 1,
       "min_sketchup_version": 2021,
       "max_sketchup_version": 2027,
@@ -654,13 +654,13 @@
         {
           "key": "cnc_1",
           "name": "Gói 1 máy",
-          "price_vnd": 99000,
+          "price_vnd": 129000,
           "device_slots": 1
         },
         {
           "key": "cnc_2",
           "name": "Gói 2 máy",
-          "price_vnd": 139000,
+          "price_vnd": 169000,
           "device_slots": 2
         },
         {
@@ -810,10 +810,10 @@
     }
   ],
   "channel": "stable",
-  "manifest_version": "admin-v2-1796723548659",
+  "manifest_version": "admin-v2-1796745952794",
   "repository_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/",
   "center_min_version": "0.17.5",
-  "generated_at": "2026-12-08T09:52:28.659Z",
+  "generated_at": "2026-12-08T16:05:52.794Z",
   "guides": [
     {
       "id": 2,
