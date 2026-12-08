@@ -402,6 +402,76 @@
         "vi": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/guides/betagon_cnc/betagon_cnc_vi_mxf060wj.pdf",
         "en": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/guides/betagon_cnc/betagon_cnc_en_mxf068wh.pdf"
       },
+      "web": {
+        "badge": "new",
+        "tagline": "Thiết kế vách CNC hàng loạt ngay trong SketchUp: 1.254 mẫu hoa văn, dựng tấm gỗ 3D thật, xuất DXF / SVG cho máy cắt.",
+        "tagline_en": "Design CNC panels in bulk right inside SketchUp: 1,254 patterns, real 3D wood panels, DXF / SVG export for the cutter.",
+        "free_note": "Dùng thử miễn phí 3 ngày, đủ tính năng và cả thư viện. Cài và kích hoạt qua Betagon Center.",
+        "free_note_en": "Free 3-day trial with every feature and the full library. Install and activate through Betagon Center.",
+        "features": [
+          [
+            "Thư viện 1.254 mẫu",
+            "Lưới vách, hoa văn, chữ Phúc Lộc Thọ, medallion tròn, diềm. Tìm theo tên hoặc số, bấm đúp là dùng",
+            "1,254-pattern library",
+            "Lattices, ornaments, Phúc Lộc Thọ characters, round medallions, borders. Search by name or number, double-click to use"
+          ],
+          [
+            "Đủ kiểu hình dáng, khung và chia ô",
+            "Chữ nhật, bo góc, vòm, tròn, elip, bát giác, khung hồi văn, chia ô và trang trí góc",
+            "Shapes, frames and cells",
+            "Rectangle, rounded, arch, round, ellipse, octagon, Greek-key frame, cells and corner decorations"
+          ],
+          [
+            "Dựng vách 3D thật trong SketchUp",
+            "Tấm gỗ có độ dày, khoét đúng hoa văn. Vách theo mặt chọn, bộ vách thờ, chọn lại để sửa tại chỗ",
+            "Real 3D panels in SketchUp",
+            "Wood panels with real thickness and exact cut-outs. Panels from a selected face, altar wall sets, select again to edit in place"
+          ],
+          [
+            "Xuất DXF / SVG cho máy CNC",
+            "Đường cắt đúng mm, tách lớp biên ngoài và lỗ khoét, mở được trong AutoCAD, ArtCAM, Aspire | DXF",
+            "SVG export for CNC",
+            "Cut lines in mm, outline and holes on separate layers, opens in AutoCAD, ArtCAM, Aspire"
+          ]
+        ],
+        "gallery": [
+          [
+            "https://youtu.be/XLDYRSWpyLQ",
+            "Video giới thiệu",
+            "https://youtu.be/EFx2zzRKAPo"
+          ],
+          [
+            "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/web/betagon_cnc/mxf1ogwu_cover_1600x900.jpg",
+            "BTG CNC: tạo hàng loạt vách CNC 3D ngay trong SketchUp",
+            "BTG CNC: create CNC panels in bulk right inside SketchUp"
+          ],
+          [
+            "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/web/betagon_cnc/mxf1om3n_tab_1_studio_thu_vien.jpg",
+            "BTG CNC Studio: thư viện 1.254 mẫu, xem trước ngay khi đổi thông số",
+            "BTG CNC Studio: 1,254 patterns with a live preview as you change settings"
+          ],
+          [
+            "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/web/betagon_cnc/mxf1or06_tab_2_hinh_dang_khung.jpg",
+            "Đủ kiểu hình dáng: vòm, tròn, bát giác, bo góc, chia ô, trang trí góc",
+            "Every shape: arch, round, octagon, rounded, cells and corner decorations"
+          ],
+          [
+            "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/web/betagon_cnc/mxf1qm9h_tab_3_medallion_kich_thuoc.jpg",
+            "Kéo thả medallion, gõ kích thước, tự dóng tâm và mép, nét chữ mượt",
+            "Drag in medallions, type sizes, snap to centres and edges, smooth lines"
+          ],
+          [
+            "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/web/betagon_cnc/mxf1ovxu_tab_4_dung_3d_sketchup.jpg",
+            "Dựng vách gỗ 3D thật trong SketchUp, vách theo mặt chọn, bộ vách thờ",
+            "Real 3D wood panels in SketchUp, panels from a face, altar wall sets"
+          ],
+          [
+            "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/web/betagon_cnc/mxf1ozng_tab_5_xuat_dxf_tro_ly.jpg",
+            "Xuất DXF / SVG đúng mm cho máy CNC, có Trợ lý BTG hỏi đáp",
+            "DXF / SVG export in mm for CNC machines, with the BTG Assistant"
+          ]
+        ]
+      },
       "sort_order": 4,
       "purchase_plans": [
         {
@@ -814,10 +884,10 @@
     }
   ],
   "channel": "stable",
-  "manifest_version": "admin-v2-1796753089789",
+  "manifest_version": "admin-v2-1796755420204",
   "repository_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/",
   "center_min_version": "0.17.5",
-  "generated_at": "2026-12-08T18:04:49.789Z",
+  "generated_at": "2026-12-08T18:43:40.204Z",
   "guides": [
     {
       "id": 2,
