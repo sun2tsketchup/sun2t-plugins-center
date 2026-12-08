@@ -649,6 +649,10 @@
       "freemium": false,
       "release_notes": "",
       "release_notes_version": "1.0.1",
+      "guide_pdf": {
+        "vi": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/guides/betagon_cnc/betagon_cnc_vi_mxf060wj.pdf",
+        "en": ""
+      },
       "sort_order": 7,
       "purchase_plans": [
         {
@@ -810,10 +814,10 @@
     }
   ],
   "channel": "stable",
-  "manifest_version": "admin-v2-1796752695855",
+  "manifest_version": "admin-v2-1796752707480",
   "repository_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/",
   "center_min_version": "0.17.5",
-  "generated_at": "2026-12-08T17:58:15.855Z",
+  "generated_at": "2026-12-08T17:58:27.480Z",
   "guides": [
     {
       "id": 2,
