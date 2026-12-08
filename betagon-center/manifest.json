@@ -27,9 +27,9 @@
       "checksum_sha256": "",
       "min_sketchup_version": 2021,
       "max_sketchup_version": 2027,
-      "latest_version": "2.1.6",
-      "release_notes": "- Bảng tự động dàn trang mới 4 tab, hiện giữa màn hình, kéo di chuyển / đổi cỡ\n- Thêm đồ vào hồ sơ đã dàn: chỉ áp dụng cho đồ mới; tờ được khổ giấy, khung tên riêng; PDF nhiều khổ trong 1 file\n- Dải trang giấy dưới đáy: kéo thả sắp xếp, thêm, khoá, xoá tờ\n- Tên đồ đồng bộ: khung tên, Danh sách model, Group/Component SketchUp\n- Nút góc vùng vẽ (+ Model, Đồng bộ, Thêm bản vẽ) và thanh nổi trên bản vẽ (tỉ lệ, lật, hướng ±Z)\n- Ký hiệu đầu / cuối nét; bảng Layer và Thư viện trên thanh công cụ\n- Hatch rắn lượn, 12 mẫu AutoCAD, nhập .pat, đổi hatch cả dự án\n- Ghi chú theo tên cấu kiện / vật liệu; trang bìa sửa ngay trên tờ\n- Phím tắt mọi lệnh + tìm lệnh; layer tên tiếng Việt, độ mờ nét / hatch\n- Gợi ý có hình động, giao diện tối\n- Sửa lỗi: chọn lại tường bo góc, xoay bản vẽ đúng tâm, Trợ lý trả lời câu gõ tay",
-      "release_notes_version": "2.1.6",
+      "latest_version": "2.2.9",
+      "release_notes": "",
+      "release_notes_version": "2.2.9",
       "video_update_url": "https://youtu.be/YXwGER4SMtA",
       "icon_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/icons/betagon_layout_128.png",
       "video_intro_url": "https://youtu.be/LvrpEiOEnF4",
@@ -810,10 +810,10 @@
     }
   ],
   "channel": "stable",
-  "manifest_version": "admin-v2-1796673609197",
+  "manifest_version": "admin-v2-1796717751751",
   "repository_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/",
   "center_min_version": "0.17.5",
-  "generated_at": "2026-12-07T20:00:09.197Z",
+  "generated_at": "2026-12-08T08:15:51.751Z",
   "guides": [
     {
       "id": 2,
