@@ -27,9 +27,9 @@
       "checksum_sha256": "",
       "min_sketchup_version": 2021,
       "max_sketchup_version": 2027,
-      "latest_version": "2.3.0",
-      "release_notes": "Các Update Betagon Layout từ 2.1.5 tới 2.3.0\n- Thêm phối cảnh mặt cắt\n- Điều chỉnh nét cắt chéo tự do hoặc cắt theo cạnh\n- Tự động ghi chú cấu kiện chi tiết ván\n- Kí hiệu cánh mở cho các dạng hình phức tạp,.\nVà 1001 Update khác chi tiết xem trong ảnh \nTải và trải nghiệm BTG Layout - Công cụ tự động trình bày bản vẽ kĩ thuật nội thất.",
-      "release_notes_version": "2.3.0",
+      "latest_version": "2.3.7",
+      "release_notes": "Update BTG Layout 2.3.7\n- Dàn trang tự động có phối cảnh mặt cắt ngang / dọc / bằng, mỗi đồ một tờ\n- Trang tự động thống kê chi tiết cấu kiện dùng 4 phối cảnh, số theo từng hình, bấm đúp sửa số\n- Thêm ghi chú chi tiết cấu kiện, xoá số tự đánh lại STT, bảng xoá hàng và đổi thứ tự\n- Sửa lỗi: mặt cắt tích Hiện nét khuất không hiện gì\n- Sửa lỗi: đổi vật liệu làm mất số ghi chú\n- Sửa lỗi: danh mục bản vẽ tràn ra ngoài giấy khi đổi khổ giấy / khung\n- Sửa lỗi: danh mục bản vẽ cột quá hẹp, chữ xuống dòng từng ký tự\n- Tiếng Trung 中文: giao diện, cài đặt, trợ lý, Font chữ Trung cho PDF / DXF\n- Mẫu chuẩn Trung Quốc GB/T: khung tên GB/T 10609.1, chữ 仿宋, dim GB/T 50001\n- Mặt bằng concept hệ inch (Mỹ): dim feet-inch, diện tích ft², gõ 12'6\"",
+      "release_notes_version": "2.3.7",
       "video_update_url": "https://youtu.be/YXwGER4SMtA",
       "icon_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/icons/betagon_layout_128.png",
       "video_intro_url": "https://youtu.be/LvrpEiOEnF4",
@@ -884,10 +884,10 @@
     }
   ],
   "channel": "stable",
-  "manifest_version": "admin-v2-1796790791392",
+  "manifest_version": "admin-v2-1796887364937",
   "repository_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/",
   "center_min_version": "0.17.5",
-  "generated_at": "2026-12-09T04:33:11.392Z",
+  "generated_at": "2026-12-10T07:22:44.937Z",
   "guides": [
     {
       "id": 2,
