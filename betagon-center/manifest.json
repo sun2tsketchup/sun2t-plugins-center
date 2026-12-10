@@ -149,7 +149,7 @@
       "published": true,
       "loader_file": "betagon_architect.rb",
       "folder": "betagon_architect",
-      "latest_version": "1.4.1",
+      "latest_version": "1.5.3",
       "min_sketchup_version": 2021,
       "max_sketchup_version": 2027,
       "description": "Plugin thiết kế kiến trúc 2D, tự động đồng bộ 3D với SketchUp (Tương tự Revit), Tự động triển khai bản vẽ (Beta),..",
@@ -175,8 +175,8 @@
         "vi": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/guides/betagon_architect/betagon_architect_vi_mx43smx5.pdf",
         "en": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/guides/betagon_architect/betagon_architect_en_mx43su7u.pdf"
       },
-      "release_notes": "BTG Architect 1.4.1\n- Bám mái (AT): đẩy đỉnh tường kịch theo dốc mái, bấm lại để nhả\n- Xuất CAD, PDF mặt đứng, mặt cắt chỉ còn nét nhìn thấy (bỏ nét khuất)\n- Bấm cạnh mái gõ độ dốc ngay tại chỗ\n- Vách kính chân cao hiện nét thấy lỗ tường như cửa sổ\n- Sửa lỗi tường thu hồi lòi lên mái\n- Bấm lệnh vẽ: bảng thông số tự mở, nhập trước rồi vẽ; có ảnh xem trước\n- Chân cửa tính từ cote tầng + độ chênh; copy sang tầng khác nhận thông số tầng đó\n- Lệnh Hatch (HA) và Hút thuộc tính (MA)\n- Mái nhập độ dốc từng cạnh, đầu hồi (mái Thái)\n- Mặt bậc thang: ốp đá, mũi đua, cổ bậc, vật liệu; thang xoắn liền bản\n- Pick theo cạnh khi phác sàn, thang\n- Vách kính tự khoét tường + bảng chi tiết; bảng chọn mẫu cửa\n- Chọn tầng cho cấu kiện; sửa cao bên SketchUp tự cập nhật\n- Sửa lỗi sàn tầng trên mất trong 3D",
-      "release_notes_version": "1.4.1",
+      "release_notes": "BTG Architect V1.5.3\n- Cửa đi, cửa sổ dựng bằng vách kính giống chi tiết cửa CAD\n- Mẫu cửa có sẵn: cửa 4 cánh, 2 cánh, cửa sổ, pano gỗ, cửa lùa\n- Lưới vách kính theo kích thước từng ô (gõ như CAD)\n- Song kính, pano gỗ, màu khung, chỉ viền cửa cổ điển\n- Chỉ vòm trên tường; sửa lỗi đầu hồi lấp ban công tum\n- Dầm vòm (VC), chỉ cửa (PZ), phào ngang (PN), khung lam (KL)\n- Sàn hạ cốt: đồ, tường, cửa tự hạ theo\n- Cao độ tầng từ mặt cắt CAD; sàn phòng theo chữ cote\n- Đọc CAD chuẩn hơn: tường (TC), trục (GC), cột tròn, trụ rào (CT)\n- Nhập CAD tách từng mặt bằng theo tên; cột, phòng từ CAD\n- Mái ngói: ghép mái (NM), lỗ mái (LM), i%, gắn tường lên mái (AA), xuyên mái (XM)\n- Cửa sổ lồi (CL), sửa ô vách kính (CK)\n- Lan can thang liền mạch, cột cổ điển\n- Hatch lên bề mặt đối tượng SketchUp, giữ nét thấy, nét cắt\n- Mái nhập Cao mái, độ dốc tự tính\n- Sàn bấm trong tường ăn mép trong (tuỳ chọn mép ngoài, tim tường)\n- Dầm xiên nối nhau bắt khít, không hở khe\n- Ô thủng tường không cánh (OT): chữ nhật, tròn, đa giác, vòm…\n- Trát vữa hoàn thiện (TV) cho tường, dầm, đáy sàn\n- Hatch đối tượng SketchUp theo Group / Component, vật liệu hoặc Tag\n- Nút ⚙ chỉnh từng mẫu hatch; nhập mẫu hatch .pat\n- Mặt cắt gấ",
+      "release_notes_version": "1.5.3",
       "web": {
         "badge": "new"
       },
@@ -884,10 +884,10 @@
     }
   ],
   "channel": "stable",
-  "manifest_version": "admin-v2-1796887364937",
+  "manifest_version": "admin-v2-1796891309311",
   "repository_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/",
   "center_min_version": "0.17.5",
-  "generated_at": "2026-12-10T07:22:44.937Z",
+  "generated_at": "2026-12-10T08:28:29.311Z",
   "guides": [
     {
       "id": 2,
