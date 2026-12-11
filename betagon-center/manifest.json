@@ -27,9 +27,9 @@
       "checksum_sha256": "",
       "min_sketchup_version": 2021,
       "max_sketchup_version": 2027,
-      "latest_version": "2.4.0",
-      "release_notes": "Layout 2.4.0\n- Bắt điểm và nhập kích thước cho vẽ vùng chọn chi tiết\n- Fix lỗi hiển thị mm trên hê mẫu inch",
-      "release_notes_version": "2.4.0",
+      "latest_version": "2.4.6",
+      "release_notes": "- Fix lỗi k hiện thị texture với phối cảnh mặt cắt ( ae đang bị thì mở file lên, bấm nút đồng bộ bản vẽ nhé )\n- Fix k hiển thị nét viền của kí hiệu led bằng ảnh trong suốt.",
+      "release_notes_version": "2.4.6",
       "video_update_url": "https://youtu.be/YXwGER4SMtA",
       "icon_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/icons/betagon_layout_128.png",
       "video_intro_url": "https://youtu.be/LvrpEiOEnF4",
@@ -884,10 +884,10 @@
     }
   ],
   "channel": "stable",
-  "manifest_version": "admin-v2-1796982211213",
+  "manifest_version": "admin-v2-1797023193730",
   "repository_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/",
   "center_min_version": "0.17.5",
-  "generated_at": "2026-12-11T09:43:31.213Z",
+  "generated_at": "2026-12-11T21:06:33.730Z",
   "guides": [
     {
       "id": 2,
