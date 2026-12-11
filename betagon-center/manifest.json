@@ -769,7 +769,7 @@
       "server_managed": true,
       "download_url": "",
       "checksum_sha256": "",
-      "price_vnd": 0,
+      "price_vnd": 159000,
       "max_devices": 1,
       "min_sketchup_version": 2021,
       "max_sketchup_version": 2027,
@@ -778,7 +778,29 @@
       "video_intro_url": "",
       "video_update_url": "",
       "freemium": false,
-      "sort_order": 8
+      "sort_order": 8,
+      "purchase_plans": [
+        {
+          "key": "stair_1",
+          "name": "Gói 1 máy",
+          "price_vnd": 159000,
+          "device_slots": 1
+        },
+        {
+          "key": "stair_2",
+          "name": "Gói 2 máy",
+          "price_vnd": 229000,
+          "device_slots": 2
+        },
+        {
+          "key": "stair_3",
+          "name": "Gói 3 máy",
+          "price_vnd": 329000,
+          "device_slots": 3
+        }
+      ],
+      "account_device_cap": 9999,
+      "default_plan_key": "stair_1"
     },
     {
       "slug": "betagon_smart_face",
@@ -979,10 +1001,10 @@
     }
   ],
   "channel": "stable",
-  "manifest_version": "admin-v2-1797024162945",
+  "manifest_version": "admin-v2-1797024428404",
   "repository_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/",
   "center_min_version": "0.17.5",
-  "generated_at": "2026-12-11T21:22:42.945Z",
+  "generated_at": "2026-12-11T21:27:08.404Z",
   "guides": [
     {
       "id": 2,
