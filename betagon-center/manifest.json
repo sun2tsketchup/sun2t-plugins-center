@@ -773,11 +773,13 @@
       "max_devices": 1,
       "min_sketchup_version": 2021,
       "max_sketchup_version": 2027,
-      "latest_version": "",
+      "latest_version": "1.0.1",
       "icon_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/icons/betagon_stair_128.png",
       "video_intro_url": "",
       "video_update_url": "",
       "freemium": false,
+      "release_notes": "",
+      "release_notes_version": "1.0.1",
       "sort_order": 8,
       "purchase_plans": [
         {
@@ -1001,10 +1003,10 @@
     }
   ],
   "channel": "stable",
-  "manifest_version": "admin-v2-1797024428404",
+  "manifest_version": "admin-v2-1797024581535",
   "repository_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/",
   "center_min_version": "0.17.5",
-  "generated_at": "2026-12-11T21:27:08.404Z",
+  "generated_at": "2026-12-11T21:29:41.535Z",
   "guides": [
     {
       "id": 2,
