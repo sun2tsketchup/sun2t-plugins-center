@@ -149,7 +149,7 @@
       "published": true,
       "loader_file": "betagon_architect.rb",
       "folder": "betagon_architect",
-      "latest_version": "1.5.3",
+      "latest_version": "1.5.8",
       "min_sketchup_version": 2021,
       "max_sketchup_version": 2027,
       "description": "Plugin thiết kế kiến trúc 2D, tự động đồng bộ 3D với SketchUp (Tương tự Revit), Tự động triển khai bản vẽ (Beta),..",
@@ -175,8 +175,8 @@
         "vi": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/guides/betagon_architect/betagon_architect_vi_mx43smx5.pdf",
         "en": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/guides/betagon_architect/betagon_architect_en_mx43su7u.pdf"
       },
-      "release_notes": "BTG Architect V1.5.3\n- Cửa đi, cửa sổ dựng bằng vách kính giống chi tiết cửa CAD\n- Mẫu cửa có sẵn: cửa 4 cánh, 2 cánh, cửa sổ, pano gỗ, cửa lùa\n- Lưới vách kính theo kích thước từng ô (gõ như CAD)\n- Song kính, pano gỗ, màu khung, chỉ viền cửa cổ điển\n- Chỉ vòm trên tường; sửa lỗi đầu hồi lấp ban công tum\n- Dầm vòm (VC), chỉ cửa (PZ), phào ngang (PN), khung lam (KL)\n- Sàn hạ cốt: đồ, tường, cửa tự hạ theo\n- Cao độ tầng từ mặt cắt CAD; sàn phòng theo chữ cote\n- Đọc CAD chuẩn hơn: tường (TC), trục (GC), cột tròn, trụ rào (CT)\n- Nhập CAD tách từng mặt bằng theo tên; cột, phòng từ CAD\n- Mái ngói: ghép mái (NM), lỗ mái (LM), i%, gắn tường lên mái (AA), xuyên mái (XM)\n- Cửa sổ lồi (CL), sửa ô vách kính (CK)\n- Lan can thang liền mạch, cột cổ điển\n- Hatch lên bề mặt đối tượng SketchUp, giữ nét thấy, nét cắt\n- Mái nhập Cao mái, độ dốc tự tính\n- Sàn bấm trong tường ăn mép trong (tuỳ chọn mép ngoài, tim tường)\n- Dầm xiên nối nhau bắt khít, không hở khe\n- Ô thủng tường không cánh (OT): chữ nhật, tròn, đa giác, vòm…\n- Trát vữa hoàn thiện (TV) cho tường, dầm, đáy sàn\n- Hatch đối tượng SketchUp theo Group / Component, vật liệu hoặc Tag\n- Nút ⚙ chỉnh từng mẫu hatch; nhập mẫu hatch .pat\n- Mặt cắt gấ",
-      "release_notes_version": "1.5.3",
+      "release_notes": "BTG Architect V1.5.8\n- Tab Sửa: Scale (2 điểm / hệ số), Array (thẳng / tròn), Nhóm, Component liên kết\n- Thư viện thêm 77 món: bồn nước, trang trí, rèm thảm, đồ bếp, chậu rửa\n- Mái mặc định dày 100, trắng, lớp trên ảnh ngói; nối mái chỉ mái đã chọn\n- Hiển thị, màu riêng từng bản vẽ; phạm vi nhìn mặt bằng (cao độ cắt, nhìn xuống)\n- Vách kính trơn mặc định, chọn mẫu sẵn / mẫu đã lưu, không trát vữa\n- Chỉ tường (rãnh); bỏ Vòm cuốn, Lỗ mái, Xuyên mái\n- Nút sửa hiện cam khi chọn đúng đối tượng\n- Hatch model SketchUp đủ thông số; mặt bằng cắt qua model SketchUp\n- Zoom trang giấy mượt hơn\n- nhập PDF, tab Hay dùng, phác mái + lỗ mái, độ dốc từng cạnh, 12 bộ màu, cửa vòm\n-  tủ bếp I/L/U/G, đồng bộ trực tiếp SketchUp, khung lam, ốp lát, sàn gỗ so le\n-  bậc chọn hướng bằng cạnh, kéo cạnh sàn\n- sửa trát vữa dầm xiên, dầm giao",
+      "release_notes_version": "1.5.8",
       "web": {
         "badge": "new"
       },
@@ -884,10 +884,10 @@
     }
   ],
   "channel": "stable",
-  "manifest_version": "admin-v2-1796929893127",
+  "manifest_version": "admin-v2-1796982211213",
   "repository_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/",
   "center_min_version": "0.17.5",
-  "generated_at": "2026-12-10T19:11:33.127Z",
+  "generated_at": "2026-12-11T09:43:31.213Z",
   "guides": [
     {
       "id": 2,
