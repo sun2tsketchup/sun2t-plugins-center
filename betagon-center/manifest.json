@@ -504,7 +504,7 @@
       "published": true,
       "loader_file": "betagon_sun.rb",
       "folder": "betagon_sun",
-      "latest_version": "1.0.1",
+      "latest_version": "1.1.1",
       "min_sketchup_version": 2021,
       "max_sketchup_version": 2027,
       "description": "Mô phỏng quỹ đạo mặt trời, bóng đổ, giờ nắng, hoa gió và khí hậu ngay trong SketchUp với vị trí địa lí, thời gian chính xác.",
@@ -517,10 +517,10 @@
       "trial_policy_version": "2.9",
       "requires_restart": true,
       "hot_reload": false,
-      "download_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/packages/Betagon_Sun_V1.0.1.rbz",
-      "checksum_sha256": "90cfb98e9b6c5dd9508ec1b9c1d170b5facdc461fe4a19883a4d9972c7a619f8",
-      "release_notes": "fix lỗi load plugin",
-      "release_notes_version": "1.0.1",
+      "download_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/packages/Betagon_Sun_V1.1.1.rbz",
+      "checksum_sha256": "561e2b26b9d06e52a030e14375ba21951fd6df66a36313f6ce70a5932ea8f015",
+      "release_notes": "Update tính năng trình bày khí hậu đẹp mắt, nhiều mẫu lựa chọn",
+      "release_notes_version": "1.1.1",
       "web": {
         "badge": "new",
         "tagline": "Mô phỏng quỹ đạo mặt trời, bóng đổ, giờ nắng, hoa gió và khí hậu ngay trong SketchUp với vị trí địa lí, thời gian chính xác.",
@@ -1003,10 +1003,10 @@
     }
   ],
   "channel": "stable",
-  "manifest_version": "admin-v2-1797024581535",
+  "manifest_version": "admin-v2-1797026778270",
   "repository_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/",
   "center_min_version": "0.17.5",
-  "generated_at": "2026-12-11T21:29:41.535Z",
+  "generated_at": "2026-12-11T22:06:18.270Z",
   "guides": [
     {
       "id": 2,
