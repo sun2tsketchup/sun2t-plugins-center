@@ -1031,14 +1031,101 @@
       "trial_policy_version": "2.9",
       "requires_restart": false,
       "hot_reload": true,
+      "web": {
+        "badge": "new",
+        "tagline": "Di chuyển trong mô hình SketchUp trải nghiệm các tư thế tiêu chuẩn, kiểm tra khônng gian và kích thước",
+        "tagline_en": "Di chuyển trong mô hình SketchUp trải nghiệm các tư thế tiêu chuẩn, kiểm tra khônng gian và kích thước",
+        "free_note": "Miễn phí hoàn toàn, tải và cập nhật qua Betagon Center.",
+        "free_note_en": "Completely free. Install and update through Betagon Center.",
+        "features": [
+          [
+            "Đi bộ như chơi game",
+            "WASD đi, Shift chạy, Space nhảy, chuột ẩn và nhìn theo chuột, trọng lực, va chạm, lên xuống cầu thang",
+            "Game-style walking",
+            "WASD to walk, Shift to run, Space to jump, hidden mouse look, gravity, collision, stairs"
+          ],
+          [
+            "5 nhân vật",
+            "Kiến trúc sư, nữ, trẻ em, người ngồi xe lăn, đặc nhiệm; bấm R để đổi, F đổi đồ cầm, mỗi nhân vật có âm thanh riêng",
+            "5 characters",
+            "Architect, woman, child, wheelchair user, special forces; R switches, F swaps items, each with its own sounds"
+          ],
+          [
+            "Kiểm tra lối đi xe lăn",
+            "ầm mắt 1.18 m, xe rộng 0.70 m, báo cửa hẹp, bậc cao hơn 2 cm, dốc hơn 1/12 (QCVN 10:2024/BXD)",
+            "Wheelchair route check",
+            "Eye height 1.18 m, 0.70 m wide chair, flags narrow doors, steps over 2 cm and slopes over 1/12"
+          ],
+          [
+            "Thước đo và bản vẽ trên tay",
+            "Tay cầm bản vẽ mặt bằng thu nhỏ và thước đo khoảng cách tới vật phía trước",
+            "Plan and ruler in hand",
+            "Hold a mini floor plan and a ruler that measures the distance ahead"
+          ],
+          [
+            "Lưu Scene và chụp ảnh",
+            "Bấm C lưu Scene tại chỗ đứng, bật Chụp ảnh để lưu JPG / PNG tới 4K, xem lại và xuất lại sau khi thoát",
+            "Scenes and photos",
+            "Press C to save a Scene, turn on Photos for JPG / PNG up to 4K, review and re-export after the walk"
+          ],
+          [
+            "Ngồi, nằm, zoom",
+            "Ctrl ngồi, X nằm, Z giữ để zoom; tầm mắt đứng / ngồi / nằm theo chiều cao người Việt",
+            "Sit, lie, zoom",
+            "Ctrl to sit, X to lie down, hold Z to zoom; eye heights by average Vietnamese height"
+          ]
+        ],
+        "gallery": [
+          [
+            "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/web/betagon_kts/mxk8wi0s_BTG_KTS_1_bia.jpg",
+            "",
+            ""
+          ],
+          [
+            "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/web/betagon_kts/mxk8wrto_BTG_KTS_1_bia_EN.jpg",
+            "",
+            ""
+          ],
+          [
+            "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/web/betagon_kts/mxk8ww4r_BTG_KTS_2_nhan_vat.jpg",
+            "",
+            ""
+          ],
+          [
+            "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/web/betagon_kts/mxk8x05q_BTG_KTS_2_nhan_vat_EN.jpg",
+            "",
+            ""
+          ],
+          [
+            "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/web/betagon_kts/mxk8x66k_BTG_KTS_3_xe_lan.jpg",
+            "",
+            ""
+          ],
+          [
+            "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/web/betagon_kts/mxk8xad4_BTG_KTS_4_dieu_khien.jpg",
+            "",
+            ""
+          ],
+          [
+            "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/web/betagon_kts/mxk8xecg_BTG_KTS_4_dieu_khien_EN.jpg",
+            "",
+            ""
+          ],
+          [
+            "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/web/betagon_kts/mxk8xhn7_BTG_KTS_5_cai_dat_EN.jpg",
+            "",
+            ""
+          ]
+        ]
+      },
       "sort_order": 99
     }
   ],
   "channel": "stable",
-  "manifest_version": "admin-v2-1797069306468",
+  "manifest_version": "admin-v2-1797069756344",
   "repository_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/",
   "center_min_version": "0.17.5",
-  "generated_at": "2026-12-12T09:57:03.311Z",
+  "generated_at": "2026-12-12T10:02:36.344Z",
   "guides": [
     {
       "id": 2,
