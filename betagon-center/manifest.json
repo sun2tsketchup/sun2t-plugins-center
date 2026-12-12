@@ -1038,7 +1038,7 @@
   "manifest_version": "admin-v2-1797069306468",
   "repository_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/",
   "center_min_version": "0.17.5",
-  "generated_at": "2026-12-12T09:55:06.468Z",
+  "generated_at": "2026-12-12T09:57:03.311Z",
   "guides": [
     {
       "id": 2,
@@ -1073,14 +1073,13 @@
     "author": "Nguyễn Văn Thanh",
     "donate_text": "Nếu plugin giúp ích cho công việc của bạn, hãy ủng hộ Betagon một ly cà phê để chúng mình có thêm động lực phát triển. Cảm ơn bạn!",
     "donate_text_en": "If the plugins help your work, buy Betagon a coffee to keep development going. Thank you!",
-    "hero_image": "assets/img/web/hero_system.jpg",
+    "hero_image": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/web/site/mxk8p9l1_fd08c82c-2439-4b70-bed6-09211127e45f.png",
     "contact_qr": "assets/img/qr_zalo_thanh.png",
     "donate_qr": "assets/img/qr_donate.png",
     "zalo_url": "https://zalo.me/g/rkagf7cvowt17pmlo0f9",
     "featured": [
       "betagon_layout",
-      "betagon_cnc",
-      "betagon_architect"
+      "betagon_kts"
     ],
     "hidden_slugs": [
       "betagon_su_to_cad"
