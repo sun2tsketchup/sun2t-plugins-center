@@ -1009,13 +1009,36 @@
       "requires_restart": true,
       "icon_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/icons/betagon_cabinet_door_128.png",
       "sort_order": 12
+    },
+    {
+      "slug": "betagon_kts",
+      "name": "BTG KTS",
+      "category": "Other",
+      "type": "free",
+      "published": true,
+      "loader_file": "betagon_kts.rb",
+      "folder": "betagon_kts",
+      "latest_version": "",
+      "min_sketchup_version": 2021,
+      "max_sketchup_version": 2027,
+      "description": "Di chuyển trong mô hình SketchUp ở góc nhìn thứ nhất như chơi game: 5 nhân vật (kiến trúc sư, nữ, trẻ em, người ngồi xe lăn, đặc nhiệm) cầm đồ riêng và có âm thanh, bấm R để đổi NV. Trọng lực, va chạm, lên xuống cầu thang, ngồi, nằm, zoom, thước đo khoảng cách. Chế độ xe lăn kiểm tra cửa hẹp, bậc, dốc theo QCVN 10:2024/BXD. Bấm C lưu Scene, bật Chụp ảnh để lưu ảnh tới 4K. Khung điều khiển khoá chuột, không nhảy sang lệnh vẽ.",
+      "icon_url": "",
+      "video_intro_url": "",
+      "video_update_url": "",
+      "trial_enabled": false,
+      "trial_minutes": 0,
+      "trial_hours": 0,
+      "trial_policy_version": "2.9",
+      "requires_restart": false,
+      "hot_reload": true,
+      "sort_order": 99
     }
   ],
   "channel": "stable",
-  "manifest_version": "admin-v2-1797063275733",
+  "manifest_version": "admin-v2-1797069299682",
   "repository_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/",
   "center_min_version": "0.17.5",
-  "generated_at": "2026-12-12T08:14:35.733Z",
+  "generated_at": "2026-12-12T09:54:59.682Z",
   "guides": [
     {
       "id": 2,
