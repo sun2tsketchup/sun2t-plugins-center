@@ -789,6 +789,77 @@
         }
       ],
       "video_intro_url_en": "https://youtu.be/K68o2vNoJXo",
+      "web": {
+        "badge": "new",
+        "tagline": "Thiết kế và dựng cầu thang 3D ngay trong SketchUp: 21 mẫu, 8 kiểu thang, 12 kiểu lan can, chọn mẫu và nhập chiều cao tầng là có cầu thang hoàn chỉnh.",
+        "tagline_en": "Design and build 3D staircases right inside SketchUp: 21 presets, 8 stair types, 12 railing styles. Pick a preset, type the floor height and get a complete staircase.",
+        "free_note": "Dùng thử miễn phí 3 ngày, đủ tính năng. Cài và kích hoạt qua Betagon Center.",
+        "free_note_en": "Free 3-day trial with every feature. Install and activate through Betagon Center.",
+        "features": [
+          [
+            "21 mẫu, 8 kiểu thang",
+            "Thẳng, chiếu nghỉ, chữ L, chữ U, bậc quạt, xoắn ốc, cong. Mẫu kính, đá, gỗ, sắt đúc, tân cổ điển, bấm là nạp đủ thông số",
+            "",
+            ""
+          ],
+          [
+            "Thang theo mặt bằng tự vẽ",
+            "ẽ mỗi bậc một mặt trong SketchUp, chọn chiều đi lên, cao bậc, kết cấu, lan can, thang dựng đúng trên mặt bằng",
+            "",
+            ""
+          ],
+          [
+            "Kết cấu, lan can, vật liệu đủ kiểu",
+            "6 kết cấu, 12 lan can, 6 kiểu tay vịn, 11 bộ vật liệu, bậc đầu loe tai cong, đèn LED mũi bậc. Mỗi thông số có hình minh hoạ động",
+            "",
+            ""
+          ],
+          [
+            "Tự tính số bậc, kiểm tra độ dễ đi",
+            "Nhập chiều cao tầng, plugin tính số bậc, cao bậc, kiểm tra 2h + b, mặt bằng đánh số từng bậc",
+            "",
+            ""
+          ],
+          [
+            "Click đặt, khớp lỗ sàn, sửa nhanh",
+            "Click chân thang và hướng đi lên, tự khớp vào lỗ thang và lấy chiều cao tầng, chọn lại thang để lấy thông số và Cập nhật",
+            "",
+            ""
+          ]
+        ],
+        "gallery": [
+          [
+            "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/web/betagon_stair/mxkb551f_cover_1600x900.jpg",
+            "",
+            ""
+          ],
+          [
+            "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/web/betagon_stair/mxkb5amt_tab_1_studio.jpg",
+            "",
+            ""
+          ],
+          [
+            "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/web/betagon_stair/mxkb5ee3_tab_2_mau_kieu_thang.jpg",
+            "",
+            ""
+          ],
+          [
+            "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/web/betagon_stair/mxkb7o5b_tab_3_mat_bang_ve.jpg",
+            "",
+            ""
+          ],
+          [
+            "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/web/betagon_stair/mxkbbv5i_tab_5_dat_khop_sua.jpg",
+            "",
+            ""
+          ],
+          [
+            "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/web/betagon_stair/mxkbbz2f_tab_4_ket_cau_lan_can.jpg",
+            "",
+            ""
+          ]
+        ]
+      },
       "sort_order": 8,
       "purchase_plans": [
         {
@@ -1126,10 +1197,10 @@
     }
   ],
   "channel": "stable",
-  "manifest_version": "admin-v2-1797070874745",
+  "manifest_version": "admin-v2-1797073792706",
   "repository_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/",
   "center_min_version": "0.17.5",
-  "generated_at": "2026-12-12T10:21:14.745Z",
+  "generated_at": "2026-12-12T11:09:52.706Z",
   "guides": [
     {
       "id": 2,
