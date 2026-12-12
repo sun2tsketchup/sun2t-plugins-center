@@ -783,10 +783,12 @@
       "video_intro_list": [
         {
           "vi": "https://youtu.be/jd3KIwF2k84",
-          "en": "",
-          "title": "BTG Stair 1.0.2 | Thiết kế cầu thang 3D trong SketchUp chỉ vài cú bấm"
+          "en": "https://youtu.be/K68o2vNoJXo",
+          "title": "BTG Stair 1.0.2 | Thiết kế cầu thang 3D trong SketchUp chỉ vài cú bấm",
+          "title_en": "BTG Stair 1.0.2 | Design 3D staircases in SketchUp in a few clicks"
         }
       ],
+      "video_intro_url_en": "https://youtu.be/K68o2vNoJXo",
       "sort_order": 8,
       "purchase_plans": [
         {
@@ -1010,10 +1012,10 @@
     }
   ],
   "channel": "stable",
-  "manifest_version": "admin-v2-1797063171834",
+  "manifest_version": "admin-v2-1797063275733",
   "repository_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/",
   "center_min_version": "0.17.5",
-  "generated_at": "2026-12-12T08:12:51.834Z",
+  "generated_at": "2026-12-12T08:14:35.733Z",
   "guides": [
     {
       "id": 2,
