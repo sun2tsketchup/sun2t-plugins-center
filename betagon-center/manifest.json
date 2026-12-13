@@ -27,9 +27,9 @@
       "checksum_sha256": "",
       "min_sketchup_version": 2021,
       "max_sketchup_version": 2027,
-      "latest_version": "2.4.6",
-      "release_notes": "- Fix lỗi k hiện thị texture với phối cảnh mặt cắt ( ae đang bị thì mở file lên, bấm nút đồng bộ bản vẽ nhé )\n- Fix k hiển thị nét viền của kí hiệu led bằng ảnh trong suốt.",
-      "release_notes_version": "2.4.6",
+      "latest_version": "2.5.0",
+      "release_notes": "Update 2.5.0\n- Tách / ghép bảng thống kê, tự dàn đều trên trang\n- Dim phối cảnh tự động (rộng / sâu / cao, số thật)\n- File .bglayout nhẹ hơn ~60%\n- Trích chi tiết: bắt điểm, gõ bán kính / kích thước\n- Mặt bằng concept hệ inch đầy đủ ft-in\n- Sửa kéo dim tự động bỏ cạnh trong / thiếu đoạn\n- Sửa kéo nét cắt làm bản vẽ nhảy chỗ\n- Sửa phối cảnh mặt cắt mất vân, LED khung đen, vân nặng ra màu trơn\n- Sửa danh sách Chọn tờ nhảy lên đầu, ghi chú quay trái căn sai",
+      "release_notes_version": "2.5.0",
       "video_update_url": "https://youtu.be/YXwGER4SMtA",
       "icon_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/icons/betagon_layout_128.png",
       "video_intro_url": "https://youtu.be/LvrpEiOEnF4",
@@ -1197,10 +1197,10 @@
     }
   ],
   "channel": "stable",
-  "manifest_version": "admin-v2-1797073792706",
+  "manifest_version": "admin-v2-1797180348553",
   "repository_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/",
   "center_min_version": "0.17.5",
-  "generated_at": "2026-12-12T11:09:52.706Z",
+  "generated_at": "2026-12-13T16:45:48.553Z",
   "guides": [
     {
       "id": 2,
