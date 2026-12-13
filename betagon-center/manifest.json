@@ -367,6 +367,120 @@
       "sort_order": 3
     },
     {
+      "slug": "betagon_kts",
+      "name": "BTG KTS",
+      "category": "Other",
+      "type": "free",
+      "published": true,
+      "loader_file": "betagon_kts.rb",
+      "folder": "betagon_kts",
+      "latest_version": "1.7.3",
+      "min_sketchup_version": 2021,
+      "max_sketchup_version": 2027,
+      "description": "Di chuyển trong mô hình SketchUp ở góc nhìn thứ nhất như chơi game: 5 nhân vật (kiến trúc sư, nữ, trẻ em, người ngồi xe lăn, đặc nhiệm) cầm đồ riêng và có âm thanh, bấm R để đổi NV. Trọng lực, va chạm, lên xuống cầu thang, ngồi, nằm, zoom, thước đo khoảng cách. Chế độ xe lăn kiểm tra cửa hẹp, bậc, dốc theo QCVN 10:2024/BXD. Bấm C lưu Scene, bật Chụp ảnh để lưu ảnh tới 4K. Khung điều khiển khoá chuột, không nhảy sang lệnh vẽ.",
+      "icon_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/icons/betagon_kts_128.png",
+      "video_intro_url": "",
+      "video_update_url": "",
+      "trial_enabled": false,
+      "trial_minutes": 0,
+      "trial_hours": 0,
+      "trial_policy_version": "2.9",
+      "requires_restart": false,
+      "hot_reload": true,
+      "web": {
+        "badge": "new",
+        "tagline": "Di chuyển trong mô hình SketchUp trải nghiệm các tư thế tiêu chuẩn, kiểm tra khônng gian và kích thước",
+        "tagline_en": "Di chuyển trong mô hình SketchUp trải nghiệm các tư thế tiêu chuẩn, kiểm tra khônng gian và kích thước",
+        "free_note": "Miễn phí hoàn toàn, tải và cập nhật qua Betagon Center.",
+        "free_note_en": "Completely free. Install and update through Betagon Center.",
+        "features": [
+          [
+            "Đi bộ như chơi game",
+            "WASD đi, Shift chạy, Space nhảy, chuột ẩn và nhìn theo chuột, trọng lực, va chạm, lên xuống cầu thang",
+            "Game-style walking",
+            "WASD to walk, Shift to run, Space to jump, hidden mouse look, gravity, collision, stairs"
+          ],
+          [
+            "5 nhân vật",
+            "Kiến trúc sư, nữ, trẻ em, người ngồi xe lăn, đặc nhiệm; bấm R để đổi, F đổi đồ cầm, mỗi nhân vật có âm thanh riêng",
+            "5 characters",
+            "Architect, woman, child, wheelchair user, special forces; R switches, F swaps items, each with its own sounds"
+          ],
+          [
+            "Kiểm tra lối đi xe lăn",
+            "ầm mắt 1.18 m, xe rộng 0.70 m, báo cửa hẹp, bậc cao hơn 2 cm, dốc hơn 1/12 (QCVN 10:2024/BXD)",
+            "Wheelchair route check",
+            "Eye height 1.18 m, 0.70 m wide chair, flags narrow doors, steps over 2 cm and slopes over 1/12"
+          ],
+          [
+            "Thước đo và bản vẽ trên tay",
+            "Tay cầm bản vẽ mặt bằng thu nhỏ và thước đo khoảng cách tới vật phía trước",
+            "Plan and ruler in hand",
+            "Hold a mini floor plan and a ruler that measures the distance ahead"
+          ],
+          [
+            "Lưu Scene và chụp ảnh",
+            "Bấm C lưu Scene tại chỗ đứng, bật Chụp ảnh để lưu JPG / PNG tới 4K, xem lại và xuất lại sau khi thoát",
+            "Scenes and photos",
+            "Press C to save a Scene, turn on Photos for JPG / PNG up to 4K, review and re-export after the walk"
+          ],
+          [
+            "Ngồi, nằm, zoom",
+            "Ctrl ngồi, X nằm, Z giữ để zoom; tầm mắt đứng / ngồi / nằm theo chiều cao người Việt",
+            "Sit, lie, zoom",
+            "Ctrl to sit, X to lie down, hold Z to zoom; eye heights by average Vietnamese height"
+          ]
+        ],
+        "gallery": [
+          [
+            "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/web/betagon_kts/mxk8wi0s_BTG_KTS_1_bia.jpg",
+            "",
+            ""
+          ],
+          [
+            "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/web/betagon_kts/mxk8wrto_BTG_KTS_1_bia_EN.jpg",
+            "",
+            ""
+          ],
+          [
+            "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/web/betagon_kts/mxk8ww4r_BTG_KTS_2_nhan_vat.jpg",
+            "",
+            ""
+          ],
+          [
+            "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/web/betagon_kts/mxk8x05q_BTG_KTS_2_nhan_vat_EN.jpg",
+            "",
+            ""
+          ],
+          [
+            "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/web/betagon_kts/mxk8x66k_BTG_KTS_3_xe_lan.jpg",
+            "",
+            ""
+          ],
+          [
+            "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/web/betagon_kts/mxk8xad4_BTG_KTS_4_dieu_khien.jpg",
+            "",
+            ""
+          ],
+          [
+            "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/web/betagon_kts/mxk8xecg_BTG_KTS_4_dieu_khien_EN.jpg",
+            "",
+            ""
+          ],
+          [
+            "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/web/betagon_kts/mxk8xhn7_BTG_KTS_5_cai_dat_EN.jpg",
+            "",
+            ""
+          ]
+        ]
+      },
+      "download_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/packages/Betagon_KTS_V1.7.3.rbz",
+      "checksum_sha256": "43a0003694c4ba4d5938e361b2506f704627bea297ec44350c50eb613c5394bb",
+      "release_notes": "Di chuyển trong mô hình SketchUp trải nghiệm các tư thế tiêu chuẩn, kiểm tra khônng gian và kích thước",
+      "release_notes_version": "1.7.3",
+      "sort_order": 4
+    },
+    {
       "slug": "betagon_cnc",
       "name": "BTG CNC",
       "category": "Interior",
@@ -472,7 +586,7 @@
           ]
         ]
       },
-      "sort_order": 4,
+      "sort_order": 5,
       "purchase_plans": [
         {
           "key": "cnc_1",
@@ -601,7 +715,7 @@
         "vi": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/guides/betagon_sun/betagon_sun_vi_mwesqfs3.pdf",
         "en": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/guides/betagon_sun/betagon_sun_en_mwesr87a.pdf"
       },
-      "sort_order": 5
+      "sort_order": 6
     },
     {
       "slug": "betagon_converter",
@@ -690,7 +804,7 @@
         "en": "https://betagon-plugins.pages.dev/docs/Betagon_Converter_User_Guide_EN.pdf"
       },
       "freemium": false,
-      "sort_order": 6,
+      "sort_order": 7,
       "purchase_plans": [
         {
           "key": "converter_1",
@@ -713,39 +827,6 @@
       ],
       "account_device_cap": 9999,
       "default_plan_key": "converter_2"
-    },
-    {
-      "slug": "betagon_path_tools",
-      "name": "Betagon Path Tools",
-      "category": "Modeling",
-      "type": "free",
-      "published": true,
-      "loader_file": "Betagon_PathTools.rb",
-      "loader_candidates": [
-        "Sun2T_PathTools.rb"
-      ],
-      "folder": "Betagon_PathTools",
-      "folder_candidates": [
-        "Sun2T_PathTools"
-      ],
-      "latest_version": "1.3.1",
-      "min_sketchup_version": 2021,
-      "max_sketchup_version": 2027,
-      "description": "Rải đối tượng theo đường dẫn với nhiều chế độ khoảng cách và ngẫu nhiên.",
-      "download_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/packages/Betagon_PathTools_V1.3.1.rbz",
-      "checksum_sha256": "55af555643f30e5126580695b11adaf9e32c21254e0d2a01f2915d91556ee401",
-      "requires_restart": true,
-      "icon_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/icons/betagon_path_tools_128.png",
-      "release_notes": "update hỗ trợ từ SU 2021-2027",
-      "release_notes_version": "1.3.1",
-      "video_intro_url": "https://youtu.be/D1J7MkevNnA",
-      "video_update_url": "",
-      "hot_reload": false,
-      "guide_pdf": {
-        "vi": "https://betagon-plugins.pages.dev/docs/Betagon_PathTools_Huong_dan_VI_V1.0.2.pdf",
-        "en": "https://betagon-plugins.pages.dev/docs/Betagon_PathTools_User_Guide_EN_V1.0.2.pdf"
-      },
-      "sort_order": 7
     },
     {
       "slug": "betagon_stair",
@@ -885,6 +966,39 @@
       "default_plan_key": "stair_1"
     },
     {
+      "slug": "betagon_path_tools",
+      "name": "Betagon Path Tools",
+      "category": "Modeling",
+      "type": "free",
+      "published": true,
+      "loader_file": "Betagon_PathTools.rb",
+      "loader_candidates": [
+        "Sun2T_PathTools.rb"
+      ],
+      "folder": "Betagon_PathTools",
+      "folder_candidates": [
+        "Sun2T_PathTools"
+      ],
+      "latest_version": "1.3.1",
+      "min_sketchup_version": 2021,
+      "max_sketchup_version": 2027,
+      "description": "Rải đối tượng theo đường dẫn với nhiều chế độ khoảng cách và ngẫu nhiên.",
+      "download_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/packages/Betagon_PathTools_V1.3.1.rbz",
+      "checksum_sha256": "55af555643f30e5126580695b11adaf9e32c21254e0d2a01f2915d91556ee401",
+      "requires_restart": true,
+      "icon_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/icons/betagon_path_tools_128.png",
+      "release_notes": "update hỗ trợ từ SU 2021-2027",
+      "release_notes_version": "1.3.1",
+      "video_intro_url": "https://youtu.be/D1J7MkevNnA",
+      "video_update_url": "",
+      "hot_reload": false,
+      "guide_pdf": {
+        "vi": "https://betagon-plugins.pages.dev/docs/Betagon_PathTools_Huong_dan_VI_V1.0.2.pdf",
+        "en": "https://betagon-plugins.pages.dev/docs/Betagon_PathTools_User_Guide_EN_V1.0.2.pdf"
+      },
+      "sort_order": 9
+    },
+    {
       "slug": "betagon_smart_face",
       "name": "Betagon Smart Face",
       "category": "Modeling",
@@ -921,7 +1035,7 @@
       "trial_minutes": 0,
       "trial_hours": 0,
       "trial_policy_version": "2.9",
-      "sort_order": 8
+      "sort_order": 10
     },
     {
       "slug": "betagon_material",
@@ -950,7 +1064,7 @@
       "min_sketchup_version": 2021,
       "max_sketchup_version": 2027,
       "latest_version": "",
-      "sort_order": 9,
+      "sort_order": 11,
       "icon_url": "",
       "freemium": false
     },
@@ -987,7 +1101,7 @@
         "vi": "https://betagon-plugins.pages.dev/docs/Betagon_Rotate_Tools_V2.0.1_Huong_dan_su_dung.pdf",
         "en": "https://betagon-plugins.pages.dev/docs/Betagon_Rotate_Tools_V2.0.1_User_Guide_EN.pdf"
       },
-      "sort_order": 9
+      "sort_order": 12
     },
     {
       "slug": "betagon_ceiling",
@@ -1016,7 +1130,7 @@
       "min_sketchup_version": 2021,
       "max_sketchup_version": 2027,
       "latest_version": "",
-      "sort_order": 10,
+      "sort_order": 13,
       "icon_url": "",
       "freemium": false
     },
@@ -1042,7 +1156,7 @@
       "checksum_sha256": "",
       "requires_restart": true,
       "icon_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/icons/betagon_door_and_window_128.png",
-      "sort_order": 10
+      "sort_order": 14
     },
     {
       "slug": "betagon_faceme_2d",
@@ -1061,7 +1175,7 @@
       "requires_restart": true,
       "icon_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/icons/betagon_faceme_2d_128.png",
       "hot_reload": false,
-      "sort_order": 11
+      "sort_order": 15
     },
     {
       "slug": "betagon_cabinet_door",
@@ -1079,128 +1193,14 @@
       "checksum_sha256": "",
       "requires_restart": true,
       "icon_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/icons/betagon_cabinet_door_128.png",
-      "sort_order": 12
-    },
-    {
-      "slug": "betagon_kts",
-      "name": "BTG KTS",
-      "category": "Other",
-      "type": "free",
-      "published": true,
-      "loader_file": "betagon_kts.rb",
-      "folder": "betagon_kts",
-      "latest_version": "1.7.3",
-      "min_sketchup_version": 2021,
-      "max_sketchup_version": 2027,
-      "description": "Di chuyển trong mô hình SketchUp ở góc nhìn thứ nhất như chơi game: 5 nhân vật (kiến trúc sư, nữ, trẻ em, người ngồi xe lăn, đặc nhiệm) cầm đồ riêng và có âm thanh, bấm R để đổi NV. Trọng lực, va chạm, lên xuống cầu thang, ngồi, nằm, zoom, thước đo khoảng cách. Chế độ xe lăn kiểm tra cửa hẹp, bậc, dốc theo QCVN 10:2024/BXD. Bấm C lưu Scene, bật Chụp ảnh để lưu ảnh tới 4K. Khung điều khiển khoá chuột, không nhảy sang lệnh vẽ.",
-      "icon_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/icons/betagon_kts_128.png",
-      "video_intro_url": "",
-      "video_update_url": "",
-      "trial_enabled": false,
-      "trial_minutes": 0,
-      "trial_hours": 0,
-      "trial_policy_version": "2.9",
-      "requires_restart": false,
-      "hot_reload": true,
-      "web": {
-        "badge": "new",
-        "tagline": "Di chuyển trong mô hình SketchUp trải nghiệm các tư thế tiêu chuẩn, kiểm tra khônng gian và kích thước",
-        "tagline_en": "Di chuyển trong mô hình SketchUp trải nghiệm các tư thế tiêu chuẩn, kiểm tra khônng gian và kích thước",
-        "free_note": "Miễn phí hoàn toàn, tải và cập nhật qua Betagon Center.",
-        "free_note_en": "Completely free. Install and update through Betagon Center.",
-        "features": [
-          [
-            "Đi bộ như chơi game",
-            "WASD đi, Shift chạy, Space nhảy, chuột ẩn và nhìn theo chuột, trọng lực, va chạm, lên xuống cầu thang",
-            "Game-style walking",
-            "WASD to walk, Shift to run, Space to jump, hidden mouse look, gravity, collision, stairs"
-          ],
-          [
-            "5 nhân vật",
-            "Kiến trúc sư, nữ, trẻ em, người ngồi xe lăn, đặc nhiệm; bấm R để đổi, F đổi đồ cầm, mỗi nhân vật có âm thanh riêng",
-            "5 characters",
-            "Architect, woman, child, wheelchair user, special forces; R switches, F swaps items, each with its own sounds"
-          ],
-          [
-            "Kiểm tra lối đi xe lăn",
-            "ầm mắt 1.18 m, xe rộng 0.70 m, báo cửa hẹp, bậc cao hơn 2 cm, dốc hơn 1/12 (QCVN 10:2024/BXD)",
-            "Wheelchair route check",
-            "Eye height 1.18 m, 0.70 m wide chair, flags narrow doors, steps over 2 cm and slopes over 1/12"
-          ],
-          [
-            "Thước đo và bản vẽ trên tay",
-            "Tay cầm bản vẽ mặt bằng thu nhỏ và thước đo khoảng cách tới vật phía trước",
-            "Plan and ruler in hand",
-            "Hold a mini floor plan and a ruler that measures the distance ahead"
-          ],
-          [
-            "Lưu Scene và chụp ảnh",
-            "Bấm C lưu Scene tại chỗ đứng, bật Chụp ảnh để lưu JPG / PNG tới 4K, xem lại và xuất lại sau khi thoát",
-            "Scenes and photos",
-            "Press C to save a Scene, turn on Photos for JPG / PNG up to 4K, review and re-export after the walk"
-          ],
-          [
-            "Ngồi, nằm, zoom",
-            "Ctrl ngồi, X nằm, Z giữ để zoom; tầm mắt đứng / ngồi / nằm theo chiều cao người Việt",
-            "Sit, lie, zoom",
-            "Ctrl to sit, X to lie down, hold Z to zoom; eye heights by average Vietnamese height"
-          ]
-        ],
-        "gallery": [
-          [
-            "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/web/betagon_kts/mxk8wi0s_BTG_KTS_1_bia.jpg",
-            "",
-            ""
-          ],
-          [
-            "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/web/betagon_kts/mxk8wrto_BTG_KTS_1_bia_EN.jpg",
-            "",
-            ""
-          ],
-          [
-            "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/web/betagon_kts/mxk8ww4r_BTG_KTS_2_nhan_vat.jpg",
-            "",
-            ""
-          ],
-          [
-            "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/web/betagon_kts/mxk8x05q_BTG_KTS_2_nhan_vat_EN.jpg",
-            "",
-            ""
-          ],
-          [
-            "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/web/betagon_kts/mxk8x66k_BTG_KTS_3_xe_lan.jpg",
-            "",
-            ""
-          ],
-          [
-            "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/web/betagon_kts/mxk8xad4_BTG_KTS_4_dieu_khien.jpg",
-            "",
-            ""
-          ],
-          [
-            "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/web/betagon_kts/mxk8xecg_BTG_KTS_4_dieu_khien_EN.jpg",
-            "",
-            ""
-          ],
-          [
-            "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/web/betagon_kts/mxk8xhn7_BTG_KTS_5_cai_dat_EN.jpg",
-            "",
-            ""
-          ]
-        ]
-      },
-      "download_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/packages/Betagon_KTS_V1.7.3.rbz",
-      "checksum_sha256": "43a0003694c4ba4d5938e361b2506f704627bea297ec44350c50eb613c5394bb",
-      "release_notes": "Di chuyển trong mô hình SketchUp trải nghiệm các tư thế tiêu chuẩn, kiểm tra khônng gian và kích thước",
-      "release_notes_version": "1.7.3",
-      "sort_order": 99
+      "sort_order": 16
     }
   ],
   "channel": "stable",
-  "manifest_version": "admin-v2-1797180348553",
+  "manifest_version": "admin-v2-1797189972092",
   "repository_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/",
   "center_min_version": "0.17.5",
-  "generated_at": "2026-12-13T16:45:48.553Z",
+  "generated_at": "2026-12-13T19:26:12.092Z",
   "guides": [
     {
       "id": 2,
@@ -1272,7 +1272,7 @@
       "download_url": "",
       "checksum_sha256": "",
       "latest_version": "1.0.0",
-      "sort_order": 13,
+      "sort_order": 17,
       "icon_url": "",
       "price_vnd": 0,
       "max_devices": 1,
@@ -1307,7 +1307,7 @@
           ]
         ]
       },
-      "sort_order": 14,
+      "sort_order": 18,
       "download_url": "",
       "checksum_sha256": "",
       "addon_download_path": "/api/addon-download/betagon_betagonkeymouse",
