@@ -149,7 +149,7 @@
       "published": true,
       "loader_file": "betagon_architect.rb",
       "folder": "betagon_architect",
-      "latest_version": "1.6.8",
+      "latest_version": "1.7.5",
       "min_sketchup_version": 2021,
       "max_sketchup_version": 2027,
       "description": "Plugin thiết kế kiến trúc 2D, tự động đồng bộ 3D với SketchUp (Tương tự Revit), Tự động triển khai bản vẽ (Beta),..",
@@ -175,8 +175,8 @@
         "vi": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/guides/betagon_architect/betagon_architect_vi_mx43smx5.pdf",
         "en": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/guides/betagon_architect/betagon_architect_en_mx43su7u.pdf"
       },
-      "release_notes": "BTG Architect V1.6.8\n- Thư viện thang BTG trong Architect: 21 mẫu, 8 kiểu, bảng 48 thông số\n- Thang tự do, phác nét 2D dựng bằng BTG Stair, lan can thư viện BTG\n- Menu Cầu thang gọn, chuyển thang I/L/U cũ sang BTG\n- Đục mái vẽ bằng nét 2D, có bắt điểm, gõ kích thước\n- Sửa vách kính kiểu mới; góc vách kính liền mạch\n- Trát vữa cột, trát theo mặt\n- Nút sửa nổi; Chọn mặt / Chọn cạnh\n- Tường thấp không tô vật liệu cắt; nét nối, góc tường rõ ràng\n- Ẩn nét CAD import bằng lệnh ẩn thường\n- Sàn trên giữ nguyên; Tab đổi mục tiêu, bấm mới chọn\n- Phác thang: cạnh rời, dời cạnh đầu mút bám theo",
-      "release_notes_version": "1.6.8",
+      "release_notes": "BTG Architect V1.7.5\n- Sửa vách kính: gõ khoảng cách, kéo thanh, chia đoạn, chia ô, tạo cánh\n- Sàn, thang tầng dưới hiện theo Nhìn xuống tới; thang trên mặt cắt nét đứt\n- Tường, cột xuyên tầng và tường tầng dưới chọn được ngay ở tầng trên\n- Dim tự động một chuỗi liền: Tách dim, Gộp dim, Dim tiếp; đầu dim mảnh\n- Chọn bản vẽ trên trang giấy: tỉ lệ, khung cắt, kiểu hiển thị; sửa bản vẽ auto\n- SketchUp → BTG: push dày tường, đục lỗ, nâng hạ, dời, xoá đều nhận theo\n- Toolbar: Đưa vào BTG Architect, Cập nhật từ SketchUp\n- Ảnh động từng ô Thuộc tính; lệnh TE Nối dài; Tạo loại tường mới\n- Tường gạch xây thô 100 / 200 / 300; vữa trát liền, không nét chia\n- Mặt đứng, mặt cắt nhanh ~10 lần\n- Cửa cao hơn tầng giữ đủ cao; góc tường vuông; mặt đồng phẳng không nét nối\n- Thang tự do góc chéo thành bậc quạt; dải icon Hiển thị dưới khung vẽ",
+      "release_notes_version": "1.7.5",
       "web": {
         "badge": "hot",
         "tagline": "Plugin thiết kế kiến trúc cho SketchUp: vẽ mặt bằng là có ngay mô hình 3D, tự động dàn trang và xuất bộ hồ sơ bản vẽ PDF.",
@@ -1255,10 +1255,10 @@
     }
   ],
   "channel": "stable",
-  "manifest_version": "admin-v2-1797239391557",
+  "manifest_version": "admin-v2-1797314786072",
   "repository_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/",
   "center_min_version": "0.17.5",
-  "generated_at": "2026-12-14T09:09:51.557Z",
+  "generated_at": "2026-12-15T06:06:26.072Z",
   "guides": [
     {
       "id": 2,
