@@ -149,7 +149,7 @@
       "published": true,
       "loader_file": "betagon_architect.rb",
       "folder": "betagon_architect",
-      "latest_version": "1.7.5",
+      "latest_version": "1.8.0",
       "min_sketchup_version": 2021,
       "max_sketchup_version": 2027,
       "description": "Plugin thiết kế kiến trúc 2D, tự động đồng bộ 3D với SketchUp (Tương tự Revit), Tự động triển khai bản vẽ (Beta),..",
@@ -175,8 +175,8 @@
         "vi": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/guides/betagon_architect/betagon_architect_vi_mx43smx5.pdf",
         "en": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/guides/betagon_architect/betagon_architect_en_mx43su7u.pdf"
       },
-      "release_notes": "BTG Architect V1.7.5\n- Sửa vách kính: gõ khoảng cách, kéo thanh, chia đoạn, chia ô, tạo cánh\n- Sàn, thang tầng dưới hiện theo Nhìn xuống tới; thang trên mặt cắt nét đứt\n- Tường, cột xuyên tầng và tường tầng dưới chọn được ngay ở tầng trên\n- Dim tự động một chuỗi liền: Tách dim, Gộp dim, Dim tiếp; đầu dim mảnh\n- Chọn bản vẽ trên trang giấy: tỉ lệ, khung cắt, kiểu hiển thị; sửa bản vẽ auto\n- SketchUp → BTG: push dày tường, đục lỗ, nâng hạ, dời, xoá đều nhận theo\n- Toolbar: Đưa vào BTG Architect, Cập nhật từ SketchUp\n- Ảnh động từng ô Thuộc tính; lệnh TE Nối dài; Tạo loại tường mới\n- Tường gạch xây thô 100 / 200 / 300; vữa trát liền, không nét chia\n- Mặt đứng, mặt cắt nhanh ~10 lần\n- Cửa cao hơn tầng giữ đủ cao; góc tường vuông; mặt đồng phẳng không nét nối\n- Thang tự do góc chéo thành bậc quạt; dải icon Hiển thị dưới khung vẽ",
-      "release_notes_version": "1.7.5",
+      "release_notes": "BTG Architect V1.8.0\n- Lệnh Join (JO): đối tượng giữ cắt đối tượng chồng lên; bấm lại để đổi; dùng cả trên mặt đứng, mặt cắt\n- Bo góc FI: gõ bán kính rồi Enter; đổi bán kính thì cung luôn tiếp tuyến, tròn đều\n- Trát vữa góc tường nhiều lớp, góc có cột, đầu tường, đỉnh tường và đỉnh cột\n- Model SketchUp: hatch chỉ trên tiết diện cắt, bấm để sửa / xoá hatch\n- Bảng Hatch đối tượng SketchUp: tab Theo Tag / Theo Group, Component; Hiện tất cả / Chỉ đang chọn\n- Nút ✓ Tạo sàn / mái nổi giữa; sàn mặc định vẽ chữ nhật 2D\n- Mái chỉnh độ dốc riêng từng mảng; ô Độ dốc, Cao mái nhập đúng\n- Sửa vách kính: song, bản rộng, khung cánh, tay nắm, Áp dụng; góc 2 vách kính áp sát\n- Dim đoạn ngắn tự nhảy số; bóng trục, ký hiệu cắt ra ngoài dim; viên định vị lát sàn\n- Dải trang giấy + Quản lý trang giấy; Cỡ icon Nhỏ / Vừa / Lớn",
+      "release_notes_version": "1.8.0",
       "web": {
         "badge": "hot",
         "tagline": "Plugin thiết kế kiến trúc cho SketchUp: vẽ mặt bằng là có ngay mô hình 3D, tự động dàn trang và xuất bộ hồ sơ bản vẽ PDF.",
@@ -1255,10 +1255,10 @@
     }
   ],
   "channel": "stable",
-  "manifest_version": "admin-v2-1797399523178",
+  "manifest_version": "admin-v2-1797440242438",
   "repository_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/",
   "center_min_version": "0.17.5",
-  "generated_at": "2026-12-16T05:38:43.178Z",
+  "generated_at": "2026-12-16T16:57:22.438Z",
   "guides": [
     {
       "id": 2,
