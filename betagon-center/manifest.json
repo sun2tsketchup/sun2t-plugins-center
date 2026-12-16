@@ -149,7 +149,7 @@
       "published": true,
       "loader_file": "betagon_architect.rb",
       "folder": "betagon_architect",
-      "latest_version": "1.8.0",
+      "latest_version": "1.8.1",
       "min_sketchup_version": 2021,
       "max_sketchup_version": 2027,
       "description": "Plugin thiết kế kiến trúc 2D, tự động đồng bộ 3D với SketchUp (Tương tự Revit), Tự động triển khai bản vẽ (Beta),..",
@@ -175,8 +175,8 @@
         "vi": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/guides/betagon_architect/betagon_architect_vi_mx43smx5.pdf",
         "en": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/guides/betagon_architect/betagon_architect_en_mx43su7u.pdf"
       },
-      "release_notes": "BTG Architect V1.8.0\n- Lệnh Join (JO): đối tượng giữ cắt đối tượng chồng lên; bấm lại để đổi; dùng cả trên mặt đứng, mặt cắt\n- Bo góc FI: gõ bán kính rồi Enter; đổi bán kính thì cung luôn tiếp tuyến, tròn đều\n- Trát vữa góc tường nhiều lớp, góc có cột, đầu tường, đỉnh tường và đỉnh cột\n- Model SketchUp: hatch chỉ trên tiết diện cắt, bấm để sửa / xoá hatch\n- Bảng Hatch đối tượng SketchUp: tab Theo Tag / Theo Group, Component; Hiện tất cả / Chỉ đang chọn\n- Nút ✓ Tạo sàn / mái nổi giữa; sàn mặc định vẽ chữ nhật 2D\n- Mái chỉnh độ dốc riêng từng mảng; ô Độ dốc, Cao mái nhập đúng\n- Sửa vách kính: song, bản rộng, khung cánh, tay nắm, Áp dụng; góc 2 vách kính áp sát\n- Dim đoạn ngắn tự nhảy số; bóng trục, ký hiệu cắt ra ngoài dim; viên định vị lát sàn\n- Dải trang giấy + Quản lý trang giấy; Cỡ icon Nhỏ / Vừa / Lớn",
-      "release_notes_version": "1.8.0",
+      "release_notes": "BTG Architect V1.8.1\n- Lệnh Join (JO): đối tượng giữ cắt đối tượng chồng lên; bấm lại để đổi; dùng cả trên mặt đứng, mặt cắt\n- Bo góc FI: gõ bán kính rồi Enter; đổi bán kính thì cung luôn tiếp tuyến, tròn đều\n- Trát vữa góc tường nhiều lớp, góc có cột, đầu tường, đỉnh tường và đỉnh cột\n- Model SketchUp: hatch chỉ trên tiết diện cắt, bấm để sửa / xoá hatch\n- Bảng Hatch đối tượng SketchUp: tab Theo Tag / Theo Group, Component; Hiện tất cả / Chỉ đang chọn\n- Nút ✓ Tạo sàn / mái nổi giữa; sàn mặc định vẽ chữ nhật 2D\n- Mái chỉnh độ dốc riêng từng mảng; ô Độ dốc, Cao mái nhập đúng\n- Sửa vách kính: song, bản rộng, khung cánh, tay nắm, Áp dụng; góc 2 vách kính áp sát\n- Dim đoạn ngắn tự nhảy số; bóng trục, ký hiệu cắt ra ngoài dim; viên định vị lát sàn\n- Dải trang giấy + Quản lý trang giấy; Cỡ icon Nhỏ / Vừa / Lớn",
+      "release_notes_version": "1.8.1",
       "web": {
         "badge": "hot",
         "tagline": "Plugin thiết kế kiến trúc cho SketchUp: vẽ mặt bằng là có ngay mô hình 3D, tự động dàn trang và xuất bộ hồ sơ bản vẽ PDF.",
@@ -1255,10 +1255,10 @@
     }
   ],
   "channel": "stable",
-  "manifest_version": "admin-v2-1797440242438",
+  "manifest_version": "admin-v2-1797449493423",
   "repository_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/",
   "center_min_version": "0.17.5",
-  "generated_at": "2026-12-16T16:57:22.438Z",
+  "generated_at": "2026-12-16T19:31:33.423Z",
   "guides": [
     {
       "id": 2,
