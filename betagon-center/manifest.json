@@ -27,9 +27,9 @@
       "checksum_sha256": "",
       "min_sketchup_version": 2021,
       "max_sketchup_version": 2027,
-      "latest_version": "2.5.0",
-      "release_notes": "Update 2.5.0\n- Tách / ghép bảng thống kê, tự dàn đều trên trang\n- Dim phối cảnh tự động (rộng / sâu / cao, số thật)\n- File .bglayout nhẹ hơn ~60%\n- Trích chi tiết: bắt điểm, gõ bán kính / kích thước\n- Mặt bằng concept hệ inch đầy đủ ft-in\n- Sửa kéo dim tự động bỏ cạnh trong / thiếu đoạn\n- Sửa kéo nét cắt làm bản vẽ nhảy chỗ\n- Sửa phối cảnh mặt cắt mất vân, LED khung đen, vân nặng ra màu trơn\n- Sửa danh sách Chọn tờ nhảy lên đầu, ghi chú quay trái căn sai",
-      "release_notes_version": "2.5.0",
+      "latest_version": "2.5.4",
+      "release_notes": "Fix lỗi ngược chiều vân, chiều led do nhìn từ mặt sau của mặt phẳng",
+      "release_notes_version": "2.5.4",
       "video_update_url": "https://youtu.be/YXwGER4SMtA",
       "icon_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/icons/betagon_layout_128.png",
       "video_intro_url": "https://youtu.be/LvrpEiOEnF4",
@@ -1255,10 +1255,10 @@
     }
   ],
   "channel": "stable",
-  "manifest_version": "admin-v2-1797398404935",
+  "manifest_version": "admin-v2-1797399523178",
   "repository_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/",
   "center_min_version": "0.17.5",
-  "generated_at": "2026-12-16T05:20:04.935Z",
+  "generated_at": "2026-12-16T05:38:43.178Z",
   "guides": [
     {
       "id": 2,
