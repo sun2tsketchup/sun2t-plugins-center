@@ -27,9 +27,9 @@
       "checksum_sha256": "",
       "min_sketchup_version": 2021,
       "max_sketchup_version": 2027,
-      "latest_version": "2.5.4",
-      "release_notes": "Fix lỗi ngược chiều vân, chiều led do nhìn từ mặt sau của mặt phẳng",
-      "release_notes_version": "2.5.4",
+      "latest_version": "2.5.6",
+      "release_notes": "- Fix nhảy DIM tự động bất thường",
+      "release_notes_version": "2.5.6",
       "video_update_url": "https://youtu.be/YXwGER4SMtA",
       "icon_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/icons/betagon_layout_128.png",
       "video_intro_url": "https://youtu.be/LvrpEiOEnF4",
@@ -1255,10 +1255,10 @@
     }
   ],
   "channel": "stable",
-  "manifest_version": "admin-v2-1797527482407",
+  "manifest_version": "admin-v2-1797529740372",
   "repository_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/",
   "center_min_version": "0.17.5",
-  "generated_at": "2026-12-17T17:11:22.407Z",
+  "generated_at": "2026-12-17T17:49:00.372Z",
   "guides": [
     {
       "id": 2,
