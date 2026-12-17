@@ -912,13 +912,13 @@
       "max_devices": 1,
       "min_sketchup_version": 2021,
       "max_sketchup_version": 2027,
-      "latest_version": "1.0.2",
+      "latest_version": "1.0.4",
       "icon_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/icons/betagon_stair_128.png",
       "video_intro_url": "https://youtu.be/jd3KIwF2k84",
       "video_update_url": "",
       "freemium": false,
-      "release_notes": "Update tính năng vẽ thang theo mặt bằng trong SketchUp",
-      "release_notes_version": "1.0.2",
+      "release_notes": "- Fix lỗi tay vịn\n- Led hiện chuẩn và có khe led dưới bậc",
+      "release_notes_version": "1.0.4",
       "video_intro_list": [
         {
           "vi": "https://youtu.be/jd3KIwF2k84",
@@ -1255,10 +1255,10 @@
     }
   ],
   "channel": "stable",
-  "manifest_version": "admin-v2-1797449493423",
+  "manifest_version": "admin-v2-1797527388823",
   "repository_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/",
   "center_min_version": "0.17.5",
-  "generated_at": "2026-12-16T19:31:33.423Z",
+  "generated_at": "2026-12-17T17:09:48.823Z",
   "guides": [
     {
       "id": 2,
