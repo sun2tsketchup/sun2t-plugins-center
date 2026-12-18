@@ -168,7 +168,7 @@
       "server_managed": true,
       "price_vnd": 299000,
       "max_devices": 1,
-      "video_intro_url": "https://youtu.be/cEVxaEMLxDM",
+      "video_intro_url": "https://youtu.be/cEVxaEMLxDM?si=jGOy-22brtyPRHKF",
       "video_update_url": "",
       "freemium": false,
       "guide_pdf": {
@@ -237,7 +237,7 @@
           ]
         ]
       },
-      "video_guide_url": "https://youtu.be/YwKxO27zp1o",
+      "video_guide_url": "https://youtube.com/playlist?list=PLUM4nMESMp30&si=DUC3jUgjW9uDUDw9",
       "sort_order": 1,
       "purchase_plans": [
         {
@@ -1255,10 +1255,10 @@
     }
   ],
   "channel": "stable",
-  "manifest_version": "admin-v2-1797529740372",
+  "manifest_version": "admin-v2-1797580153988",
   "repository_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/",
   "center_min_version": "0.17.5",
-  "generated_at": "2026-12-17T17:49:00.372Z",
+  "generated_at": "2026-12-18T07:49:13.988Z",
   "guides": [
     {
       "id": 2,
