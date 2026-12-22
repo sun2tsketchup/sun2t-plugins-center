@@ -267,7 +267,7 @@
       "name": "BTG Smart Tool",
       "category": "Utilities",
       "type": "free",
-      "published": true,
+      "published": false,
       "loader_file": "betagon_smart_tool.rb",
       "folder": "betagon_smart_tool",
       "latest_version": "1.1.5",
@@ -1402,10 +1402,10 @@
     }
   ],
   "channel": "stable",
-  "manifest_version": "admin-v2-1797923527959",
+  "manifest_version": "admin-v2-1797925531419",
   "repository_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/",
   "center_min_version": "0.17.5",
-  "generated_at": "2026-12-22T07:12:07.959Z",
+  "generated_at": "2026-12-22T07:45:31.419Z",
   "guides": [
     {
       "id": 2,
