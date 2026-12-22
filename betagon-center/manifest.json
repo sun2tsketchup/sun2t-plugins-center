@@ -270,7 +270,7 @@
       "published": true,
       "loader_file": "betagon_smart_tool.rb",
       "folder": "betagon_smart_tool",
-      "latest_version": "1.1.5",
+      "latest_version": "1.1.6",
       "min_sketchup_version": 2021,
       "max_sketchup_version": 2027,
       "description": "Bộ 17 lệnh chỉnh sửa hàng loạt cho SketchUp, gọn trong một thanh công cụ. Push, Offset, Scale, Xoay, Align 3 điểm và Follow Me cho nhiều mặt, nhiều vật cùng lúc. Xoay vân gỗ theo cạnh dài nhất của từng mặt, dàn texture tri-planar, thay vật liệu nhanh trong cả model. Giảm lưới theo %, ẩn lưới, dọn rác hình học, tạo mặt từ line kín. Chia cạnh góc cánh tủ, cánh cửa kiểu vát 45° hoặc thẳng 90° và tách từng thanh thành Group riêng.",
@@ -283,10 +283,10 @@
       "trial_policy_version": "2.9",
       "requires_restart": false,
       "hot_reload": true,
-      "download_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/packages/Betagon_Smart_Tool_V1.1.5.rbz",
-      "checksum_sha256": "96c3ef9420bf0279a392ead5aaf6de56259c98c2136a609666a04250f0bcfcf3",
-      "release_notes": "Phiên bản đầu tiên trên BTG Center: 17 lệnh chỉnh sửa hàng loạt, texture, dọn và giảm lưới, chia cạnh góc cánh tủ.",
-      "release_notes_version": "1.1.5",
+      "download_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/packages/Betagon_Smart_Tool_V1.1.6.rbz",
+      "checksum_sha256": "32fdac43facb79077d3bee22f60f4459730dfbf10cf4baf42abd2c0400236af0",
+      "release_notes": "Fix lỗi cài đặt, ae gỡ bản cũ rồi cài lại nhé",
+      "release_notes_version": "1.1.6",
       "web": {
         "badge": "new",
         "tagline": "17 lệnh chỉnh sửa hàng loạt cho SketchUp, gọn trong một thanh công cụ.",
@@ -1402,10 +1402,10 @@
     }
   ],
   "channel": "stable",
-  "manifest_version": "admin-v2-1797926135592",
+  "manifest_version": "admin-v2-1797926182467",
   "repository_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/",
   "center_min_version": "0.17.5",
-  "generated_at": "2026-12-22T07:55:35.592Z",
+  "generated_at": "2026-12-22T07:56:22.467Z",
   "guides": [
     {
       "id": 2,
