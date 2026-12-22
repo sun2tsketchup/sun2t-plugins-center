@@ -1283,13 +1283,36 @@
       "requires_restart": true,
       "icon_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/icons/betagon_cabinet_door_128.png",
       "sort_order": 16
+    },
+    {
+      "slug": "betagon_smart_tool",
+      "name": "BTG Smart Tool",
+      "category": "Utilities",
+      "type": "free",
+      "published": true,
+      "loader_file": "betagon_smart_tool.rb",
+      "folder": "betagon_smart_tool",
+      "latest_version": "",
+      "min_sketchup_version": 2021,
+      "max_sketchup_version": 2027,
+      "description": "Bộ 17 lệnh chỉnh sửa hàng loạt cho SketchUp, gọn trong một thanh công cụ. Push, Offset, Scale, Xoay, Align 3 điểm và Follow Me cho nhiều mặt, nhiều vật cùng lúc. Xoay vân gỗ theo cạnh dài nhất của từng mặt, dàn texture tri-planar, thay vật liệu nhanh trong cả model. Giảm lưới theo %, ẩn lưới, dọn rác hình học, tạo mặt từ line kín. Chia cạnh góc cánh tủ, cánh cửa kiểu vát 45° hoặc thẳng 90° và tách từng thanh thành Group riêng.",
+      "icon_url": "",
+      "video_intro_url": "",
+      "video_update_url": "",
+      "trial_enabled": false,
+      "trial_minutes": 0,
+      "trial_hours": 0,
+      "trial_policy_version": "2.9",
+      "requires_restart": false,
+      "hot_reload": true,
+      "sort_order": 99
     }
   ],
   "channel": "stable",
-  "manifest_version": "admin-v2-1797917609368",
+  "manifest_version": "admin-v2-1797922099195",
   "repository_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/",
   "center_min_version": "0.17.5",
-  "generated_at": "2026-12-22T05:33:29.368Z",
+  "generated_at": "2026-12-22T06:48:19.195Z",
   "guides": [
     {
       "id": 2,
