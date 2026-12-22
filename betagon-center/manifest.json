@@ -1309,14 +1309,103 @@
       "checksum_sha256": "96c3ef9420bf0279a392ead5aaf6de56259c98c2136a609666a04250f0bcfcf3",
       "release_notes": "Phiên bản đầu tiên trên BTG Center: 17 lệnh chỉnh sửa hàng loạt, texture, dọn và giảm lưới, chia cạnh góc cánh tủ.",
       "release_notes_version": "1.1.5",
+      "web": {
+        "badge": "new",
+        "tagline": "17 lệnh chỉnh sửa hàng loạt cho SketchUp, gọn trong một thanh công cụ.",
+        "tagline_en": "17 batch editing commands for SketchUp in one compact toolbar.",
+        "free_note": "Miễn phí hoàn toàn, tải và cập nhật qua BTG Center.",
+        "free_note_en": "Completely free. Install and update through BTG Center.",
+        "features": [
+          [
+            "1. Push, Offset hàng loạt",
+            "Đẩy hoặc offset nhiều mặt cùng lúc, kể cả mặt cong, xem trước khi kéo; gõ 3x để offset lặp lại",
+            "",
+            ""
+          ],
+          [
+            "Scale, Xoay, Align 3 điểm",
+            "Mỗi vật scale và xoay quanh tâm riêng, gõ tỉ lệ, kích thước hoặc góc; đặt vật khớp lên mặt nghiêng bằng 3 điểm",
+            "",
+            ""
+          ],
+          [
+            "Follow Me hàng loạt",
+            "Chạy một tiết diện theo nhiều đường dẫn rời nhau hoặc rẽ nhánh, giữ đúng hình ở mọi hướng, góc giao khít; sửa tiết diện rồi bấm lại để cập nhật",
+            "",
+            ""
+          ],
+          [
+            "Xoay vân theo cạnh dài",
+            "Vân gỗ luôn chạy theo cạnh dài nhất của từng mặt, đúng khổ ảnh, không méo, vật liệu đổ trong hay ngoài Group đều được",
+            "",
+            ""
+          ],
+          [
+            "Texture và vật liệu nhanh",
+            "Dàn texture tri-planar liền qua các mặt, xoay texture 90°, thay một vật liệu trong cả model bằng một click, xóa vật liệu",
+            "",
+            ""
+          ],
+          [
+            "Giảm lưới, ẩn lưới",
+            "Nhập % lưới cần giảm mà vẫn giữ hình khối; ẩn hết lưới hoặc chỉ hiện cạnh viền",
+            "",
+            ""
+          ],
+          [
+            "Dọn rác, tạo mặt",
+            "Xóa line thừa, gộp mặt đồng phẳng, xóa Group rỗng; tạo mặt từ line kín, tự hàn khe hở nhỏ hơn 10 mm",
+            "",
+            ""
+          ],
+          [
+            "Chia cạnh góc cánh tủ",
+            "Chia khung cánh tủ, cánh cửa kiểu vát 45° hoặc thẳng 90° cho nhiều cánh cùng lúc, tách từng thanh thành Group riêng",
+            "",
+            ""
+          ]
+        ],
+        "gallery": [
+          [
+            "https://youtu.be/o9TPUPG_bO0",
+            "Video giới thiệu",
+            "https://youtu.be/Y99Y6fg_Vsg"
+          ],
+          [
+            "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/web/betagon_smart_tool/mxycsnx7_BTG_Smart_Tool_1_bia.jpg",
+            "",
+            ""
+          ],
+          [
+            "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/web/betagon_smart_tool/mxycsw8p_BTG_Smart_Tool_2_chinh_sua.jpg",
+            "",
+            ""
+          ],
+          [
+            "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/web/betagon_smart_tool/mxyct2lt_BTG_Smart_Tool_3_texture.jpg",
+            "",
+            ""
+          ],
+          [
+            "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/web/betagon_smart_tool/mxyct8sw_BTG_Smart_Tool_4_model.jpg",
+            "",
+            ""
+          ],
+          [
+            "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/web/betagon_smart_tool/mxyctfmz_BTG_Smart_Tool_5_chia_canh_goc.jpg",
+            "",
+            ""
+          ]
+        ]
+      },
       "sort_order": 99
     }
   ],
   "channel": "stable",
-  "manifest_version": "admin-v2-1797922244192",
+  "manifest_version": "admin-v2-1797923075124",
   "repository_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/",
   "center_min_version": "0.17.5",
-  "generated_at": "2026-12-22T06:50:44.192Z",
+  "generated_at": "2026-12-22T07:04:35.124Z",
   "guides": [
     {
       "id": 2,
