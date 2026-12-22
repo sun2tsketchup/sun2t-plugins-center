@@ -263,6 +263,122 @@
       "default_plan_key": "architect_1"
     },
     {
+      "slug": "betagon_smart_tool",
+      "name": "BTG Smart Tool",
+      "category": "Utilities",
+      "type": "free",
+      "published": true,
+      "loader_file": "betagon_smart_tool.rb",
+      "folder": "betagon_smart_tool",
+      "latest_version": "1.1.5",
+      "min_sketchup_version": 2021,
+      "max_sketchup_version": 2027,
+      "description": "Bộ 17 lệnh chỉnh sửa hàng loạt cho SketchUp, gọn trong một thanh công cụ. Push, Offset, Scale, Xoay, Align 3 điểm và Follow Me cho nhiều mặt, nhiều vật cùng lúc. Xoay vân gỗ theo cạnh dài nhất của từng mặt, dàn texture tri-planar, thay vật liệu nhanh trong cả model. Giảm lưới theo %, ẩn lưới, dọn rác hình học, tạo mặt từ line kín. Chia cạnh góc cánh tủ, cánh cửa kiểu vát 45° hoặc thẳng 90° và tách từng thanh thành Group riêng.",
+      "icon_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/icons/betagon_smart_tool_128.png",
+      "video_intro_url": "",
+      "video_update_url": "",
+      "trial_enabled": false,
+      "trial_minutes": 0,
+      "trial_hours": 0,
+      "trial_policy_version": "2.9",
+      "requires_restart": false,
+      "hot_reload": true,
+      "download_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/packages/Betagon_Smart_Tool_V1.1.5.rbz",
+      "checksum_sha256": "96c3ef9420bf0279a392ead5aaf6de56259c98c2136a609666a04250f0bcfcf3",
+      "release_notes": "Phiên bản đầu tiên trên BTG Center: 17 lệnh chỉnh sửa hàng loạt, texture, dọn và giảm lưới, chia cạnh góc cánh tủ.",
+      "release_notes_version": "1.1.5",
+      "web": {
+        "badge": "new",
+        "tagline": "17 lệnh chỉnh sửa hàng loạt cho SketchUp, gọn trong một thanh công cụ.",
+        "tagline_en": "17 batch editing commands for SketchUp in one compact toolbar.",
+        "free_note": "Miễn phí hoàn toàn, tải và cập nhật qua BTG Center.",
+        "free_note_en": "Completely free. Install and update through BTG Center.",
+        "features": [
+          [
+            "1. Push, Offset hàng loạt",
+            "Đẩy hoặc offset nhiều mặt cùng lúc, kể cả mặt cong, xem trước khi kéo; gõ 3x để offset lặp lại",
+            "",
+            ""
+          ],
+          [
+            "Scale, Xoay, Align 3 điểm",
+            "Mỗi vật scale và xoay quanh tâm riêng, gõ tỉ lệ, kích thước hoặc góc; đặt vật khớp lên mặt nghiêng bằng 3 điểm",
+            "",
+            ""
+          ],
+          [
+            "Follow Me hàng loạt",
+            "Chạy một tiết diện theo nhiều đường dẫn rời nhau hoặc rẽ nhánh, giữ đúng hình ở mọi hướng, góc giao khít; sửa tiết diện rồi bấm lại để cập nhật",
+            "",
+            ""
+          ],
+          [
+            "Xoay vân theo cạnh dài",
+            "Vân gỗ luôn chạy theo cạnh dài nhất của từng mặt, đúng khổ ảnh, không méo, vật liệu đổ trong hay ngoài Group đều được",
+            "",
+            ""
+          ],
+          [
+            "Texture và vật liệu nhanh",
+            "Dàn texture tri-planar liền qua các mặt, xoay texture 90°, thay một vật liệu trong cả model bằng một click, xóa vật liệu",
+            "",
+            ""
+          ],
+          [
+            "Giảm lưới, ẩn lưới",
+            "Nhập % lưới cần giảm mà vẫn giữ hình khối; ẩn hết lưới hoặc chỉ hiện cạnh viền",
+            "",
+            ""
+          ],
+          [
+            "Dọn rác, tạo mặt",
+            "Xóa line thừa, gộp mặt đồng phẳng, xóa Group rỗng; tạo mặt từ line kín, tự hàn khe hở nhỏ hơn 10 mm",
+            "",
+            ""
+          ],
+          [
+            "Chia cạnh góc cánh tủ",
+            "Chia khung cánh tủ, cánh cửa kiểu vát 45° hoặc thẳng 90° cho nhiều cánh cùng lúc, tách từng thanh thành Group riêng",
+            "",
+            ""
+          ]
+        ],
+        "gallery": [
+          [
+            "https://youtu.be/o9TPUPG_bO0",
+            "Video giới thiệu",
+            "https://youtu.be/Y99Y6fg_Vsg"
+          ],
+          [
+            "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/web/betagon_smart_tool/mxycsnx7_BTG_Smart_Tool_1_bia.jpg",
+            "",
+            ""
+          ],
+          [
+            "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/web/betagon_smart_tool/mxycsw8p_BTG_Smart_Tool_2_chinh_sua.jpg",
+            "",
+            ""
+          ],
+          [
+            "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/web/betagon_smart_tool/mxyct2lt_BTG_Smart_Tool_3_texture.jpg",
+            "",
+            ""
+          ],
+          [
+            "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/web/betagon_smart_tool/mxyct8sw_BTG_Smart_Tool_4_model.jpg",
+            "",
+            ""
+          ],
+          [
+            "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/web/betagon_smart_tool/mxyctfmz_BTG_Smart_Tool_5_chia_canh_goc.jpg",
+            "",
+            ""
+          ]
+        ]
+      },
+      "sort_order": 2
+    },
+    {
       "slug": "betagon_smart_roof",
       "name": "Betagon Smart Roof",
       "category": "Architecture",
@@ -363,7 +479,7 @@
         "vi": "https://betagon-plugins.pages.dev/docs/Betagon_Smart_Roof_3.0.1_Huong_dan_su_dung.pdf",
         "en": "https://betagon-plugins.pages.dev/docs/Betagon_Smart_Roof_3.0.1_User_Guide_EN.pdf"
       },
-      "sort_order": 2,
+      "sort_order": 3,
       "purchase_plans": [
         {
           "key": "smart_roof_1",
@@ -422,7 +538,7 @@
       "trial_minutes": 0,
       "trial_hours": 0,
       "trial_policy_version": "2.9",
-      "sort_order": 3
+      "sort_order": 4
     },
     {
       "slug": "betagon_kts",
@@ -536,7 +652,7 @@
       "checksum_sha256": "43a0003694c4ba4d5938e361b2506f704627bea297ec44350c50eb613c5394bb",
       "release_notes": "Di chuyển trong mô hình SketchUp trải nghiệm các tư thế tiêu chuẩn, kiểm tra khônng gian và kích thước",
       "release_notes_version": "1.7.3",
-      "sort_order": 4
+      "sort_order": 5
     },
     {
       "slug": "betagon_cnc",
@@ -644,7 +760,7 @@
           ]
         ]
       },
-      "sort_order": 5,
+      "sort_order": 6,
       "purchase_plans": [
         {
           "key": "cnc_1",
@@ -773,7 +889,7 @@
         "vi": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/guides/betagon_sun/betagon_sun_vi_mwesqfs3.pdf",
         "en": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/guides/betagon_sun/betagon_sun_en_mwesr87a.pdf"
       },
-      "sort_order": 6
+      "sort_order": 7
     },
     {
       "slug": "betagon_converter",
@@ -862,7 +978,7 @@
         "en": "https://betagon-plugins.pages.dev/docs/Betagon_Converter_User_Guide_EN.pdf"
       },
       "freemium": false,
-      "sort_order": 7,
+      "sort_order": 8,
       "purchase_plans": [
         {
           "key": "converter_1",
@@ -999,7 +1115,7 @@
           ]
         ]
       },
-      "sort_order": 8,
+      "sort_order": 9,
       "purchase_plans": [
         {
           "key": "stair_1",
@@ -1054,7 +1170,7 @@
         "vi": "https://betagon-plugins.pages.dev/docs/Betagon_PathTools_Huong_dan_VI_V1.0.2.pdf",
         "en": "https://betagon-plugins.pages.dev/docs/Betagon_PathTools_User_Guide_EN_V1.0.2.pdf"
       },
-      "sort_order": 9
+      "sort_order": 10
     },
     {
       "slug": "betagon_smart_face",
@@ -1093,7 +1209,7 @@
       "trial_minutes": 0,
       "trial_hours": 0,
       "trial_policy_version": "2.9",
-      "sort_order": 10
+      "sort_order": 11
     },
     {
       "slug": "betagon_material",
@@ -1122,40 +1238,9 @@
       "min_sketchup_version": 2021,
       "max_sketchup_version": 2027,
       "latest_version": "",
-      "sort_order": 11,
+      "sort_order": 12,
       "icon_url": "",
       "freemium": false
-    },
-    {
-      "slug": "betagon_png",
-      "name": "BTG PNG",
-      "category": "Architecture",
-      "type": "paid",
-      "published": true,
-      "loader_file": "betagon_png.rb",
-      "folder": "betagon_png",
-      "description": "Đưa ảnh PNG vào SketchUp thành mặt phẳng cắt đúng theo viền trong suốt (đứng hoặc nằm), ảnh cây, người, xe xoay theo camera và đổ bóng đúng hình (miễn phí). Đưa PDF vào thành nét 2D, chữ, chia tag theo màu nét, đúng tỉ lệ (trả phí, dùng thử 3 ngày).",
-      "description_en": "Bring PNG images into SketchUp as faces cut along the transparent outline (upright or flat), and trees, people and cars that face the camera with true-shape shadows (free). Import PDF pages as 2D lines and text, tagged by line colour, at the right scale (paid, 3-day trial).",
-      "freemium": true,
-      "trial_enabled": true,
-      "trial_minutes": 4320,
-      "trial_hours": 72,
-      "trial_policy_version": "2.9",
-      "requires_restart": false,
-      "hot_reload": true,
-      "hot_reload_entry": "../betagon_png.rb",
-      "hot_reload_hook": "",
-      "requires_purchase": true,
-      "server_managed": true,
-      "download_url": "",
-      "checksum_sha256": "",
-      "price_vnd": 0,
-      "max_devices": 1,
-      "min_sketchup_version": 2021,
-      "max_sketchup_version": 2027,
-      "latest_version": "",
-      "sort_order": 11,
-      "icon_url": ""
     },
     {
       "slug": "betagon_rotate_tools",
@@ -1190,7 +1275,38 @@
         "vi": "https://betagon-plugins.pages.dev/docs/Betagon_Rotate_Tools_V2.0.1_Huong_dan_su_dung.pdf",
         "en": "https://betagon-plugins.pages.dev/docs/Betagon_Rotate_Tools_V2.0.1_User_Guide_EN.pdf"
       },
-      "sort_order": 12
+      "sort_order": 13
+    },
+    {
+      "slug": "betagon_png",
+      "name": "BTG PNG",
+      "category": "Architecture",
+      "type": "paid",
+      "published": true,
+      "loader_file": "betagon_png.rb",
+      "folder": "betagon_png",
+      "description": "Đưa ảnh PNG vào SketchUp thành mặt phẳng cắt đúng theo viền trong suốt (đứng hoặc nằm), ảnh cây, người, xe xoay theo camera và đổ bóng đúng hình (miễn phí). Đưa PDF vào thành nét 2D, chữ, chia tag theo màu nét, đúng tỉ lệ (trả phí, dùng thử 3 ngày).",
+      "description_en": "Bring PNG images into SketchUp as faces cut along the transparent outline (upright or flat), and trees, people and cars that face the camera with true-shape shadows (free). Import PDF pages as 2D lines and text, tagged by line colour, at the right scale (paid, 3-day trial).",
+      "freemium": true,
+      "trial_enabled": true,
+      "trial_minutes": 4320,
+      "trial_hours": 72,
+      "trial_policy_version": "2.9",
+      "requires_restart": false,
+      "hot_reload": true,
+      "hot_reload_entry": "../betagon_png.rb",
+      "hot_reload_hook": "",
+      "requires_purchase": true,
+      "server_managed": true,
+      "download_url": "",
+      "checksum_sha256": "",
+      "price_vnd": 0,
+      "max_devices": 1,
+      "min_sketchup_version": 2021,
+      "max_sketchup_version": 2027,
+      "latest_version": "",
+      "sort_order": 14,
+      "icon_url": ""
     },
     {
       "slug": "betagon_ceiling",
@@ -1219,7 +1335,7 @@
       "min_sketchup_version": 2021,
       "max_sketchup_version": 2027,
       "latest_version": "",
-      "sort_order": 13,
+      "sort_order": 15,
       "icon_url": "",
       "freemium": false
     },
@@ -1245,7 +1361,7 @@
       "checksum_sha256": "",
       "requires_restart": true,
       "icon_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/icons/betagon_door_and_window_128.png",
-      "sort_order": 14
+      "sort_order": 16
     },
     {
       "slug": "betagon_faceme_2d",
@@ -1264,7 +1380,7 @@
       "requires_restart": true,
       "icon_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/icons/betagon_faceme_2d_128.png",
       "hot_reload": false,
-      "sort_order": 15
+      "sort_order": 17
     },
     {
       "slug": "betagon_cabinet_door",
@@ -1282,130 +1398,14 @@
       "checksum_sha256": "",
       "requires_restart": true,
       "icon_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/icons/betagon_cabinet_door_128.png",
-      "sort_order": 16
-    },
-    {
-      "slug": "betagon_smart_tool",
-      "name": "BTG Smart Tool",
-      "category": "Utilities",
-      "type": "free",
-      "published": true,
-      "loader_file": "betagon_smart_tool.rb",
-      "folder": "betagon_smart_tool",
-      "latest_version": "1.1.5",
-      "min_sketchup_version": 2021,
-      "max_sketchup_version": 2027,
-      "description": "Bộ 17 lệnh chỉnh sửa hàng loạt cho SketchUp, gọn trong một thanh công cụ. Push, Offset, Scale, Xoay, Align 3 điểm và Follow Me cho nhiều mặt, nhiều vật cùng lúc. Xoay vân gỗ theo cạnh dài nhất của từng mặt, dàn texture tri-planar, thay vật liệu nhanh trong cả model. Giảm lưới theo %, ẩn lưới, dọn rác hình học, tạo mặt từ line kín. Chia cạnh góc cánh tủ, cánh cửa kiểu vát 45° hoặc thẳng 90° và tách từng thanh thành Group riêng.",
-      "icon_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/icons/betagon_smart_tool_128.png",
-      "video_intro_url": "",
-      "video_update_url": "",
-      "trial_enabled": false,
-      "trial_minutes": 0,
-      "trial_hours": 0,
-      "trial_policy_version": "2.9",
-      "requires_restart": false,
-      "hot_reload": true,
-      "download_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/packages/Betagon_Smart_Tool_V1.1.5.rbz",
-      "checksum_sha256": "96c3ef9420bf0279a392ead5aaf6de56259c98c2136a609666a04250f0bcfcf3",
-      "release_notes": "Phiên bản đầu tiên trên BTG Center: 17 lệnh chỉnh sửa hàng loạt, texture, dọn và giảm lưới, chia cạnh góc cánh tủ.",
-      "release_notes_version": "1.1.5",
-      "web": {
-        "badge": "new",
-        "tagline": "17 lệnh chỉnh sửa hàng loạt cho SketchUp, gọn trong một thanh công cụ.",
-        "tagline_en": "17 batch editing commands for SketchUp in one compact toolbar.",
-        "free_note": "Miễn phí hoàn toàn, tải và cập nhật qua BTG Center.",
-        "free_note_en": "Completely free. Install and update through BTG Center.",
-        "features": [
-          [
-            "1. Push, Offset hàng loạt",
-            "Đẩy hoặc offset nhiều mặt cùng lúc, kể cả mặt cong, xem trước khi kéo; gõ 3x để offset lặp lại",
-            "",
-            ""
-          ],
-          [
-            "Scale, Xoay, Align 3 điểm",
-            "Mỗi vật scale và xoay quanh tâm riêng, gõ tỉ lệ, kích thước hoặc góc; đặt vật khớp lên mặt nghiêng bằng 3 điểm",
-            "",
-            ""
-          ],
-          [
-            "Follow Me hàng loạt",
-            "Chạy một tiết diện theo nhiều đường dẫn rời nhau hoặc rẽ nhánh, giữ đúng hình ở mọi hướng, góc giao khít; sửa tiết diện rồi bấm lại để cập nhật",
-            "",
-            ""
-          ],
-          [
-            "Xoay vân theo cạnh dài",
-            "Vân gỗ luôn chạy theo cạnh dài nhất của từng mặt, đúng khổ ảnh, không méo, vật liệu đổ trong hay ngoài Group đều được",
-            "",
-            ""
-          ],
-          [
-            "Texture và vật liệu nhanh",
-            "Dàn texture tri-planar liền qua các mặt, xoay texture 90°, thay một vật liệu trong cả model bằng một click, xóa vật liệu",
-            "",
-            ""
-          ],
-          [
-            "Giảm lưới, ẩn lưới",
-            "Nhập % lưới cần giảm mà vẫn giữ hình khối; ẩn hết lưới hoặc chỉ hiện cạnh viền",
-            "",
-            ""
-          ],
-          [
-            "Dọn rác, tạo mặt",
-            "Xóa line thừa, gộp mặt đồng phẳng, xóa Group rỗng; tạo mặt từ line kín, tự hàn khe hở nhỏ hơn 10 mm",
-            "",
-            ""
-          ],
-          [
-            "Chia cạnh góc cánh tủ",
-            "Chia khung cánh tủ, cánh cửa kiểu vát 45° hoặc thẳng 90° cho nhiều cánh cùng lúc, tách từng thanh thành Group riêng",
-            "",
-            ""
-          ]
-        ],
-        "gallery": [
-          [
-            "https://youtu.be/o9TPUPG_bO0",
-            "Video giới thiệu",
-            "https://youtu.be/Y99Y6fg_Vsg"
-          ],
-          [
-            "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/web/betagon_smart_tool/mxycsnx7_BTG_Smart_Tool_1_bia.jpg",
-            "",
-            ""
-          ],
-          [
-            "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/web/betagon_smart_tool/mxycsw8p_BTG_Smart_Tool_2_chinh_sua.jpg",
-            "",
-            ""
-          ],
-          [
-            "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/web/betagon_smart_tool/mxyct2lt_BTG_Smart_Tool_3_texture.jpg",
-            "",
-            ""
-          ],
-          [
-            "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/web/betagon_smart_tool/mxyct8sw_BTG_Smart_Tool_4_model.jpg",
-            "",
-            ""
-          ],
-          [
-            "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/web/betagon_smart_tool/mxyctfmz_BTG_Smart_Tool_5_chia_canh_goc.jpg",
-            "",
-            ""
-          ]
-        ]
-      },
-      "sort_order": 99
+      "sort_order": 18
     }
   ],
   "channel": "stable",
-  "manifest_version": "admin-v2-1797923075124",
+  "manifest_version": "admin-v2-1797923527959",
   "repository_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/",
   "center_min_version": "0.17.5",
-  "generated_at": "2026-12-22T07:05:06.139Z",
+  "generated_at": "2026-12-22T07:12:07.959Z",
   "guides": [
     {
       "id": 2,
@@ -1478,7 +1478,7 @@
       "download_url": "",
       "checksum_sha256": "",
       "latest_version": "1.0.0",
-      "sort_order": 17,
+      "sort_order": 19,
       "icon_url": "",
       "price_vnd": 0,
       "max_devices": 1,
@@ -1513,7 +1513,7 @@
           ]
         ]
       },
-      "sort_order": 18,
+      "sort_order": 20,
       "download_url": "",
       "checksum_sha256": "",
       "addon_download_path": "/api/addon-download/betagon_betagonkeymouse",
