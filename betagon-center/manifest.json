@@ -149,7 +149,7 @@
       "published": true,
       "loader_file": "betagon_architect.rb",
       "folder": "betagon_architect",
-      "latest_version": "1.8.9",
+      "latest_version": "2.0.6",
       "min_sketchup_version": 2021,
       "max_sketchup_version": 2027,
       "description": "Plugin thiết kế kiến trúc 2D, tự động đồng bộ 3D với SketchUp (Tương tự Revit), Tự động triển khai bản vẽ (Beta),..",
@@ -175,8 +175,8 @@
         "vi": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/guides/betagon_architect/betagon_architect_vi_mx43smx5.pdf",
         "en": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/guides/betagon_architect/betagon_architect_en_mx43su7u.pdf"
       },
-      "release_notes": "Update V1.8.9\n- Sàn kết cấu ăn theo dầm + sàn hoàn thiện theo mép trong tường; mặt cắt sàn – dầm liền một khối\n- Nhập cote tầng: +3.900 / 3.900 / 3900 / -0.450 đều đúng; \"+ Tầng\" hỏi cote\n- Trát vữa: góc tường – cột kín, tường cong có trát và ốp lát, mặt trên không còn nhô 20 mm\n- Thư viện nhớ cỡ chỉnh lần trước; nội thất ăn đúng số nhập (ghế, bộ bàn ghế, mẫu tròn)\n- Cầu thang: rãnh LED chừa 20 mm hai đầu + ánh sáng không viền; sửa mũi bậc, tay vịn trên kính, mất mặt\n- FI kéo chuột chỉnh bán kính; TC Enter tạo tường; GIF hướng dẫn CAD / Import\n- Sửa lỗi: cỡ cửa lẫn giữa các mẫu, gai nhọn ở cửa trên tường cong",
-      "release_notes_version": "1.8.9",
+      "release_notes": "BTG Architect V2.0.6\n- Trang phối cảnh 3D trong bộ hồ sơ: góc nhà, mặt cắt, cầu thang; kéo chuột để xoay\n- Bảng thống kê phòng, cửa, cấu tạo sàn mái ngay trên trang\n- Dim bệ, đỉnh, bề rộng cửa trên mặt đứng; mặt bằng mái có nét ngói, cao độ sân\n- Khung thép đỡ mái kèm trang chi tiết\n- Tường đỉnh dốc, ô gạch bông gió\n- Bám mái (AT) cắt tường theo gầm thang\n- Nhà dựng bằng SketchUp ra bản vẽ sạch, có dim và diện tích\n- Sửa lỗi: tường, cột, dầm chìa lên sàn hoàn thiện; nét chia sàn và dầm; kính lan can thang; sàn quanh ô thang; dim không khớp tổng",
+      "release_notes_version": "2.0.6",
       "web": {
         "badge": "hot",
         "tagline": "Plugin thiết kế kiến trúc cho SketchUp: vẽ mặt bằng là có ngay mô hình 3D, tự động dàn trang và xuất bộ hồ sơ bản vẽ PDF.",
@@ -1402,10 +1402,10 @@
     }
   ],
   "channel": "stable",
-  "manifest_version": "admin-v2-1797926182467",
+  "manifest_version": "admin-v2-1798003360193",
   "repository_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/",
   "center_min_version": "0.17.5",
-  "generated_at": "2026-12-22T07:56:22.467Z",
+  "generated_at": "2026-12-23T05:22:40.193Z",
   "guides": [
     {
       "id": 2,
