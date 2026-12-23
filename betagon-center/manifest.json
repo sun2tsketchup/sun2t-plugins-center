@@ -27,9 +27,9 @@
       "checksum_sha256": "",
       "min_sketchup_version": 2021,
       "max_sketchup_version": 2027,
-      "latest_version": "2.5.9",
-      "release_notes": "Update BTG Layout 2.5.9\n- Khung chữ tự xuống dòng: công cụ Chữ (T) nhấn giữ, kéo khung.\n- Ghi chú vật liệu MAT-xx phóng to / thu nhỏ, áp cùng cỡ cho mọi tờ.\n- Ẩn / hiện tag riêng cho từng bản vẽ ( bao gồm tag text và nét đứt trong SU).\n- Bản vẽ theo trục chung SketchUp, comp lật trục không còn bị vẽ ngược.\n- Chọn nhiều đồ: dàn theo thứ tự trên trục X, đồ 1 trước tới 2,3,4,...\n- Dự án mới hiện ký hiệu mặt cắt trên mặt bằng và mặt đứng.\n- Dự án nặng nhẹ hơn: bỏ mảng màu bị che, bản vẽ giữ nguyên.\n- Sửa: LED tủ bếp đúng chiều; dim tự động không tự nhảy lại; nét đứt ký hiệu cánh ẩn cùng cánh.",
-      "release_notes_version": "2.5.9",
+      "latest_version": "2.6.6",
+      "release_notes": "- Khung tên mặc định để trống: dự án mới có mọi ô là tham số, không mang thông tin dự án trước.\n- Trích vật liệu từ bản vẽ: ô mẫu ghi mã và tên, các ô cùng cỡ, gõ cỡ trên bàn phím, ảnh trích nét hơn.\n- Thống kê cấu kiện chọn tay: tắt tự động, tích từng cấu kiện; cấu kiện giống nhau gộp một hàng, cộng số lượng.\n- Sửa số ghi chú: gõ số đã có thì hỏi \"Thay thế?\", các số khác tự đánh lại theo thứ tự.\n- Danh mục bản vẽ thêm cột tên theo khung tên, bật / tắt từng cột tên.\n- Độ mờ (opacity) cho đồ thư viện 2D ở Layout và Concept.\n- Concept nhập DXF theo inch, feet.\n- Sửa: đổi hướng nhìn thì dim tự động dựng lại theo hình mới.\n- Sửa: đèn LED, đồ phía sau cửa kính không hiện ở phối cảnh và mặt đứng.",
+      "release_notes_version": "2.6.6",
       "video_update_url": "https://youtu.be/YXwGER4SMtA",
       "icon_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/icons/betagon_layout_128.png",
       "video_intro_url": "https://youtu.be/LvrpEiOEnF4",
@@ -1402,10 +1402,10 @@
     }
   ],
   "channel": "stable",
-  "manifest_version": "admin-v2-1798009080839",
+  "manifest_version": "admin-v2-1798050083165",
   "repository_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/",
   "center_min_version": "0.17.5",
-  "generated_at": "2026-12-23T06:58:00.839Z",
+  "generated_at": "2026-12-23T18:21:23.165Z",
   "guides": [
     {
       "id": 2,
