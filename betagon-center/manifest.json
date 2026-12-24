@@ -149,7 +149,7 @@
       "published": true,
       "loader_file": "betagon_architect.rb",
       "folder": "betagon_architect",
-      "latest_version": "2.1.2",
+      "latest_version": "2.0.6",
       "min_sketchup_version": 2021,
       "max_sketchup_version": 2027,
       "description": "Plugin thiết kế kiến trúc 2D, tự động đồng bộ 3D với SketchUp (Tương tự Revit), Tự động triển khai bản vẽ (Beta),..",
@@ -175,8 +175,8 @@
         "vi": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/guides/betagon_architect/betagon_architect_vi_mx43smx5.pdf",
         "en": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/guides/betagon_architect/betagon_architect_en_mx43su7u.pdf"
       },
-      "release_notes": "BTG Architect 2.1.2 – Cập nhật mới\nCỬA VÀ GẠCH BÔNG GIÓ\n- Đặt cửa đi, cửa sổ theo mép tường: chọn Giữa, Mép ngoài hoặc Mép trong, nhập khoảng Cách mép. Có nút \"⇆ Đảo mép đặt cửa\" để chuyển nhanh.\n- Dời cửa ra mép tường ngay trong SketchUp rồi đồng bộ: cửa giữ đúng chỗ, không nhảy về giữa tường.\n- Cửa nhiều ô: nhập bề rộng riêng cho từng ô, ví dụ 900,1780 là cánh mở 900 và vách kính 1780.\n- Gạch bông gió có thêm 3 kiểu viên: nan chéo, nan chéo ngược, bánh ú. Hiện đúng trên 3D, mặt đứng và trang chi tiết cửa.\nNHÀ DỰNG BẰNG SKETCHUP\n- Mỗi bức tường là một group rời vẫn ra tường, phòng và diện tích. Chỉ cần Tag hoặc tên group có chữ Tường, Vách, Cột.\n- Trần, đèn treo, sàn trên nằm cao hơn mặt cắt không còn che mặt bằng.\n- Mái ngói từng viên tới 150.000 mặt vẫn đưa sang đủ hình.\n- Mặt bằng định vị có vùng xây dựng kèm diện tích.\n- Dim gọn, không vụn theo rãnh ván ốp. Dim mặt đứng tính theo thân nhà, không tính cột đèn sân.\n- Tên phòng, nhãn tự né đồ nội thất và đường dim.\n- Xuất PDF bộ hồ sơ có trang nặng nhanh hơn nhiều.",
-      "release_notes_version": "2.1.2",
+      "release_notes": "BTG Architect V2.0.6\n- Trang phối cảnh 3D trong bộ hồ sơ: góc nhà, mặt cắt, cầu thang; kéo chuột để xoay\n- Bảng thống kê phòng, cửa, cấu tạo sàn mái ngay trên trang\n- Dim bệ, đỉnh, bề rộng cửa trên mặt đứng; mặt bằng mái có nét ngói, cao độ sân\n- Khung thép đỡ mái kèm trang chi tiết\n- Tường đỉnh dốc, ô gạch bông gió\n- Bám mái (AT) cắt tường theo gầm thang\n- Nhà dựng bằng SketchUp ra bản vẽ sạch, có dim và diện tích\n- Sửa lỗi: tường, cột, dầm chìa lên sàn hoàn thiện; nét chia sàn và dầm; kính lan can thang; sàn quanh ô thang; dim không khớp tổng",
+      "release_notes_version": "2.0.6",
       "web": {
         "badge": "hot",
         "tagline": "Plugin thiết kế kiến trúc cho SketchUp: vẽ mặt bằng là có ngay mô hình 3D, tự động dàn trang và xuất bộ hồ sơ bản vẽ PDF.",
@@ -1402,10 +1402,10 @@
     }
   ],
   "channel": "stable",
-  "manifest_version": "admin-v2-1798076543070",
+  "manifest_version": "admin-v2-1798078544519",
   "repository_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/",
   "center_min_version": "0.17.5",
-  "generated_at": "2026-12-24T01:42:23.070Z",
+  "generated_at": "2026-12-24T02:15:44.519Z",
   "guides": [
     {
       "id": 2,
