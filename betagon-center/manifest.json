@@ -1028,13 +1028,13 @@
       "max_devices": 1,
       "min_sketchup_version": 2021,
       "max_sketchup_version": 2027,
-      "latest_version": "1.0.7",
+      "latest_version": "1.0.8",
       "icon_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/icons/betagon_stair_128.png",
       "video_intro_url": "https://youtu.be/jd3KIwF2k84",
       "video_update_url": "",
       "freemium": false,
-      "release_notes": "- Fix tạo bản thang và lan can kính k trụ",
-      "release_notes_version": "1.0.7",
+      "release_notes": "- Thang BTG: thêm kết cấu bê tông đáy phẳng (đáy cong vẫn giữ)\n- Lan can chạy một đoạn: chọn bên trái/phải, từ bậc đến bậc",
+      "release_notes_version": "1.0.8",
       "video_intro_list": [
         {
           "vi": "https://youtu.be/jd3KIwF2k84",
@@ -1433,10 +1433,10 @@
     }
   ],
   "channel": "stable",
-  "manifest_version": "admin-v2-1798188790362",
+  "manifest_version": "admin-v2-1798188884231",
   "repository_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/",
   "center_min_version": "0.17.5",
-  "generated_at": "2026-12-25T08:53:10.362Z",
+  "generated_at": "2026-12-25T08:54:44.231Z",
   "guides": [
     {
       "id": 2,
