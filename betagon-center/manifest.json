@@ -27,9 +27,9 @@
       "checksum_sha256": "",
       "min_sketchup_version": 2021,
       "max_sketchup_version": 2027,
-      "latest_version": "2.6.7",
-      "release_notes": "- 2.6.7 Fix bug sketchUp trên bản 2.6.6\nBTG LAYOUT 2.6.6 update\n- Thống kê cấu kiện chọn tay: cấu kiện giống nhau gộp một hàng, cộng số lượng, báo khi tích trùng.\n- Sửa số ghi chú: gõ số đã có thì hỏi \"Thay thế?\", các số khác tự đánh lại theo thứ tự.\n- Sửa: đổi hướng nhìn thì dim tự động dựng lại theo hình mới.\n- Sửa: đèn LED, đồ phía sau cửa kính không hiện ở phối cảnh và mặt đứng.",
-      "release_notes_version": "2.6.7",
+      "latest_version": "2.7.0",
+      "release_notes": "- Cải thiện tốc độ load file, độ mượt khi sử dụng, ae có file cũ thì chạy lại file mới để xem hiệu năng nhé",
+      "release_notes_version": "2.7.0",
       "video_update_url": "https://youtu.be/YXwGER4SMtA",
       "icon_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/icons/betagon_layout_128.png",
       "video_intro_url": "https://youtu.be/LvrpEiOEnF4",
@@ -1433,10 +1433,10 @@
     }
   ],
   "channel": "stable",
-  "manifest_version": "admin-v2-1798188884231",
+  "manifest_version": "admin-v2-1798214573699",
   "repository_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/",
   "center_min_version": "0.17.5",
-  "generated_at": "2026-12-25T08:54:44.231Z",
+  "generated_at": "2026-12-25T16:02:53.699Z",
   "guides": [
     {
       "id": 2,
