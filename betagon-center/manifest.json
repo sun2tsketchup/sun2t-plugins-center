@@ -149,7 +149,7 @@
       "published": true,
       "loader_file": "betagon_architect.rb",
       "folder": "betagon_architect",
-      "latest_version": "2.2.0",
+      "latest_version": "2.2.9",
       "min_sketchup_version": 2021,
       "max_sketchup_version": 2027,
       "description": "Plugin thiết kế kiến trúc 2D, tự động đồng bộ 3D với SketchUp (Tương tự Revit), Tự động triển khai bản vẽ (Beta),..",
@@ -175,8 +175,8 @@
         "vi": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/guides/betagon_architect/betagon_architect_vi_mx43smx5.pdf",
         "en": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/guides/betagon_architect/betagon_architect_en_mx43su7u.pdf"
       },
-      "release_notes": "BTG Architect V2.2.0\n- Thang BTG: thêm kết cấu bê tông đáy phẳng (đáy cong vẫn giữ)\n- Lan can chạy một đoạn: chọn bên trái/phải, từ bậc đến bậc\n- Bộ hồ sơ mặc định đen trắng Hidden line, chọn kiểu cho tất cả hoặc từng bản vẽ\n- Xuất CAD giống bản vẽ BTG, 1:1, mỗi tờ một Layout\n- Xuất CAD đủ ảnh phối cảnh, chữ vừa bảng, dim đúng chỗ\n- Chi tiết bậc và lan can vẽ như chi tiết thi công\n- Dim gọn hơn: WC theo tim, sàn 2 hàng dim, dim cửa mặt đứng/mặt cắt\n- Thẻ cửa đúng chỗ, chữ trên mặt bằng lát sàn có nền trắng\n- Sửa lỗi nạp lại khi cài bản ký lên bản thường",
-      "release_notes_version": "2.2.0",
+      "release_notes": "- Thêm tính năng vẽ trần thạch cao\n- Update lệnh AL có thể Align được nét ron gạch",
+      "release_notes_version": "2.2.9",
       "web": {
         "badge": "hot",
         "tagline": "Plugin thiết kế kiến trúc cho SketchUp: vẽ mặt bằng là có ngay mô hình 3D, tự động dàn trang và xuất bộ hồ sơ bản vẽ PDF.",
@@ -1433,10 +1433,10 @@
     }
   ],
   "channel": "stable",
-  "manifest_version": "admin-v2-1798214573699",
+  "manifest_version": "admin-v2-1798263929420",
   "repository_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/",
   "center_min_version": "0.17.5",
-  "generated_at": "2026-12-25T16:02:53.699Z",
+  "generated_at": "2026-12-26T05:45:29.420Z",
   "guides": [
     {
       "id": 2,
