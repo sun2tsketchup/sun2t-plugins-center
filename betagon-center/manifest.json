@@ -149,7 +149,7 @@
       "published": true,
       "loader_file": "betagon_architect.rb",
       "folder": "betagon_architect",
-      "latest_version": "2.2.9",
+      "latest_version": "2.5.8",
       "min_sketchup_version": 2021,
       "max_sketchup_version": 2027,
       "description": "Plugin thiết kế kiến trúc 2D, tự động đồng bộ 3D với SketchUp (Tương tự Revit), Tự động triển khai bản vẽ (Beta),..",
@@ -175,8 +175,8 @@
         "vi": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/guides/betagon_architect/betagon_architect_vi_mx43smx5.pdf",
         "en": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/guides/betagon_architect/betagon_architect_en_mx43su7u.pdf"
       },
-      "release_notes": "- Thêm tính năng vẽ trần thạch cao\n- Update lệnh AL có thể Align được nét ron gạch",
-      "release_notes_version": "2.2.9",
+      "release_notes": "BTG Architect V2.5.8\n- Thử nghiệm: kết nối Claude, Codex, Gemini để ra lệnh dựng hình bằng lời\n- Quan trọng: sửa lỗi mất khối 3D khi mở bảng Mặt bằng, và lỗi mất cấu kiện khi gộp Group/Component hoặc cắt dán\n- Thêm nút \"Dựng lại vào bản vẽ\": đưa cấu kiện bị mất khỏi bản vẽ trở lại từ khối 3D\n- Thêm lệnh vẽ trần thạch cao (phím TN): trần phẳng, giật cấp, hắt sáng, trần thả 600, kèm mặt bằng trần\n- Lệnh AL dóng được theo ron gạch\n- Thang chữ U tự kẻ có đủ kiểu kết cấu, gồm bê tông đáy phẳng, bậc không cao quá 175 mm\n- Khối bê tông thang kín, thành solid trong SketchUp\n- Xuất CAD mặt đứng, mặt cắt: nội thất, cửa đi, cửa sổ là block, cấu kiện chia layer riêng\n- Tên phòng, thẻ cửa, tên mái không còn bị nét đè\n- Mặt bằng phóng đúng vào công trình khi file CAD có nét nằm xa\n- Giảm tải CPU khi SketchUp không thao tác",
+      "release_notes_version": "2.5.8",
       "web": {
         "badge": "hot",
         "tagline": "Plugin thiết kế kiến trúc cho SketchUp: vẽ mặt bằng là có ngay mô hình 3D, tự động dàn trang và xuất bộ hồ sơ bản vẽ PDF.",
@@ -1433,10 +1433,10 @@
     }
   ],
   "channel": "stable",
-  "manifest_version": "admin-v2-1798263929420",
+  "manifest_version": "admin-v2-1798307571396",
   "repository_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/",
   "center_min_version": "0.17.5",
-  "generated_at": "2026-12-26T05:45:29.420Z",
+  "generated_at": "2026-12-26T17:52:51.396Z",
   "guides": [
     {
       "id": 2,
