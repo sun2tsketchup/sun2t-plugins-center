@@ -149,7 +149,7 @@
       "published": true,
       "loader_file": "betagon_architect.rb",
       "folder": "betagon_architect",
-      "latest_version": "2.5.17",
+      "latest_version": "2.6.3",
       "min_sketchup_version": 2021,
       "max_sketchup_version": 2027,
       "description": "Plugin thiết kế kiến trúc 2D, tự động đồng bộ 3D với SketchUp (Tương tự Revit), Tự động triển khai bản vẽ (Beta),..",
@@ -175,8 +175,8 @@
         "vi": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/guides/betagon_architect/betagon_architect_vi_mx43smx5.pdf",
         "en": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/guides/betagon_architect/betagon_architect_en_mx43su7u.pdf"
       },
-      "release_notes": "BTG ARCHITECT V2.5.17 - CẬP NHẬT MỚI\n- AI dựng hình và làm bản vẽ bằng lời (Claude, Codex, Gemini), xem 3D ngay khi dựng.\n- AI soát lỗi, dựng theo ảnh / PDF, đưa phương án, bóc khối lượng ra Excel.\n- Lệnh trần thạch cao (TN), tự tạo Mặt bằng trần.\n- Nối tay vịn các tầng bằng một nút.\n- AL dóng ron gạch cho thẳng hoặc khớp tường.\n- Dựng lại cấu kiện từ khối 3D vào bản vẽ.\n- Xuất CAD mặt cắt, mặt đứng giữ block; chữ trên bản vẽ không còn bị đè.\n- Sửa lỗi mất khối 3D khi mở bảng Mặt bằng; thang sắt đúc tạo nhanh hơn nhiều.",
-      "release_notes_version": "2.5.17",
+      "release_notes": "- Update tự động tích hợp AI bên ngoài BTG AI MCP ( miễn phí).\n- Kết nối Claude, ChatGPT (Codex) và Gemini với SketchUp để ra lệnh dựng hình bằng lời.",
+      "release_notes_version": "2.6.3",
       "web": {
         "badge": "hot",
         "tagline": "Plugin thiết kế kiến trúc cho SketchUp: vẽ mặt bằng là có ngay mô hình 3D, tự động dàn trang và xuất bộ hồ sơ bản vẽ PDF.",
@@ -1485,10 +1485,10 @@
     }
   ],
   "channel": "stable",
-  "manifest_version": "admin-v2-1798392587747",
+  "manifest_version": "admin-v2-1798392780279",
   "repository_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/",
   "center_min_version": "0.17.5",
-  "generated_at": "2026-12-27T17:29:47.747Z",
+  "generated_at": "2026-12-27T17:33:00.279Z",
   "guides": [
     {
       "id": 2,
