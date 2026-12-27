@@ -1443,7 +1443,7 @@
       "min_sketchup_version": 2021,
       "max_sketchup_version": 2027,
       "description": "Kết nối Claude, ChatGPT (Codex) và Gemini với SketchUp để ra lệnh dựng hình bằng lời. AI tự chọn công cụ BTG hợp với việc: kiến trúc dùng BTG Architect, nội thất dùng BTG Layout, việc còn lại dùng lệnh SketchUp. Tích chọn công cụ nào AI được dùng, xem hình 3D thay đổi ngay khi AI dựng, mỗi lệnh của AI là một lần Undo. Không cần API key: bạn chat trong ứng dụng AI quen dùng.",
-      "icon_url": "",
+      "icon_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/icons/betagon_ai_mcp_128.png",
       "video_intro_url": "",
       "video_update_url": "",
       "trial_enabled": false,
@@ -1456,10 +1456,10 @@
     }
   ],
   "channel": "stable",
-  "manifest_version": "admin-v2-1798392181910",
+  "manifest_version": "admin-v2-1798392187854",
   "repository_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/",
   "center_min_version": "0.17.5",
-  "generated_at": "2026-12-27T17:23:01.910Z",
+  "generated_at": "2026-12-27T17:23:07.854Z",
   "guides": [
     {
       "id": 2,
