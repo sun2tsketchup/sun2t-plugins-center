@@ -1452,14 +1452,39 @@
       "trial_policy_version": "2.9",
       "requires_restart": false,
       "hot_reload": true,
+      "web": {
+        "badge": "new",
+        "tagline": "Kết nối và ra lệnh cho AI ( Claude, GPT, Gemini) dựng hình trong SketchUp bằng các công cụ BTG hoặc các lệnh cơ bả từ SketchUp.",
+        "free_note": "Miễn phí hoàn toàn, tải và cập nhật qua BTG Center. Lệnh của BTG Architect / BTG Layout cần bản quyền plugin đó.",
+        "features": [
+          [
+            "Một kết nối cho mọi AI",
+            "Claude (cài 1 file), ChatGPT Codex, Gemini / Antigravity: bấm một nút là nối",
+            "",
+            ""
+          ],
+          [
+            "AI tự chọn công cụ BTG",
+            "Kiến trúc dùng BTG Architect, nội thất dùng BTG Layout, chỉ dùng lệnh SketchUp khi không có công cụ BTG hợp",
+            "",
+            ""
+          ],
+          [
+            "Xem 3D trực tiếp",
+            "Màn hình tự quay tới chỗ AI vừa dựng",
+            "",
+            ""
+          ]
+        ]
+      },
       "sort_order": 99
     }
   ],
   "channel": "stable",
-  "manifest_version": "admin-v2-1798392187854",
+  "manifest_version": "admin-v2-1798392365093",
   "repository_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/",
   "center_min_version": "0.17.5",
-  "generated_at": "2026-12-27T17:23:07.854Z",
+  "generated_at": "2026-12-27T17:26:05.093Z",
   "guides": [
     {
       "id": 2,
