@@ -27,9 +27,9 @@
       "checksum_sha256": "",
       "min_sketchup_version": 2021,
       "max_sketchup_version": 2027,
-      "latest_version": "2.7.0",
-      "release_notes": "- Cải thiện tốc độ load file, độ mượt khi sử dụng, ae có file cũ thì chạy lại file mới để xem hiệu năng nhé",
-      "release_notes_version": "2.7.0",
+      "latest_version": "2.7.4",
+      "release_notes": "- Update tự động tích hợp AI bên ngoài qua BTG AI MCP ( miễn phí).\n- Kết nối Claude, ChatGPT (Codex) và Gemini với SketchUp để ra lệnh dựng hình bằng lời.",
+      "release_notes_version": "2.7.4",
       "video_update_url": "https://youtu.be/YXwGER4SMtA",
       "icon_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/icons/betagon_layout_128.png",
       "video_intro_url": "https://youtu.be/LvrpEiOEnF4",
@@ -1485,10 +1485,10 @@
     }
   ],
   "channel": "stable",
-  "manifest_version": "admin-v2-1798392780279",
+  "manifest_version": "admin-v2-1798393231203",
   "repository_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/",
   "center_min_version": "0.17.5",
-  "generated_at": "2026-12-27T17:33:00.279Z",
+  "generated_at": "2026-12-27T17:40:31.203Z",
   "guides": [
     {
       "id": 2,
