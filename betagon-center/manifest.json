@@ -1439,7 +1439,7 @@
       "published": true,
       "loader_file": "betagon_ai_mcp.rb",
       "folder": "betagon_ai_mcp",
-      "latest_version": "1.0.3",
+      "latest_version": "1.0.5",
       "min_sketchup_version": 2021,
       "max_sketchup_version": 2027,
       "description": "Kết nối Claude, ChatGPT (Codex) và Gemini với SketchUp để ra lệnh dựng hình bằng lời. AI tự chọn công cụ BTG hợp với việc: kiến trúc dùng BTG Architect, nội thất dùng BTG Layout, việc còn lại dùng lệnh SketchUp. Tích chọn công cụ nào AI được dùng, xem hình 3D thay đổi ngay khi AI dựng, mỗi lệnh của AI là một lần Undo. Không cần API key: bạn chat trong ứng dụng AI quen dùng.",
@@ -1477,18 +1477,18 @@
           ]
         ]
       },
-      "download_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/packages/BTG_AI_MCP_V1.0.3.rbz",
-      "checksum_sha256": "aae26cafee5be25b622a27e57e30030a813f8d04f874650c8651b1f0bf21fa21",
-      "release_notes": "- Tự động tích hợp AI bên ngoài qua BTG AI MCP ( miễn phí).\r\n- Kết nối Claude, ChatGPT (Codex) và Gemini với SketchUp để ra lệnh dựng hình bằng lời.",
-      "release_notes_version": "1.0.3",
+      "download_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/packages/BTG_AI_MCP_V1.0.5.rbz",
+      "checksum_sha256": "e0c72f8edb49ae12bb2ec601a8d553c7f6d05cac90cb136cc214902cae1e2863",
+      "release_notes": "- Cổng kết nối tự động với AI bên ngoài SketchUp ( miễn phí).\r\n- Kết nối Claude, ChatGPT (Codex) và Gemini với SketchUp để ra lệnh dựng hình bằng câu lệnh.",
+      "release_notes_version": "1.0.5",
       "sort_order": 99
     }
   ],
   "channel": "stable",
-  "manifest_version": "admin-v2-1798394960137",
+  "manifest_version": "admin-v2-1798402863202",
   "repository_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/",
   "center_min_version": "0.17.5",
-  "generated_at": "2026-12-27T18:09:20.137Z",
+  "generated_at": "2026-12-27T20:21:03.202Z",
   "guides": [
     {
       "id": 2,
