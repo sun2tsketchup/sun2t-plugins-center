@@ -391,7 +391,7 @@
       "max_sketchup_version": 2027,
       "description": "Kết nối Claude, ChatGPT (Codex) và Gemini với SketchUp để ra lệnh dựng hình bằng lời. AI tự chọn công cụ BTG hợp với việc: kiến trúc dùng BTG Architect, nội thất dùng BTG Layout, việc còn lại dùng lệnh SketchUp. Tích chọn công cụ nào AI được dùng, xem hình 3D thay đổi ngay khi AI dựng, mỗi lệnh của AI là một lần Undo. Không cần API key: bạn chat trong ứng dụng AI quen dùng.",
       "icon_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/icons/betagon_ai_mcp_128.png",
-      "video_intro_url": "",
+      "video_intro_url": "https://youtu.be/RspmUTmBcYI",
       "video_update_url": "",
       "trial_enabled": false,
       "trial_minutes": 0,
@@ -428,6 +428,7 @@
       "checksum_sha256": "817d5bd22cdf974ceea64fd636b94020d622326d13b826dbae63d32907fab3ce",
       "release_notes": "",
       "release_notes_version": "1.0.6",
+      "video_guide_url": "https://youtu.be/RspmUTmBcYI",
       "sort_order": 3
     },
     {
@@ -1295,6 +1296,37 @@
       "freemium": false
     },
     {
+      "slug": "betagon_landscape",
+      "name": "BTG Landscape",
+      "category": "Architecture",
+      "type": "paid",
+      "published": true,
+      "loader_file": "betagon_landscape.rb",
+      "folder": "betagon_landscape",
+      "description": "Thiết kế cảnh quan sân vườn trong SketchUp: địa hình từ lưới hoặc đường đồng mức CAD, cọ nắn địa hình (nâng, hạ, làm phẳng, làm mượt), san nền có mái taluy, lối đi cong mềm bám địa hình, bậc đá lên dốc, đá bước, hồ cá koi có gờ trồng cây, mặt nước, đá viền và cá koi.",
+      "description_en": "Garden and landscape design in SketchUp: terrain from a grid or CAD contour lines, terrain sculpting (raise, lower, flatten, smooth), graded pads with banks, smooth curved paths that follow the ground, garden steps, stepping stones, and koi ponds with planting shelf, water, rim rocks and koi.",
+      "trial_enabled": true,
+      "trial_minutes": 4320,
+      "trial_hours": 72,
+      "trial_policy_version": "2.9",
+      "requires_restart": false,
+      "hot_reload": true,
+      "hot_reload_entry": "../betagon_landscape.rb",
+      "hot_reload_hook": "",
+      "requires_purchase": true,
+      "server_managed": true,
+      "download_url": "",
+      "checksum_sha256": "",
+      "price_vnd": 0,
+      "max_devices": 1,
+      "min_sketchup_version": 2021,
+      "max_sketchup_version": 2027,
+      "latest_version": "",
+      "sort_order": 13,
+      "icon_url": "",
+      "freemium": false
+    },
+    {
       "slug": "betagon_material",
       "name": "BTG Material",
       "category": "Interior",
@@ -1485,10 +1517,10 @@
     }
   ],
   "channel": "stable",
-  "manifest_version": "admin-v2-1798472600143",
+  "manifest_version": "admin-v2-1798476967409",
   "repository_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/",
   "center_min_version": "0.17.5",
-  "generated_at": "2026-12-28T16:42:21.409Z",
+  "generated_at": "2026-12-28T16:56:07.409Z",
   "guides": [
     {
       "id": 2,
