@@ -379,6 +379,58 @@
       "sort_order": 2
     },
     {
+      "slug": "betagon_ai_mcp",
+      "name": "BTG AI MCP",
+      "category": "Utilities",
+      "type": "free",
+      "published": true,
+      "loader_file": "betagon_ai_mcp.rb",
+      "folder": "betagon_ai_mcp",
+      "latest_version": "1.0.5",
+      "min_sketchup_version": 2021,
+      "max_sketchup_version": 2027,
+      "description": "Kết nối Claude, ChatGPT (Codex) và Gemini với SketchUp để ra lệnh dựng hình bằng lời. AI tự chọn công cụ BTG hợp với việc: kiến trúc dùng BTG Architect, nội thất dùng BTG Layout, việc còn lại dùng lệnh SketchUp. Tích chọn công cụ nào AI được dùng, xem hình 3D thay đổi ngay khi AI dựng, mỗi lệnh của AI là một lần Undo. Không cần API key: bạn chat trong ứng dụng AI quen dùng.",
+      "icon_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/icons/betagon_ai_mcp_128.png",
+      "video_intro_url": "",
+      "video_update_url": "",
+      "trial_enabled": false,
+      "trial_minutes": 0,
+      "trial_hours": 0,
+      "trial_policy_version": "2.9",
+      "requires_restart": false,
+      "hot_reload": true,
+      "web": {
+        "badge": "new",
+        "tagline": "Kết nối và ra lệnh cho AI ( Claude, GPT, Gemini) dựng hình trong SketchUp bằng các công cụ BTG hoặc các lệnh cơ bả từ SketchUp.",
+        "free_note": "Miễn phí hoàn toàn, tải và cập nhật qua BTG Center. Lệnh của BTG Architect / BTG Layout cần bản quyền plugin đó.",
+        "features": [
+          [
+            "Một kết nối cho mọi AI",
+            "Claude (cài 1 file), ChatGPT Codex, Gemini / Antigravity: bấm một nút là nối",
+            "",
+            ""
+          ],
+          [
+            "AI tự chọn công cụ BTG",
+            "Kiến trúc dùng BTG Architect, nội thất dùng BTG Layout, chỉ dùng lệnh SketchUp khi không có công cụ BTG hợp",
+            "",
+            ""
+          ],
+          [
+            "Xem 3D trực tiếp",
+            "Màn hình tự quay tới chỗ AI vừa dựng",
+            "",
+            ""
+          ]
+        ]
+      },
+      "download_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/packages/BTG_AI_MCP_V1.0.5.rbz",
+      "checksum_sha256": "e0c72f8edb49ae12bb2ec601a8d553c7f6d05cac90cb136cc214902cae1e2863",
+      "release_notes": "- Cổng kết nối tự động với AI bên ngoài SketchUp ( miễn phí).\r\n- Kết nối Claude, ChatGPT (Codex) và Gemini với SketchUp để ra lệnh dựng hình bằng câu lệnh.",
+      "release_notes_version": "1.0.5",
+      "sort_order": 3
+    },
+    {
       "slug": "betagon_smart_roof",
       "name": "Betagon Smart Roof",
       "category": "Architecture",
@@ -479,7 +531,7 @@
         "vi": "https://betagon-plugins.pages.dev/docs/Betagon_Smart_Roof_3.0.1_Huong_dan_su_dung.pdf",
         "en": "https://betagon-plugins.pages.dev/docs/Betagon_Smart_Roof_3.0.1_User_Guide_EN.pdf"
       },
-      "sort_order": 3,
+      "sort_order": 4,
       "purchase_plans": [
         {
           "key": "smart_roof_1",
@@ -538,7 +590,7 @@
       "trial_minutes": 0,
       "trial_hours": 0,
       "trial_policy_version": "2.9",
-      "sort_order": 4
+      "sort_order": 5
     },
     {
       "slug": "betagon_kts",
@@ -652,7 +704,7 @@
       "checksum_sha256": "43a0003694c4ba4d5938e361b2506f704627bea297ec44350c50eb613c5394bb",
       "release_notes": "Di chuyển trong mô hình SketchUp trải nghiệm các tư thế tiêu chuẩn, kiểm tra khônng gian và kích thước",
       "release_notes_version": "1.7.3",
-      "sort_order": 5
+      "sort_order": 6
     },
     {
       "slug": "betagon_cnc",
@@ -760,7 +812,7 @@
           ]
         ]
       },
-      "sort_order": 6,
+      "sort_order": 7,
       "purchase_plans": [
         {
           "key": "cnc_1",
@@ -889,7 +941,7 @@
         "vi": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/guides/betagon_sun/betagon_sun_vi_mwesqfs3.pdf",
         "en": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/guides/betagon_sun/betagon_sun_en_mwesr87a.pdf"
       },
-      "sort_order": 7
+      "sort_order": 8
     },
     {
       "slug": "betagon_converter",
@@ -978,7 +1030,7 @@
         "en": "https://betagon-plugins.pages.dev/docs/Betagon_Converter_User_Guide_EN.pdf"
       },
       "freemium": false,
-      "sort_order": 8,
+      "sort_order": 9,
       "purchase_plans": [
         {
           "key": "converter_1",
@@ -1115,7 +1167,7 @@
           ]
         ]
       },
-      "sort_order": 9,
+      "sort_order": 10,
       "purchase_plans": [
         {
           "key": "stair_1",
@@ -1170,7 +1222,7 @@
         "vi": "https://betagon-plugins.pages.dev/docs/Betagon_PathTools_Huong_dan_VI_V1.0.2.pdf",
         "en": "https://betagon-plugins.pages.dev/docs/Betagon_PathTools_User_Guide_EN_V1.0.2.pdf"
       },
-      "sort_order": 10
+      "sort_order": 11
     },
     {
       "slug": "betagon_smart_face",
@@ -1209,7 +1261,7 @@
       "trial_minutes": 0,
       "trial_hours": 0,
       "trial_policy_version": "2.9",
-      "sort_order": 11
+      "sort_order": 12
     },
     {
       "slug": "betagon_cabinet",
@@ -1238,7 +1290,7 @@
       "min_sketchup_version": 2021,
       "max_sketchup_version": 2027,
       "latest_version": "",
-      "sort_order": 12,
+      "sort_order": 13,
       "icon_url": "",
       "freemium": false
     },
@@ -1269,7 +1321,7 @@
       "min_sketchup_version": 2021,
       "max_sketchup_version": 2027,
       "latest_version": "",
-      "sort_order": 12,
+      "sort_order": 14,
       "icon_url": "",
       "freemium": false
     },
@@ -1306,7 +1358,7 @@
         "vi": "https://betagon-plugins.pages.dev/docs/Betagon_Rotate_Tools_V2.0.1_Huong_dan_su_dung.pdf",
         "en": "https://betagon-plugins.pages.dev/docs/Betagon_Rotate_Tools_V2.0.1_User_Guide_EN.pdf"
       },
-      "sort_order": 13
+      "sort_order": 15
     },
     {
       "slug": "betagon_png",
@@ -1336,7 +1388,7 @@
       "min_sketchup_version": 2021,
       "max_sketchup_version": 2027,
       "latest_version": "",
-      "sort_order": 14,
+      "sort_order": 16,
       "icon_url": ""
     },
     {
@@ -1366,7 +1418,7 @@
       "min_sketchup_version": 2021,
       "max_sketchup_version": 2027,
       "latest_version": "",
-      "sort_order": 15,
+      "sort_order": 17,
       "icon_url": "",
       "freemium": false
     },
@@ -1392,7 +1444,7 @@
       "checksum_sha256": "",
       "requires_restart": true,
       "icon_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/icons/betagon_door_and_window_128.png",
-      "sort_order": 16
+      "sort_order": 18
     },
     {
       "slug": "betagon_faceme_2d",
@@ -1411,7 +1463,7 @@
       "requires_restart": true,
       "icon_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/icons/betagon_faceme_2d_128.png",
       "hot_reload": false,
-      "sort_order": 17
+      "sort_order": 19
     },
     {
       "slug": "betagon_cabinet_door",
@@ -1429,66 +1481,14 @@
       "checksum_sha256": "",
       "requires_restart": true,
       "icon_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/icons/betagon_cabinet_door_128.png",
-      "sort_order": 18
-    },
-    {
-      "slug": "betagon_ai_mcp",
-      "name": "BTG AI MCP",
-      "category": "Utilities",
-      "type": "free",
-      "published": true,
-      "loader_file": "betagon_ai_mcp.rb",
-      "folder": "betagon_ai_mcp",
-      "latest_version": "1.0.5",
-      "min_sketchup_version": 2021,
-      "max_sketchup_version": 2027,
-      "description": "Kết nối Claude, ChatGPT (Codex) và Gemini với SketchUp để ra lệnh dựng hình bằng lời. AI tự chọn công cụ BTG hợp với việc: kiến trúc dùng BTG Architect, nội thất dùng BTG Layout, việc còn lại dùng lệnh SketchUp. Tích chọn công cụ nào AI được dùng, xem hình 3D thay đổi ngay khi AI dựng, mỗi lệnh của AI là một lần Undo. Không cần API key: bạn chat trong ứng dụng AI quen dùng.",
-      "icon_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/icons/betagon_ai_mcp_128.png",
-      "video_intro_url": "",
-      "video_update_url": "",
-      "trial_enabled": false,
-      "trial_minutes": 0,
-      "trial_hours": 0,
-      "trial_policy_version": "2.9",
-      "requires_restart": false,
-      "hot_reload": true,
-      "web": {
-        "badge": "new",
-        "tagline": "Kết nối và ra lệnh cho AI ( Claude, GPT, Gemini) dựng hình trong SketchUp bằng các công cụ BTG hoặc các lệnh cơ bả từ SketchUp.",
-        "free_note": "Miễn phí hoàn toàn, tải và cập nhật qua BTG Center. Lệnh của BTG Architect / BTG Layout cần bản quyền plugin đó.",
-        "features": [
-          [
-            "Một kết nối cho mọi AI",
-            "Claude (cài 1 file), ChatGPT Codex, Gemini / Antigravity: bấm một nút là nối",
-            "",
-            ""
-          ],
-          [
-            "AI tự chọn công cụ BTG",
-            "Kiến trúc dùng BTG Architect, nội thất dùng BTG Layout, chỉ dùng lệnh SketchUp khi không có công cụ BTG hợp",
-            "",
-            ""
-          ],
-          [
-            "Xem 3D trực tiếp",
-            "Màn hình tự quay tới chỗ AI vừa dựng",
-            "",
-            ""
-          ]
-        ]
-      },
-      "download_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/packages/BTG_AI_MCP_V1.0.5.rbz",
-      "checksum_sha256": "e0c72f8edb49ae12bb2ec601a8d553c7f6d05cac90cb136cc214902cae1e2863",
-      "release_notes": "- Cổng kết nối tự động với AI bên ngoài SketchUp ( miễn phí).\r\n- Kết nối Claude, ChatGPT (Codex) và Gemini với SketchUp để ra lệnh dựng hình bằng câu lệnh.",
-      "release_notes_version": "1.0.5",
-      "sort_order": 99
+      "sort_order": 20
     }
   ],
   "channel": "stable",
-  "manifest_version": "admin-v2-1798402870102",
+  "manifest_version": "admin-v2-1798464825667",
   "repository_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/",
   "center_min_version": "0.17.5",
-  "generated_at": "2026-12-27T20:21:10.102Z",
+  "generated_at": "2026-12-28T13:33:45.667Z",
   "guides": [
     {
       "id": 2,
@@ -1561,7 +1561,7 @@
       "download_url": "",
       "checksum_sha256": "",
       "latest_version": "1.0.0",
-      "sort_order": 19,
+      "sort_order": 21,
       "icon_url": "",
       "price_vnd": 0,
       "max_devices": 1,
@@ -1596,7 +1596,7 @@
           ]
         ]
       },
-      "sort_order": 20,
+      "sort_order": 22,
       "download_url": "",
       "checksum_sha256": "",
       "addon_download_path": "/api/addon-download/betagon_betagonkeymouse",
