@@ -27,9 +27,9 @@
       "checksum_sha256": "",
       "min_sketchup_version": 2021,
       "max_sketchup_version": 2027,
-      "latest_version": "2.7.4",
-      "release_notes": "- Update tự động tích hợp AI bên ngoài qua BTG AI MCP ( miễn phí).\n- Kết nối Claude, ChatGPT (Codex) và Gemini với SketchUp để ra lệnh dựng hình bằng lời.",
-      "release_notes_version": "2.7.4",
+      "latest_version": "2.7.7",
+      "release_notes": "BTG LAYOUT 2.7.7\n- AI dựng nội thất bằng tấm ván thật qua plugin miễn phí BTG AI MCP: dựng theo mô tả / ảnh, kiểm tra, tự sửa, ra bản vẽ.\n- Bảng vật liệu trên trang sửa được như bảng ở trang riêng: sửa ô, thêm hàng / cột, tách bảng.\n- Dọn dim trùng: giữ dim vẽ tay, dim đã sửa, đã khoá.\n- Sửa: mở lại dự án không tự dim chồng.\n- Sửa: Layout lag, đơ khi lưu; dựng bản vẽ nhanh hơn.\n- Sửa: cửa kính có đợt phía sau chỉ còn 1 ký hiệu cánh.\n- Sửa: vân gỗ ra màu xám; ảnh \"Giống SketchUp\" mất chân tủ.\n- Sửa: cập nhật từ BTG Center báo lỗi hoặc phải khởi động lại SketchUp.",
+      "release_notes_version": "2.7.7",
       "video_update_url": "https://youtu.be/YXwGER4SMtA",
       "icon_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/icons/betagon_layout_128.png",
       "video_intro_url": "https://youtu.be/LvrpEiOEnF4",
@@ -1517,10 +1517,10 @@
     }
   ],
   "channel": "stable",
-  "manifest_version": "admin-v2-1798483093936",
+  "manifest_version": "admin-v2-1798529999454",
   "repository_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/",
   "center_min_version": "0.17.5",
-  "generated_at": "2026-12-28T18:38:13.936Z",
+  "generated_at": "2026-12-29T07:39:59.454Z",
   "guides": [
     {
       "id": 2,
