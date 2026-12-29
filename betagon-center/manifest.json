@@ -149,7 +149,7 @@
       "published": true,
       "loader_file": "betagon_architect.rb",
       "folder": "betagon_architect",
-      "latest_version": "2.6.9",
+      "latest_version": "2.7.0",
       "min_sketchup_version": 2021,
       "max_sketchup_version": 2027,
       "description": "Plugin thiết kế kiến trúc 2D, tự động đồng bộ 3D với SketchUp (Tương tự Revit), Tự động triển khai bản vẽ (Beta),..",
@@ -175,8 +175,8 @@
         "vi": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/guides/betagon_architect/betagon_architect_vi_mx43smx5.pdf",
         "en": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/guides/betagon_architect/betagon_architect_en_mx43su7u.pdf"
       },
-      "release_notes": "BTG Architect 2.6.9\n- Fix sàn phủ len chân cửa\n- Thao tác chọn sàn sẽ chọn lớp sàn bên trên, bấm tab để chọn lớp dưới\n- Góc tường giao giữa tường cao và thấp k còn bị vát chéo\n- Đục tường, sửa tường BTG từ SketchUp BTG sẽ sửa theo hình dạng bị cắt/đục mới.",
-      "release_notes_version": "2.6.9",
+      "release_notes": "- Bổ xung cột, dầm thép (H)\n- Thêm nút sửa nét file cad khi dùng import cad",
+      "release_notes_version": "2.7.0",
       "web": {
         "badge": "hot",
         "tagline": "Plugin thiết kế kiến trúc cho SketchUp: vẽ mặt bằng là có ngay mô hình 3D, tự động dàn trang và xuất bộ hồ sơ bản vẽ PDF.",
@@ -1517,10 +1517,10 @@
     }
   ],
   "channel": "stable",
-  "manifest_version": "admin-v2-1798529999454",
+  "manifest_version": "admin-v2-1798530180632",
   "repository_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/",
   "center_min_version": "0.17.5",
-  "generated_at": "2026-12-29T07:39:59.454Z",
+  "generated_at": "2026-12-29T07:43:00.632Z",
   "guides": [
     {
       "id": 2,
