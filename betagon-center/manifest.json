@@ -1520,7 +1520,7 @@
   "manifest_version": "admin-v2-1798721023033",
   "repository_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/",
   "center_min_version": "0.17.5",
-  "generated_at": "2026-12-31T12:43:43.033Z",
+  "generated_at": "2026-12-31T13:09:14.247Z",
   "guides": [
     {
       "id": 2,
@@ -1558,10 +1558,9 @@
     "hero_image": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/web/site/mxk8p9l1_fd08c82c-2439-4b70-bed6-09211127e45f.png",
     "contact_qr": "assets/img/qr_zalo_thanh.png",
     "donate_qr": "assets/img/qr_donate.png",
-    "zalo_url": "https://zalo.me/g/rkagf7cvowt17pmlo0f9",
+    "zalo_url": "https://zalo.me/g/bt3vb3lrez4kmfi5c2yb",
     "featured": [
       "betagon_layout",
-      "betagon_ai_mcp",
       "betagon_architect"
     ],
     "hidden_slugs": [
