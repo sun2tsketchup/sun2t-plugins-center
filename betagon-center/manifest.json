@@ -27,9 +27,9 @@
       "checksum_sha256": "",
       "min_sketchup_version": 2021,
       "max_sketchup_version": 2027,
-      "latest_version": "2.7.7",
-      "release_notes": "BTG LAYOUT 2.7.7\n- AI dựng nội thất bằng tấm ván thật qua plugin miễn phí BTG AI MCP: dựng theo mô tả / ảnh, kiểm tra, tự sửa, ra bản vẽ.\n- Bảng vật liệu trên trang sửa được như bảng ở trang riêng: sửa ô, thêm hàng / cột, tách bảng.\n- Dọn dim trùng: giữ dim vẽ tay, dim đã sửa, đã khoá.\n- Sửa: mở lại dự án không tự dim chồng.\n- Sửa: Layout lag, đơ khi lưu; dựng bản vẽ nhanh hơn.\n- Sửa: cửa kính có đợt phía sau chỉ còn 1 ký hiệu cánh.\n- Sửa: vân gỗ ra màu xám; ảnh \"Giống SketchUp\" mất chân tủ.\n- Sửa: cập nhật từ BTG Center báo lỗi hoặc phải khởi động lại SketchUp.",
-      "release_notes_version": "2.7.7",
+      "latest_version": "2.7.9",
+      "release_notes": "BTG Layout 2.7.9\n- Gộp khoảng bỏ qua vào dim bên cạnh: hàng dim nối liền, cộng đúng dim tổng.\n- Làm tròn số dim theo mm (5, 10…), xuất CAD cũng giữ.\n- Khung tên lấy từ DXF tự gắn tên bản vẽ, số tờ, tỉ lệ, ngày.\n- Tiền tố số tờ ngay trên danh sách trang giấy: A-01 thành TK-01.\n- Sửa: mở dự án cũ, hình bị xoay lệch so với dim.",
+      "release_notes_version": "2.7.9",
       "video_update_url": "https://youtu.be/YXwGER4SMtA",
       "icon_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/icons/betagon_layout_128.png",
       "video_intro_url": "https://youtu.be/LvrpEiOEnF4",
@@ -1517,10 +1517,10 @@
     }
   ],
   "channel": "stable",
-  "manifest_version": "admin-v2-1798530180632",
+  "manifest_version": "admin-v2-1798721023033",
   "repository_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/",
   "center_min_version": "0.17.5",
-  "generated_at": "2026-12-29T07:43:00.632Z",
+  "generated_at": "2026-12-31T12:43:43.033Z",
   "guides": [
     {
       "id": 2,
