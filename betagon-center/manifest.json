@@ -149,7 +149,7 @@
       "published": true,
       "loader_file": "betagon_architect.rb",
       "folder": "betagon_architect",
-      "latest_version": "2.21.7",
+      "latest_version": "2.21.8",
       "min_sketchup_version": 2021,
       "max_sketchup_version": 2027,
       "description": "Plugin thiết kế kiến trúc 2D, tự động đồng bộ 3D với SketchUp (Tương tự Revit), Tự động triển khai bản vẽ (Beta),..",
@@ -175,8 +175,8 @@
         "vi": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/guides/betagon_architect/betagon_architect_vi_mx43smx5.pdf",
         "en": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/guides/betagon_architect/betagon_architect_en_mx43su7u.pdf"
       },
-      "release_notes": "- Nút Cote sàn (CE) trong tab Chú thích: bấm lên sàn là ra số theo mặt sàn, sửa cốt sàn thì số đổi theo, gõ tay được số khác.\n- Dim bắt vào tim ký hiệu thiết bị điện nước; dời thiết bị thì dim đi theo; chỉ in trên bản vẽ điện nước.",
-      "release_notes_version": "2.21.7",
+      "release_notes": "Bản 2.21.8 đã có ạ. Anh/chị mở mặt đứng:\n- Gõ SC, kẻ ngang chỗ cần cắt, bấm phía dưới hoặc phía trên để chọn hướng nhìn.\n- Gõ CE rồi bấm mép sàn hoặc gõ +0.610 để thêm cao độ sàn hoàn thiện.\n- Mặt bằng cắt 1200 không còn nét trần nữa ạ.",
+      "release_notes_version": "2.21.8",
       "web": {
         "badge": "hot",
         "tagline": "Thiết kế kiến trúc trong SketchUp: dựng nhà 3D, tính kết cấu, điện nước theo TCVN và tự dàn trang hồ sơ bản vẽ.",
@@ -1680,10 +1680,10 @@
     }
   ],
   "channel": "stable",
-  "manifest_version": "admin-v2-1798876405820",
+  "manifest_version": "admin-v2-1798880930072",
   "repository_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/",
   "center_min_version": "0.17.5",
-  "generated_at": "2027-01-02T07:53:25.820Z",
+  "generated_at": "2027-01-02T09:08:50.072Z",
   "guides": [
     {
       "id": 2,
