@@ -263,6 +263,126 @@
       "default_plan_key": "architect_1"
     },
     {
+      "slug": "betagon_door_window",
+      "name": "BTG Door & Window",
+      "category": "Architecture",
+      "type": "paid",
+      "published": true,
+      "loader_file": "betagon_door_window.rb",
+      "folder": "betagon_door_window",
+      "description": "Đặt cửa đi, cửa sổ, cửa cuốn và cổng trong SketchUp. Rê chuột vào ô trống là thấy cửa xem trước, bấm là vừa khít, kể cả ô vòm; bấm lên tường đặc thì tường tự khoét; quét chọn cả nhà để gắn hàng loạt theo bộ cửa. 10 bộ, 233 mẫu: nhôm Xingfa, C-CLASS, Maxpro.JP, Slim, kính cường lực, gỗ, thép, nhựa lõi thép, cửa cuốn, cổng; có ô fix, cửa góc L, vách kính chia ô, pano, lá sách, phào, bậu đá. Đóng mở từng cánh hoặc mọi cửa, thước Lỗ Ban, soát lỗi cửa. Bảng thống kê, bản vẽ kỹ thuật PDF / DXF, sơ đồ cắt cây 6 m, báo giá PDF / Excel. Dùng thử 3 ngày.",
+      "description_en": "Doors and windows for the openings in your SketchUp walls: hover an opening to preview, click and it fits; one button fills every opening (floor-level openings get doors, the rest windows, single, unequal, double or sliding picked by width); 48 models: wooden, aluminium and glass, uPVC, wood-grain steel, frameless glass, roller shutters, casement, sliding, awning and louvred windows; open and close leaves with motion; parameters (opening type, leaf face, colours, materials, frame, top light, architraves, opening angle); door schedule with D1, W1 marks to Excel.",
+      "trial_enabled": true,
+      "trial_minutes": 4320,
+      "trial_hours": 72,
+      "trial_policy_version": "2.9",
+      "requires_restart": false,
+      "hot_reload": true,
+      "hot_reload_entry": "../betagon_door_window.rb",
+      "hot_reload_hook": "",
+      "requires_purchase": true,
+      "server_managed": true,
+      "download_url": "",
+      "checksum_sha256": "",
+      "price_vnd": 159000,
+      "max_devices": 1,
+      "min_sketchup_version": 2021,
+      "max_sketchup_version": 2027,
+      "latest_version": "1.0.1",
+      "icon_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/icons/betagon_door_window_128.png",
+      "video_intro_url": "",
+      "video_update_url": "",
+      "freemium": false,
+      "web": {
+        "badge": "new",
+        "tagline": "Tự động gắn cửa đi, cửa sổ, cổng, (chuẩn Catalog hãng) cho cả công trình, ra luôn bản vẽ và báo giá.",
+        "free_note": "Dùng thử miễn phí 3 ngày đủ tính năng, cài qua BTG Center.",
+        "features": [
+          [
+            "Đặt cửa nhanh",
+            "Quét chọn cả nhà để gắn hàng loạt theo bộ cửa, hoặc bấm từng ô trống, ô vòm, góc chữ L. Tường đặc tự khoét theo cửa, dời cửa thì lỗ đi theo",
+            "",
+            ""
+          ],
+          [
+            "10 bộ, 233 mẫu",
+            "Nhôm Xingfa, C-CLASS, Maxpro.JP, Slim, kính, gỗ, thép, nhựa lõi thép, cửa cuốn, cổng. Đổi kích thước, màu, kiểu mở, ô fix, nan, pano, lá sách, phào, bậu đá",
+            "",
+            ""
+          ],
+          [
+            "Đóng mở, Lỗ Ban, soát lỗi",
+            "Mở từng cánh hoặc mọi cửa, xem cung Lỗ Ban theo lọt lòng, tìm cánh đụng nhau, vướng đồ, lọt lòng hẹp, cánh quá cỡ",
+            "",
+            ""
+          ],
+          [
+            "Bản vẽ, cắt cây, báo giá",
+            "Bảng thống kê, bản vẽ kỹ thuật PDF / DXF, sơ đồ cắt cây 6 m, báo giá theo m² hoặc vật tư xuất PDF / Excel, lấy từ cửa trong mô hình",
+            "",
+            ""
+          ]
+        ],
+        "gallery": [
+          [
+            "https://youtu.be/ynYB0XAgw14",
+            "Video giới thiệu",
+            "Intro video"
+          ],
+          [
+            "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/web/betagon_door_window/mye2pn22_01_anh_bia_VI.jpg",
+            "",
+            ""
+          ],
+          [
+            "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/web/betagon_door_window/mye2prqm_02_dat_cua_nhanh.jpg",
+            "",
+            ""
+          ],
+          [
+            "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/web/betagon_door_window/mye2pxdl_03_thu_vien_233_mau.jpg",
+            "",
+            ""
+          ],
+          [
+            "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/web/betagon_door_window/mye2q18k_04_dong_mo_lo_ban_soat_loi.jpg",
+            "",
+            ""
+          ],
+          [
+            "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/web/betagon_door_window/mye2q4q5_05_ban_ve_cat_cay_bao_gia.jpg",
+            "",
+            ""
+          ]
+        ]
+      },
+      "release_notes": "- Ra mắt BTG Door & Window: đặt cửa vào ô trống, tường đặc hoặc gắn hàng loạt cả nhà.\n- 10 bộ, 233 mẫu: nhôm, kính, gỗ, thép, nhựa lõi thép, cửa cuốn, cổng.\n- Thước Lỗ Ban, soát lỗi cửa, đóng mở từng cánh.\n- Thống kê, bản vẽ kỹ thuật PDF / DXF, sơ đồ cắt cây 6 m, báo giá PDF / Excel.",
+      "release_notes_version": "1.0.1",
+      "sort_order": 2,
+      "purchase_plans": [
+        {
+          "key": "door_window_1",
+          "name": "Gói 1 máy",
+          "price_vnd": 159000,
+          "device_slots": 1
+        },
+        {
+          "key": "door_window_2",
+          "name": "Gói 2 máy",
+          "price_vnd": 229000,
+          "device_slots": 2
+        },
+        {
+          "key": "door_window_3",
+          "name": "Gói 3 máy",
+          "price_vnd": 299000,
+          "device_slots": 3
+        }
+      ],
+      "account_device_cap": 9999,
+      "default_plan_key": "door_window_1"
+    },
+    {
       "slug": "betagon_smart_tool",
       "name": "BTG Smart Tool",
       "category": "Utilities",
@@ -376,7 +496,7 @@
           ]
         ]
       },
-      "sort_order": 2
+      "sort_order": 3
     },
     {
       "slug": "betagon_ai_mcp",
@@ -429,7 +549,7 @@
       "release_notes": "",
       "release_notes_version": "1.0.6",
       "video_guide_url": "https://youtu.be/RspmUTmBcYI",
-      "sort_order": 3
+      "sort_order": 4
     },
     {
       "slug": "betagon_smart_roof",
@@ -532,7 +652,7 @@
         "vi": "https://betagon-plugins.pages.dev/docs/Betagon_Smart_Roof_3.0.1_Huong_dan_su_dung.pdf",
         "en": "https://betagon-plugins.pages.dev/docs/Betagon_Smart_Roof_3.0.1_User_Guide_EN.pdf"
       },
-      "sort_order": 4,
+      "sort_order": 5,
       "purchase_plans": [
         {
           "key": "smart_roof_1",
@@ -591,7 +711,7 @@
       "trial_minutes": 0,
       "trial_hours": 0,
       "trial_policy_version": "2.9",
-      "sort_order": 5
+      "sort_order": 6
     },
     {
       "slug": "betagon_kts",
@@ -705,7 +825,7 @@
       "checksum_sha256": "43a0003694c4ba4d5938e361b2506f704627bea297ec44350c50eb613c5394bb",
       "release_notes": "Di chuyển trong mô hình SketchUp trải nghiệm các tư thế tiêu chuẩn, kiểm tra khônng gian và kích thước",
       "release_notes_version": "1.7.3",
-      "sort_order": 6
+      "sort_order": 7
     },
     {
       "slug": "betagon_cnc",
@@ -813,7 +933,7 @@
           ]
         ]
       },
-      "sort_order": 7,
+      "sort_order": 8,
       "purchase_plans": [
         {
           "key": "cnc_1",
@@ -942,7 +1062,7 @@
         "vi": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/guides/betagon_sun/betagon_sun_vi_mwesqfs3.pdf",
         "en": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/guides/betagon_sun/betagon_sun_en_mwesr87a.pdf"
       },
-      "sort_order": 8
+      "sort_order": 9
     },
     {
       "slug": "betagon_converter",
@@ -1031,7 +1151,7 @@
         "en": "https://betagon-plugins.pages.dev/docs/Betagon_Converter_User_Guide_EN.pdf"
       },
       "freemium": false,
-      "sort_order": 9,
+      "sort_order": 10,
       "purchase_plans": [
         {
           "key": "converter_1",
@@ -1168,7 +1288,7 @@
           ]
         ]
       },
-      "sort_order": 10,
+      "sort_order": 11,
       "purchase_plans": [
         {
           "key": "stair_1",
@@ -1223,7 +1343,7 @@
         "vi": "https://betagon-plugins.pages.dev/docs/Betagon_PathTools_Huong_dan_VI_V1.0.2.pdf",
         "en": "https://betagon-plugins.pages.dev/docs/Betagon_PathTools_User_Guide_EN_V1.0.2.pdf"
       },
-      "sort_order": 11
+      "sort_order": 12
     },
     {
       "slug": "betagon_smart_face",
@@ -1262,7 +1382,7 @@
       "trial_minutes": 0,
       "trial_hours": 0,
       "trial_policy_version": "2.9",
-      "sort_order": 12
+      "sort_order": 13
     },
     {
       "slug": "betagon_cabinet",
@@ -1291,7 +1411,7 @@
       "min_sketchup_version": 2021,
       "max_sketchup_version": 2027,
       "latest_version": "",
-      "sort_order": 13,
+      "sort_order": 14,
       "icon_url": "",
       "freemium": false
     },
@@ -1322,7 +1442,7 @@
       "min_sketchup_version": 2021,
       "max_sketchup_version": 2027,
       "latest_version": "",
-      "sort_order": 13,
+      "sort_order": 15,
       "icon_url": "",
       "freemium": false
     },
@@ -1353,7 +1473,7 @@
       "min_sketchup_version": 2021,
       "max_sketchup_version": 2027,
       "latest_version": "",
-      "sort_order": 14,
+      "sort_order": 16,
       "icon_url": "",
       "freemium": false
     },
@@ -1384,129 +1504,9 @@
       "min_sketchup_version": 2021,
       "max_sketchup_version": 2027,
       "latest_version": "",
-      "sort_order": 14,
+      "sort_order": 17,
       "icon_url": "",
       "freemium": false
-    },
-    {
-      "slug": "betagon_door_window",
-      "name": "BTG Door & Window",
-      "category": "Architecture",
-      "type": "paid",
-      "published": true,
-      "loader_file": "betagon_door_window.rb",
-      "folder": "betagon_door_window",
-      "description": "Đặt cửa đi, cửa sổ, cửa cuốn và cổng trong SketchUp. Rê chuột vào ô trống là thấy cửa xem trước, bấm là vừa khít, kể cả ô vòm; bấm lên tường đặc thì tường tự khoét; quét chọn cả nhà để gắn hàng loạt theo bộ cửa. 10 bộ, 233 mẫu: nhôm Xingfa, C-CLASS, Maxpro.JP, Slim, kính cường lực, gỗ, thép, nhựa lõi thép, cửa cuốn, cổng; có ô fix, cửa góc L, vách kính chia ô, pano, lá sách, phào, bậu đá. Đóng mở từng cánh hoặc mọi cửa, thước Lỗ Ban, soát lỗi cửa. Bảng thống kê, bản vẽ kỹ thuật PDF / DXF, sơ đồ cắt cây 6 m, báo giá PDF / Excel. Dùng thử 3 ngày.",
-      "description_en": "Doors and windows for the openings in your SketchUp walls: hover an opening to preview, click and it fits; one button fills every opening (floor-level openings get doors, the rest windows, single, unequal, double or sliding picked by width); 48 models: wooden, aluminium and glass, uPVC, wood-grain steel, frameless glass, roller shutters, casement, sliding, awning and louvred windows; open and close leaves with motion; parameters (opening type, leaf face, colours, materials, frame, top light, architraves, opening angle); door schedule with D1, W1 marks to Excel.",
-      "trial_enabled": true,
-      "trial_minutes": 4320,
-      "trial_hours": 72,
-      "trial_policy_version": "2.9",
-      "requires_restart": false,
-      "hot_reload": true,
-      "hot_reload_entry": "../betagon_door_window.rb",
-      "hot_reload_hook": "",
-      "requires_purchase": true,
-      "server_managed": true,
-      "download_url": "",
-      "checksum_sha256": "",
-      "price_vnd": 159000,
-      "max_devices": 1,
-      "min_sketchup_version": 2021,
-      "max_sketchup_version": 2027,
-      "latest_version": "1.0.1",
-      "icon_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/icons/betagon_door_window_128.png",
-      "video_intro_url": "",
-      "video_update_url": "",
-      "freemium": false,
-      "web": {
-        "badge": "new",
-        "tagline": "Tự động gắn cửa đi, cửa sổ, cổng, (chuẩn Catalog hãng) cho cả công trình, ra luôn bản vẽ và báo giá.",
-        "free_note": "Dùng thử miễn phí 3 ngày đủ tính năng, cài qua BTG Center.",
-        "features": [
-          [
-            "Đặt cửa nhanh",
-            "Quét chọn cả nhà để gắn hàng loạt theo bộ cửa, hoặc bấm từng ô trống, ô vòm, góc chữ L. Tường đặc tự khoét theo cửa, dời cửa thì lỗ đi theo",
-            "",
-            ""
-          ],
-          [
-            "10 bộ, 233 mẫu",
-            "Nhôm Xingfa, C-CLASS, Maxpro.JP, Slim, kính, gỗ, thép, nhựa lõi thép, cửa cuốn, cổng. Đổi kích thước, màu, kiểu mở, ô fix, nan, pano, lá sách, phào, bậu đá",
-            "",
-            ""
-          ],
-          [
-            "Đóng mở, Lỗ Ban, soát lỗi",
-            "Mở từng cánh hoặc mọi cửa, xem cung Lỗ Ban theo lọt lòng, tìm cánh đụng nhau, vướng đồ, lọt lòng hẹp, cánh quá cỡ",
-            "",
-            ""
-          ],
-          [
-            "Bản vẽ, cắt cây, báo giá",
-            "Bảng thống kê, bản vẽ kỹ thuật PDF / DXF, sơ đồ cắt cây 6 m, báo giá theo m² hoặc vật tư xuất PDF / Excel, lấy từ cửa trong mô hình",
-            "",
-            ""
-          ]
-        ],
-        "gallery": [
-          [
-            "https://youtu.be/ynYB0XAgw14",
-            "Video giới thiệu",
-            "Intro video"
-          ],
-          [
-            "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/web/betagon_door_window/mye2pn22_01_anh_bia_VI.jpg",
-            "",
-            ""
-          ],
-          [
-            "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/web/betagon_door_window/mye2prqm_02_dat_cua_nhanh.jpg",
-            "",
-            ""
-          ],
-          [
-            "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/web/betagon_door_window/mye2pxdl_03_thu_vien_233_mau.jpg",
-            "",
-            ""
-          ],
-          [
-            "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/web/betagon_door_window/mye2q18k_04_dong_mo_lo_ban_soat_loi.jpg",
-            "",
-            ""
-          ],
-          [
-            "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/web/betagon_door_window/mye2q4q5_05_ban_ve_cat_cay_bao_gia.jpg",
-            "",
-            ""
-          ]
-        ]
-      },
-      "release_notes": "- Ra mắt BTG Door & Window: đặt cửa vào ô trống, tường đặc hoặc gắn hàng loạt cả nhà.\n- 10 bộ, 233 mẫu: nhôm, kính, gỗ, thép, nhựa lõi thép, cửa cuốn, cổng.\n- Thước Lỗ Ban, soát lỗi cửa, đóng mở từng cánh.\n- Thống kê, bản vẽ kỹ thuật PDF / DXF, sơ đồ cắt cây 6 m, báo giá PDF / Excel.",
-      "release_notes_version": "1.0.1",
-      "sort_order": 15,
-      "purchase_plans": [
-        {
-          "key": "door_window_1",
-          "name": "Gói 1 máy",
-          "price_vnd": 159000,
-          "device_slots": 1
-        },
-        {
-          "key": "door_window_2",
-          "name": "Gói 2 máy",
-          "price_vnd": 229000,
-          "device_slots": 2
-        },
-        {
-          "key": "door_window_3",
-          "name": "Gói 3 máy",
-          "price_vnd": 299000,
-          "device_slots": 3
-        }
-      ],
-      "account_device_cap": 9999,
-      "default_plan_key": "door_window_1"
     },
     {
       "slug": "betagon_rotate_tools",
@@ -1541,7 +1541,7 @@
         "vi": "https://betagon-plugins.pages.dev/docs/Betagon_Rotate_Tools_V2.0.1_Huong_dan_su_dung.pdf",
         "en": "https://betagon-plugins.pages.dev/docs/Betagon_Rotate_Tools_V2.0.1_User_Guide_EN.pdf"
       },
-      "sort_order": 15
+      "sort_order": 18
     },
     {
       "slug": "betagon_png",
@@ -1571,7 +1571,7 @@
       "min_sketchup_version": 2021,
       "max_sketchup_version": 2027,
       "latest_version": "",
-      "sort_order": 16,
+      "sort_order": 19,
       "icon_url": ""
     },
     {
@@ -1601,7 +1601,7 @@
       "min_sketchup_version": 2021,
       "max_sketchup_version": 2027,
       "latest_version": "",
-      "sort_order": 17,
+      "sort_order": 20,
       "icon_url": "",
       "freemium": false
     },
@@ -1639,7 +1639,7 @@
       "server_managed": true,
       "price_vnd": 0,
       "max_devices": 2,
-      "sort_order": 18
+      "sort_order": 21
     },
     {
       "slug": "betagon_faceme_2d",
@@ -1658,7 +1658,7 @@
       "requires_restart": true,
       "icon_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/icons/betagon_faceme_2d_128.png",
       "hot_reload": false,
-      "sort_order": 19
+      "sort_order": 22
     },
     {
       "slug": "betagon_cabinet_door",
@@ -1676,14 +1676,14 @@
       "checksum_sha256": "",
       "requires_restart": true,
       "icon_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/icons/betagon_cabinet_door_128.png",
-      "sort_order": 20
+      "sort_order": 23
     }
   ],
   "channel": "stable",
-  "manifest_version": "admin-v2-1798873782229",
+  "manifest_version": "admin-v2-1798873970704",
   "repository_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/",
   "center_min_version": "0.17.5",
-  "generated_at": "2027-01-02T07:09:42.229Z",
+  "generated_at": "2027-01-02T07:12:50.704Z",
   "guides": [
     {
       "id": 2,
@@ -1755,7 +1755,7 @@
       "download_url": "",
       "checksum_sha256": "",
       "latest_version": "1.0.0",
-      "sort_order": 21,
+      "sort_order": 24,
       "icon_url": "",
       "price_vnd": 0,
       "max_devices": 1,
@@ -1790,7 +1790,7 @@
           ]
         ]
       },
-      "sort_order": 22,
+      "sort_order": 25,
       "download_url": "",
       "checksum_sha256": "",
       "addon_download_path": "/api/addon-download/betagon_betagonkeymouse",
