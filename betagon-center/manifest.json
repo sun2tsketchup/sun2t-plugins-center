@@ -179,59 +179,59 @@
       "release_notes_version": "2.21.7",
       "web": {
         "badge": "hot",
-        "tagline": "Plugin thiết kế kiến trúc cho SketchUp: vẽ mặt bằng là có ngay mô hình 3D, tự động dàn trang và xuất bộ hồ sơ bản vẽ PDF.",
+        "tagline": "Thiết kế kiến trúc trong SketchUp: dựng nhà 3D, tính kết cấu, điện nước theo TCVN và tự dàn trang hồ sơ bản vẽ.",
         "tagline_en": "An architectural design plugin for SketchUp: draw the plan and get the 3D model instantly, then lay out and export a full PDF drawing set automatically.",
         "free_note": "Có bản dùng thử miễn phí. Tải về, cài vào SketchUp và trải nghiệm đầy đủ quy trình thiết kế.",
         "free_note_en": "Free trial available. Download, install it in SketchUp and try the full design workflow",
         "features": [
           [
-            "Vẽ mặt bằng, 3D tự dựng",
-            "Vẽ tường, cửa, cột, sàn, cầu thang và phòng trên mặt bằng 2D. Mô hình 3D SketchUp được dựng song song và tự đồng bộ mỗi khi sửa.",
-            "Plan to 3D, live",
-            "Draw walls, doors, columns, slabs, stairs and rooms in 2D. The SketchUp 3D model is built alongside and stays in sync with every edit."
+            "Thiết kế, 3D tự dựng",
+            "Vẽ tường, cửa, cột, dầm, sàn, mái, cầu thang trên mặt bằng, mô hình SketchUp dựng song song và tự đồng bộ khi sửa. Vẽ theo nền CAD, PDF; phào chỉ, lan can dựng bên SketchUp vào thẳng bản vẽ; 233 mẫu cửa tiêu chuẩn cùng thư viện bếp, vệ sinh, nội thất",
+            "",
+            ""
           ],
           [
-            "Dựng nhanh từ bản vẽ CAD",
-            "Nhập file DXF/DWG, nhận lưới trục, tự nhận cặp nét song song thành tường và đặt cửa đúng ô cửa trong bản vẽ CAD.",
-            "Model from CAD drawings",
-            "Import DXF/DWG files, read the grid, turn parallel lines into walls and place doors right into the CAD openings."
+            "Kết cấu, điện nước TCVN",
+            "Tính móng cọc, móng băng, dầm, cột, sàn, cầu thang theo TCVN với tải lấy từ mô hình; ra bản vẽ thép KS và bảng thống kê thép. Điện nước tự bố trí thiết bị, đi ống, tính aptomat, dây, cỡ ống, chống sét và vẽ sơ đồ nguyên lý",
+            "",
+            ""
           ],
           [
-            "Kết hợp model SketchUp",
-            "Dựng chi tiết, cửa gỗ, đồ nội thất bên SketchUp rồi nhập vào BTG: đúng vị trí, đúng cao độ, hatch theo vật liệu và được cắt đúng cao độ trên mặt bằng.",
-            "Works with your SketchUp models",
-            "Model details, timber doors and joinery in SketchUp, then import them into BTG at the right place and height, hatched by material and cut at the plan cut height."
+            "Khu đất, hỗ trợ thiết kế, concept",
+            "Dán toạ độ mốc VN2000 để có ranh đất, diện tích và hướng Bắc thật; gợi ý loại móng, tiết diện sơ bộ, phong thủy, tra tiêu chuẩn. Triển khai concept 12 phong cách cho mặt bằng, mặt đứng, mặt cắt để trình khách",
+            "",
+            ""
           ],
           [
-            "Tự động dàn trang, xuất PDF",
-            "Một lần bấm tạo bộ hồ sơ: mặt bằng, mặt đứng, mặt cắt, khung tên và kích thước. Xuất ra PDF, ảnh hoặc CAD, tự cập nhật khi sửa mô hình.",
-            "Auto sheet layout and PDF export",
-            "One click lays out plans, elevations, sections, title blocks and dimensions. Export to PDF, image or CAD, updated automatically when the model changes."
+            "Hồ sơ bản vẽ tự động",
+            "Một lần bấm dàn trang cả bộ: mặt bằng, mặt đứng, mặt cắt, chi tiết, 3D và bảng thống kê, dim gọn không chồng số. Trích chi tiết từ vùng chọn, sửa mô hình thì chỉ cập nhật trang liên quan; xuất PDF, ảnh, CAD DXF 1:1",
+            "",
+            ""
           ]
         ],
         "gallery": [
           [
-            "video:intro",
+            "https://youtu.be/qtzIK-5CIs4",
             "Video giới thiệu",
-            "Intro video"
+            ""
           ],
           [
-            "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/web/betagon_architect/mxm8op8o_02_ve_mat_bang_3D.jpg",
+            "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/web/betagon_architect/mye3ynfo_02_thiet_ke_3D.jpg",
             "",
             ""
           ],
           [
-            "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/web/betagon_architect/mxm8ouhz_03_dung_tu_CAD.jpg",
+            "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/web/betagon_architect/mye3ytl9_03_ket_cau_dien_nuoc.jpg",
             "",
             ""
           ],
           [
-            "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/web/betagon_architect/mxm8p22m_04_ket_hop_model_SketchUp.jpg",
+            "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/web/betagon_architect/mye3z0fh_04_khu_dat_concept.jpg",
             "",
             ""
           ],
           [
-            "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/web/betagon_architect/mxm8pal6_05_dan_trang_xuat_PDF.jpg",
+            "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/web/betagon_architect/mye3z7dn_05_ho_so_ban_ve.jpg",
             "",
             ""
           ]
@@ -1680,10 +1680,10 @@
     }
   ],
   "channel": "stable",
-  "manifest_version": "admin-v2-1798875117905",
+  "manifest_version": "admin-v2-1798876405820",
   "repository_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/",
   "center_min_version": "0.17.5",
-  "generated_at": "2027-01-02T07:31:57.905Z",
+  "generated_at": "2027-01-02T07:53:25.820Z",
   "guides": [
     {
       "id": 2,
