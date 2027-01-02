@@ -149,7 +149,7 @@
       "published": true,
       "loader_file": "betagon_architect.rb",
       "folder": "betagon_architect",
-      "latest_version": "2.21.3",
+      "latest_version": "2.21.7",
       "min_sketchup_version": 2021,
       "max_sketchup_version": 2027,
       "description": "Plugin thiết kế kiến trúc 2D, tự động đồng bộ 3D với SketchUp (Tương tự Revit), Tự động triển khai bản vẽ (Beta),..",
@@ -175,8 +175,8 @@
         "vi": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/guides/betagon_architect/betagon_architect_vi_mx43smx5.pdf",
         "en": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/guides/betagon_architect/betagon_architect_en_mx43su7u.pdf"
       },
-      "release_notes": "BTG Architect 2.21.3\n- Tính kết cấu theo TCVN: móng, cột, dầm, sàn, thang, bể; báo Đạt / Không đạt, thuyết minh Excel.\n- Hồ sơ kết cấu KS: dầm liên tục, cọc khoan nhồi, thép thang, bể BTCT, thống kê thép theo tầng.\n- Tab Điện nước: tự bố trí thiết bị, tính TCVN, tự đi ống, sơ đồ nguyên lý, chống sét cả mái thấp.\n- Tab Hỗ trợ thiết kế: gợi ý móng, tiết diện sơ bộ, phong thủy, tra quy chuẩn.\n- Tab Khu đất: toạ độ VN2000 từ sổ đỏ, trang định vị có bảng toạ độ.\n- Triển khai concept 12 phong cách, cây, người, bóng đổ.\n- 233 mẫu cửa tiêu chuẩn, song kính vòm, Triển khai cửa; thêm bếp, vách kính tắm, 28 mẫu nội thất.\n- Phím Tab, tự gióng nét, bước bắt điểm khi vẽ.\n- Trích chi tiết (KV), Layer(Tags), sửa nét CAD, thép chữ H.\n- Nhanh hơn với file nhiều dầm, file nặng, nhà có trát vữa; sửa lỗi Undo, góc tường, rãnh ngang mép sàn trên mặt đứng.\n- Dàn hồ sơ nhanh hơn nhiều (nhà 70 trang khoảng 17 giây); sửa kích thước lọt lòng phòng trên mặt bằng kỹ thuật, bề dày tường ở chi tiết vệ sinh.",
-      "release_notes_version": "2.21.3",
+      "release_notes": "- Nút Cote sàn (CE) trong tab Chú thích: bấm lên sàn là ra số theo mặt sàn, sửa cốt sàn thì số đổi theo, gõ tay được số khác.\n- Dim bắt vào tim ký hiệu thiết bị điện nước; dời thiết bị thì dim đi theo; chỉ in trên bản vẽ điện nước.",
+      "release_notes_version": "2.21.7",
       "web": {
         "badge": "hot",
         "tagline": "Plugin thiết kế kiến trúc cho SketchUp: vẽ mặt bằng là có ngay mô hình 3D, tự động dàn trang và xuất bộ hồ sơ bản vẽ PDF.",
@@ -1680,10 +1680,10 @@
     }
   ],
   "channel": "stable",
-  "manifest_version": "admin-v2-1798873970704",
+  "manifest_version": "admin-v2-1798875117905",
   "repository_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/",
   "center_min_version": "0.17.5",
-  "generated_at": "2027-01-02T07:12:50.704Z",
+  "generated_at": "2027-01-02T07:31:57.905Z",
   "guides": [
     {
       "id": 2,
