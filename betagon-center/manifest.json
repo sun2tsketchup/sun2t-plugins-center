@@ -1414,7 +1414,7 @@
       "max_devices": 1,
       "min_sketchup_version": 2021,
       "max_sketchup_version": 2027,
-      "latest_version": "",
+      "latest_version": "1.0.1",
       "icon_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/icons/betagon_door_window_128.png",
       "video_intro_url": "",
       "video_update_url": "",
@@ -1482,6 +1482,8 @@
           ]
         ]
       },
+      "release_notes": "- Ra mắt BTG Door & Window: đặt cửa vào ô trống, tường đặc hoặc gắn hàng loạt cả nhà.\n- 10 bộ, 233 mẫu: nhôm, kính, gỗ, thép, nhựa lõi thép, cửa cuốn, cổng.\n- Thước Lỗ Ban, soát lỗi cửa, đóng mở từng cánh.\n- Thống kê, bản vẽ kỹ thuật PDF / DXF, sơ đồ cắt cây 6 m, báo giá PDF / Excel.",
+      "release_notes_version": "1.0.1",
       "sort_order": 15,
       "purchase_plans": [
         {
@@ -1678,10 +1680,10 @@
     }
   ],
   "channel": "stable",
-  "manifest_version": "admin-v2-1798873321038",
+  "manifest_version": "admin-v2-1798873782229",
   "repository_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/",
   "center_min_version": "0.17.5",
-  "generated_at": "2027-01-02T07:02:01.038Z",
+  "generated_at": "2027-01-02T07:09:42.229Z",
   "guides": [
     {
       "id": 2,
