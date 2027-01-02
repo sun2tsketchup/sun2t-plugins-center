@@ -1419,6 +1419,69 @@
       "video_intro_url": "",
       "video_update_url": "",
       "freemium": false,
+      "web": {
+        "badge": "new",
+        "tagline": "Tự động gắn cửa đi, cửa sổ, cổng, (chuẩn Catalog hãng) cho cả công trình, ra luôn bản vẽ và báo giá.",
+        "free_note": "Dùng thử miễn phí 3 ngày đủ tính năng, cài qua BTG Center.",
+        "features": [
+          [
+            "Đặt cửa nhanh",
+            "Quét chọn cả nhà để gắn hàng loạt theo bộ cửa, hoặc bấm từng ô trống, ô vòm, góc chữ L. Tường đặc tự khoét theo cửa, dời cửa thì lỗ đi theo",
+            "",
+            ""
+          ],
+          [
+            "10 bộ, 233 mẫu",
+            "Nhôm Xingfa, C-CLASS, Maxpro.JP, Slim, kính, gỗ, thép, nhựa lõi thép, cửa cuốn, cổng. Đổi kích thước, màu, kiểu mở, ô fix, nan, pano, lá sách, phào, bậu đá",
+            "",
+            ""
+          ],
+          [
+            "Đóng mở, Lỗ Ban, soát lỗi",
+            "Mở từng cánh hoặc mọi cửa, xem cung Lỗ Ban theo lọt lòng, tìm cánh đụng nhau, vướng đồ, lọt lòng hẹp, cánh quá cỡ",
+            "",
+            ""
+          ],
+          [
+            "Bản vẽ, cắt cây, báo giá",
+            "Bảng thống kê, bản vẽ kỹ thuật PDF / DXF, sơ đồ cắt cây 6 m, báo giá theo m² hoặc vật tư xuất PDF / Excel, lấy từ cửa trong mô hình",
+            "",
+            ""
+          ]
+        ],
+        "gallery": [
+          [
+            "https://youtu.be/ynYB0XAgw14",
+            "Video giới thiệu",
+            "Intro video"
+          ],
+          [
+            "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/web/betagon_door_window/mye2pn22_01_anh_bia_VI.jpg",
+            "",
+            ""
+          ],
+          [
+            "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/web/betagon_door_window/mye2prqm_02_dat_cua_nhanh.jpg",
+            "",
+            ""
+          ],
+          [
+            "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/web/betagon_door_window/mye2pxdl_03_thu_vien_233_mau.jpg",
+            "",
+            ""
+          ],
+          [
+            "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/web/betagon_door_window/mye2q18k_04_dong_mo_lo_ban_soat_loi.jpg",
+            "",
+            ""
+          ],
+          [
+            "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/web/betagon_door_window/mye2q4q5_05_ban_ve_cat_cay_bao_gia.jpg",
+            "",
+            ""
+          ]
+        ]
+      },
       "sort_order": 15,
       "purchase_plans": [
         {
@@ -1615,10 +1678,10 @@
     }
   ],
   "channel": "stable",
-  "manifest_version": "admin-v2-1798871444057",
+  "manifest_version": "admin-v2-1798873321038",
   "repository_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/",
   "center_min_version": "0.17.5",
-  "generated_at": "2027-01-02T06:30:44.057Z",
+  "generated_at": "2027-01-02T07:02:01.038Z",
   "guides": [
     {
       "id": 2,
