@@ -1520,8 +1520,8 @@
       "slug": "betagon_door_and_window",
       "name": "Betagon Door And Window",
       "category": "Architecture",
-      "type": "free",
-      "published": true,
+      "type": "paid",
+      "published": false,
       "loader_file": "Betagon_DoorAndWindow.rb",
       "loader_candidates": [
         "Betagon_AutoDoor.rb"
@@ -1538,6 +1538,18 @@
       "checksum_sha256": "",
       "requires_restart": true,
       "icon_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/icons/betagon_door_and_window_128.png",
+      "video_intro_url": "",
+      "video_update_url": "",
+      "trial_enabled": true,
+      "trial_minutes": 4320,
+      "trial_hours": 72,
+      "trial_policy_version": "2.9",
+      "hot_reload": false,
+      "freemium": false,
+      "requires_purchase": true,
+      "server_managed": true,
+      "price_vnd": 0,
+      "max_devices": 2,
       "sort_order": 18
     },
     {
@@ -1579,10 +1591,10 @@
     }
   ],
   "channel": "stable",
-  "manifest_version": "admin-v2-1798723997505",
+  "manifest_version": "admin-v2-1798871114921",
   "repository_url": "https://sun2tsketchup.github.io/sun2t-plugins-center/betagon-center/",
   "center_min_version": "0.17.5",
-  "generated_at": "2026-12-31T13:33:17.505Z",
+  "generated_at": "2027-01-02T06:25:14.921Z",
   "guides": [
     {
       "id": 2,
